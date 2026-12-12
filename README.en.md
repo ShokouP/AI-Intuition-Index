@@ -23,6 +23,8 @@ Could a machine send such a signal to its future self? Twinkle studies a narrow 
 
 Each page separates prior work, an open test, and evidence that would change our minds. The [engineering index](BIG_QUESTIONS/EXTENSIONS.md) collects 20 narrower problems.
 
+**Interdisciplinary reading · [Neurosis: Definitions and Models](index/NEUROSIS.en.md)**　Can two reviewers agree on an answer yet spot different flaws? Explore the distinction between matching words, different grounds and the value of a second perspective through psychoanalysis, linguistics, philosophy and computational modelling. Includes [61 bilingual entries](index/neurosis-sources.csv) and a proposed dialogue experiment.
+
 ## A five-minute check
 
 Two boxes each hold an independent fair coin. Tomorrow someone will ask for the outcome in one box. Today you can inspect and store the outcome of just one. A cue predicts the box with probability 3/4, yet tells you nothing about heads or tails.

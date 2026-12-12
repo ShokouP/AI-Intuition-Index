@@ -9,6 +9,7 @@
 | 选一个值得反驳的问题 | [大问题专区 / Big Questions](BIG_QUESTIONS/README.md) | 6 个研究问题，每页区分先例、待检验项和放弃条件 |
 | 把问题落到模型上 | [20 项数学与工程子问题](BIG_QUESTIONS/EXTENSIONS.md) | 研究义务和对照清单 |
 | 核对哪些已有先例 | [63 份来源](index/SOURCES.md) · [可下载 CSV](index/sources.csv) | 30 份定位到正文，33 份按摘要筛查 |
+| 研究同一句话背后的不同依据 | [神经症的定义与模型](index/NEUROSIS.zh-CN.md) · [双语 CSV](index/neurosis-sources.csv) | 独立专题，61 条阅读材料，区分原典、数学重写与待验假说 |
 | 检索更新 | [检索记录](index/SEARCH_LOG.md) | 44 条定向检索式，含原 35 条和新增 9 条 |
 | 从一个细节开始做实验 | [补读与回放案例](index/REVIEW_CN.md) | 设计和可证伪条件，等待实际数据 |
 | 回查早期专题 | [历史题名目录](index/ARCHIVE_INDEX.md) | 只列旧研究题名和文件标识 |

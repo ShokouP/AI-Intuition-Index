@@ -7,6 +7,7 @@
 | [Big Questions](BIG_QUESTIONS/README.en.md) | Six research directions. Each links to an individual brief with an objection or failure condition. |
 | [Engineering checklist](BIG_QUESTIONS/EXTENSIONS.md) | 20 operational subproblems covering action semantics, learning, transfer, service budgets and interactions. |
 | [Prior work](index/SOURCES.en.md) · [Bilingual CSV](index/sources.csv) | 63 linked sources. 30 checked at a specific passage and 33 screened at abstract level. |
+| [Neurosis: Definitions and Models](index/NEUROSIS.en.md) · [Bilingual CSV](index/neurosis-sources.csv) | 61 entries in a separate collection on speech, mental structures, mathematical models and testable hypotheses. |
 | [Search log](index/SEARCH_LOG.md) | 44 queries for repeating or updating this targeted search. |
 | [Repair case study](index/REVIEW_CN.md) | What late evidence can repair and why future margins cannot be used as an early predictor. |
 | [Background catalogue](index/ARCHIVE_INDEX.md) | Historical titles only. These files are outside the runnable release. |

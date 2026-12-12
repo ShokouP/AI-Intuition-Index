@@ -4,6 +4,8 @@
 
 收录 63 份来源。N 组是为“问题形成之前”追加的 17 份，I、D、C、TR、R 保留原有 46 个检索编号。旧表中 Transformer 组的 T 前缀改为 TR，避免与大问题编号混淆。下面的标题允许简写，链接指向原始来源。
 
+另见[神经症的定义与模型](NEUROSIS.zh-CN.md)。该专题的 [61 条双语阅读记录](neurosis-sources.csv)单独编号，重点区分话语位置、计算模型与可检验的行为。
+
 **证据口径**　“摘要”表示仅按作者摘要定位相邻方向。其余按所列定理、公式、方法或结果段核对，不表示全文复审或独立复现。预印本可能修订。同组工作不能计作独立验证。未检出某种组合不构成优先权证明。
 
 **Reading guide**　N covers problem formation, discovery and anticipation. I covers information, D decisions, C query complexity, TR Transformer mechanisms, and R repair. “摘要” denotes abstract-level screening. IDs in this table are bibliographic. Question IDs appear in [Big Questions](../BIG_QUESTIONS/README.en.md).

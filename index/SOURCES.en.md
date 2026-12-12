@@ -4,6 +4,8 @@
 
 A targeted reading list of 63 sources. “Body” means that a theorem, method, figure or other relevant passage was checked. “Abstract” entries flag related directions only. The Chinese table gives more precise locators. Preprints may change. Inclusion does not imply independent replication, and absence is no evidence of priority.
 
+See also [Neurosis: Definitions and Models](NEUROSIS.en.md). Its [61 bilingual entries](neurosis-sources.csv) use a separate numbering scheme and distinguish discourse positions, computational models and testable behaviour.
+
 Start with **N3, N5, N6, N7 and N17** for work on self-generated questions and discovery. **N12 and TR1** cover allocating computation and selecting evidence. **R1–R4** are close precedents for repair. These labels identify sources. Research questions use T0–T5.
 
 ## Question formation, discovery and preparation
