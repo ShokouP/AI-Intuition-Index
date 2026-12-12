@@ -1,4 +1,4 @@
-# twinkle-AI直觉 · 总索引 / Research index
+# AI直觉索引 · AI Intuition Index
 
 [首页](README.md) · [English](README.en.md)
 

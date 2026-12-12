@@ -1,6 +1,6 @@
-# twinkle-AI直觉
+# AI直觉索引 · AI Intuition Index
 
-**Mathematical Foundations of Machine Intuition** · [English](README.en.md)
+[English](README.en.md) · **Twinkle** · 机器直觉的数学基础
 
 [大问题专区](BIG_QUESTIONS/README.md) · [已有研究](index/SOURCES.md) · [数学基础](FOUNDATIONS.md) · [复算与实验](EVALUATION.md) · [全部索引](INDEX.md)
 
