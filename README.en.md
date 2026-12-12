@@ -50,4 +50,4 @@ Success on a withheld question supports anticipation. Open discovery needs a sep
 
 Prior work includes [reward-free exploration](https://arxiv.org/abs/2002.02794), [self-proposed verifiable tasks](https://arxiv.org/abs/2505.03335), [discovery via Bayesian surprise](https://arxiv.org/abs/2507.00310) and [mathematical interestingness](https://arxiv.org/abs/2511.14778). This repository contains elementary results, exact examples, a proposed protocol and a reading index. It makes no priority claim or empirical claim of machine discovery.
 
-[Open an issue](https://github.com/ShokouP/Twinkle/issues) with a question ID, prior work, a stronger control, a replication or a counterexample. The project initiator posed the question. AI assisted with literature review, derivations, writing and code.
+[Open an issue](https://github.com/ShokouP/AI-Intuition-Index/issues) with a question ID, prior work, a stronger control, a replication or a counterexample. The project initiator posed the question. AI assisted with literature review, derivations, writing and code.

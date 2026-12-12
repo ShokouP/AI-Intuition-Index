@@ -52,6 +52,6 @@ python -I -B examples/twinkle.py
 
 [无预设奖励的探索](https://arxiv.org/abs/2002.02794)、[自动提出可验证任务](https://arxiv.org/abs/2505.03335)、[用贝叶斯惊异度探索假设](https://arxiv.org/abs/2507.00310)和[数学对象的趣味性评分](https://arxiv.org/abs/2511.14778)已有研究。Twinkle 对标记出现的时间、传递的内容和干预后的净收益提出一组可检验的问题。当前版本包含初等推导、有限例子、实验协议与文献索引。尚无真实模型的发现能力结论，也不主张全球首创。
 
-从 [T0](BIG_QUESTIONS/T0.md) 或 [T5](BIG_QUESTIONS/T5.md) 选一条。欢迎用 [Issue](https://github.com/ShokouP/Twinkle/issues) 提交更早的先例、能抹平差距的廉价基线、独立复算或失败结果。请附问题编号、信号何时可见、双方预算和检验方法。
+从 [T0](BIG_QUESTIONS/T0.md) 或 [T5](BIG_QUESTIONS/T5.md) 选一条。欢迎用 [Issue](https://github.com/ShokouP/AI-Intuition-Index/issues) 提交更早的先例、能抹平差距的廉价基线、独立复算或失败结果。请附问题编号、信号何时可见、双方预算和检验方法。
 
 研究问题由项目发起人提出。AI 协助整理文献、推导、撰写和编写检查程序。欢迎逐条纠错。
