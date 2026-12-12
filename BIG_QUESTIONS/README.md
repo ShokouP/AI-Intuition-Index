@@ -1,6 +1,6 @@
 # 大问题专区 · Big Questions
 
-[首页](../README.md) · [English](../README.en.md) · [证据索引](../INDEX.md) · [同预算实验](../EVALUATION.md)
+[首页](../README.md) · [English](README.en.md) · [证据索引](../INDEX.md) · [同预算实验](../EVALUATION.md)
 
 **总问题**　给一台机器一份材料和一次有限的探索机会。它能否在具体问题出现前自己圈出一处线索，让后续探索更有可能得到经得起检验的发现？
 

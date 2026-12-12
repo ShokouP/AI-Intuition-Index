@@ -1,12 +1,12 @@
 # 研究索引 · Prior work
 
-[总索引](../INDEX.md) · [大问题专区](../BIG_QUESTIONS/README.md) · [检索式](SEARCH_LOG.md) · [CSV](sources.csv)
+[总索引](../INDEX.md) · [English](SOURCES.en.md) · [大问题专区](../BIG_QUESTIONS/README.md) · [检索式](SEARCH_LOG.md) · [双语 CSV](sources.csv)
 
 收录 63 份来源。N 组是为“问题形成之前”追加的 17 份，I、D、C、TR、R 保留原有 46 个检索编号。旧表中 Transformer 组的 T 前缀改为 TR，避免与大问题编号混淆。下面的标题允许简写，链接指向原始来源。
 
 **证据口径**　“摘要”表示仅按作者摘要定位相邻方向。其余按所列定理、公式、方法或结果段核对，不表示全文复审或独立复现。预印本可能修订。同组工作不能计作独立验证。未检出某种组合不构成优先权证明。
 
-**Reading guide**　N covers problem formation, discovery and anticipation. I covers information, D decisions, C query complexity, TR Transformer mechanisms, and R repair. “摘要” denotes abstract-level screening. IDs in this table are bibliographic. Question IDs appear in [Big Questions](../BIG_QUESTIONS/README.md).
+**Reading guide**　N covers problem formation, discovery and anticipation. I covers information, D decisions, C query complexity, TR Transformer mechanisms, and R repair. “摘要” denotes abstract-level screening. IDs in this table are bibliographic. Question IDs appear in [Big Questions](../BIG_QUESTIONS/README.en.md).
 
 ## 从人工好奇心到自主发现
 

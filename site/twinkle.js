@@ -3,6 +3,11 @@ const el = id => document.getElementById(id);
 const p = el("p");
 const wait = el("wait");
 const lang = el("language");
+const translatedLinks = Array.from(document.querySelectorAll("a[data-en-href]"), link => ({
+  link,
+  chinese: link.href,
+  english: link.dataset.enHref
+}));
 function draw() {
   const h = Number(p.value);
   const acc = 50 + h / 2;
@@ -29,6 +34,10 @@ lang.addEventListener("click", () => {
   const toEnglish = document.documentElement.lang !== "en";
   document.documentElement.lang = toEnglish ? "en" : "zh-CN";
   lang.textContent = toEnglish ? "中文" : "English";
+  lang.setAttribute("aria-label", toEnglish ? "切换到中文" : "Switch to English");
+  for (const {link, chinese, english} of translatedLinks) {
+    link.href = toEnglish ? english : chinese;
+  }
   draw();
 });
 draw();

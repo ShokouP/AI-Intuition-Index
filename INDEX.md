@@ -1,6 +1,6 @@
 # AI直觉索引 · AI Intuition Index
 
-[首页](README.md) · [English](README.en.md)
+[首页](README.md) · [English](INDEX.en.md) · [在线复算 / Interactive Space](https://huggingface.co/spaces/Shokou1/Twinkle)
 
 ## 按目的找入口
 
@@ -30,4 +30,4 @@
 
 ## What is in scope?
 
-Read the [bilingual question briefs](BIG_QUESTIONS/README.md) first. The [source catalogue](index/SOURCES.md) is a targeted screen, with direct source links. The [historical catalogue](index/ARCHIVE_INDEX.md) is a title-only finding aid. Only the [finite examples and paired calculator](EVALUATION.md) are executable results in this release. The open discovery protocol is a proposal.
+Read the [bilingual question briefs](BIG_QUESTIONS/README.en.md) first. The [source catalogue](index/SOURCES.en.md) is a targeted screen, with direct source links. The [historical catalogue](index/ARCHIVE_INDEX.md) is a title-only finding aid. Only the [finite examples and paired calculator](EVALUATION.md) are executable results in this release. The open discovery protocol is a proposal.

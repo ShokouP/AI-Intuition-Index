@@ -2,7 +2,7 @@
 
 [English](README.en.md) · **Twinkle** · 机器直觉的数学基础
 
-[大问题专区](BIG_QUESTIONS/README.md) · [已有研究](index/SOURCES.md) · [数学基础](FOUNDATIONS.md) · [复算与实验](EVALUATION.md) · [全部索引](INDEX.md)
+[大问题专区](BIG_QUESTIONS/README.md) · [已有研究](index/SOURCES.md) · [数学基础](FOUNDATIONS.md) · [复算与实验](EVALUATION.md) · [全部索引](INDEX.md) · [在线体验](https://huggingface.co/spaces/Shokou1/Twinkle)
 
 > 一台机器读完一页东西，还说不清自己想问什么。它能不能先圈出一句，留给未来的自己再想一遍？
 

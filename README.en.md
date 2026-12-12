@@ -1,8 +1,8 @@
-# AI Intuition Index · AI直觉索引
+# AI直觉索引 · AI Intuition Index
 
 [中文](README.md) · **Twinkle** · Mathematical Foundations of Machine Intuition
 
-[Big Questions](BIG_QUESTIONS/README.md) · [Prior work](index/SOURCES.md) · [Proofs](FOUNDATIONS.md) · [Reproduce](EVALUATION.md) · [Index](INDEX.md)
+[Big Questions](BIG_QUESTIONS/README.en.md) · [Prior work](index/SOURCES.en.md) · [Proofs](FOUNDATIONS.md) · [Reproduce](EVALUATION.md) · [Index](INDEX.en.md) · [Interactive example](https://huggingface.co/spaces/Shokou1/Twinkle)
 
 > Can a machine sense the value of a thought before it knows what that thought means?
 
@@ -10,16 +10,16 @@ Imagine sending a colleague a single sentence from a page you both just read. Ev
 
 Could a machine send such a signal to its future self? Twinkle studies a narrow behavior. Before a particular question or answer is available, a system marks a location that can steer later computation. We judge the mark by what changes when we remove or swap it under a common budget.
 
-## Six questions
+## [Six questions](BIG_QUESTIONS/README.en.md)
 
 | | Research question | An inadequate shortcut |
 |---|---|---|
-| [T0](BIG_QUESTIONS/T0.md) | What merits attention before a question exists? | Selecting with the question visible |
-| [T1](BIG_QUESTIONS/T1.md) | Can the system choose a useful action before it can answer? | Predicting difficulty alone |
-| [T2](BIG_QUESTIONS/T2.md) | When does a useful signal first appear? | Selecting a layer after looking at test scores |
-| [T3](BIG_QUESTIONS/T3.md) | When does waiting destroy an opportunity? | Denying resources to the late policy |
-| [T4](BIG_QUESTIONS/T4.md) | Does retrieving missed evidence also repair the reasoning? | Measuring a change in hidden states alone |
-| [T5](BIG_QUESTIONS/T5.md) | Can a mark lead to a valuable question the system would otherwise miss? | Rewarding eloquence or the number of questions |
+| [T0](BIG_QUESTIONS/T0.md#english) | What merits attention before a question exists? | Selecting with the question visible |
+| [T1](BIG_QUESTIONS/T1.md#english) | Can the system choose a useful action before it can answer? | Predicting difficulty alone |
+| [T2](BIG_QUESTIONS/T2.md#english) | When does a useful signal first appear? | Selecting a layer after looking at test scores |
+| [T3](BIG_QUESTIONS/T3.md#english) | When does waiting destroy an opportunity? | Denying resources to the late policy |
+| [T4](BIG_QUESTIONS/T4.md#english) | Does retrieving missed evidence also repair the reasoning? | Measuring a change in hidden states alone |
+| [T5](BIG_QUESTIONS/T5.md#english) | Can a mark lead to a valuable question the system would otherwise miss? | Rewarding eloquence or the number of questions |
 
 Each page separates prior work, an open test, and evidence that would change our minds. The [engineering index](BIG_QUESTIONS/EXTENSIONS.md) collects 20 narrower problems.
 
