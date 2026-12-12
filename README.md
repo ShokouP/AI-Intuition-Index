@@ -4,7 +4,11 @@
 
 [大问题专区](BIG_QUESTIONS/README.md) · [已有研究](index/SOURCES.md) · [数学基础](FOUNDATIONS.md) · [复算与实验](EVALUATION.md) · [全部索引](INDEX.md) · [在线体验](https://huggingface.co/spaces/Shokou1/Twinkle)
 
-> 一台机器读完一页东西，还说不清自己想问什么。它能不能先圈出一句，留给未来的自己再想一遍？
+> **Twinkle** · 模型能否在求解之前，预判哪些信息和计算将决定求解的成败？
+
+[在线检索研究先例](https://shokou1-twinkle.static.hf.space/#prior-work) · [逐篇对照与未决问题](index/OVERLAP.md) · [下载双语 CSV](index/overlap.csv)
+
+一台机器读完一页东西，还说不清自己想问什么。它能不能先圈出一句，留给未来的自己再想一遍？
 
 假如你看过一长段推导，过了一会儿，只把其中一句原封不动地发给另一位研究者。你没有增加一个字，却传递了一个选择。**为什么偏偏是这一句？**
 

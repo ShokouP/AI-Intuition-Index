@@ -4,7 +4,11 @@
 
 [Big Questions](BIG_QUESTIONS/README.en.md) · [Prior work](index/SOURCES.en.md) · [Proofs](FOUNDATIONS.md) · [Reproduce](EVALUATION.md) · [Index](INDEX.en.md) · [Interactive example](https://huggingface.co/spaces/Shokou1/Twinkle)
 
-> Can a machine sense the value of a thought before it knows what that thought means?
+> **Twinkle** · Can a model anticipate which information and computations will determine success or failure before it solves a problem?
+
+[Search prior work](https://shokou1-twinkle.static.hf.space/#prior-work) · [Findings and open tests](index/OVERLAP.en.md) · [Download bilingual CSV](index/overlap.csv)
+
+Can a machine sense the value of a thought before it knows what that thought means?
 
 Imagine sending a colleague a single sentence from a page you both just read. Every word was already there. What you added was a **choice**. Something about this sentence deserves a second look.
 

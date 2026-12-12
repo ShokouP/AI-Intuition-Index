@@ -20,15 +20,21 @@
 <main id="home" class="wrap">
 <section class="hero">
 <div class="intro">
-<div class="eyebrow"><i></i> Mathematical Foundations of Machine Intuition</div>
+<div class="eyebrow"><i></i> Twinkle · Mathematical Foundations of Machine Intuition</div>
 <h1 lang="zh">AI直觉索引<br><span class="accent">AI Intuition Index</span></h1>
-<h2 class="prompt" lang="zh">问题还没成形，哪条线索值得追？</h2>
+<h2 class="prompt" lang="zh">模型能否在求解之前，预判哪些信息和计算将决定求解的成败？</h2>
 <h1 lang="en">AI直觉索引<br><span class="accent">AI Intuition Index</span></h1>
-<h2 class="prompt" lang="en">What deserves a second look before the question exists?</h2>
+<h2 class="prompt" lang="en">Can a model anticipate which information and computations will determine success or failure before it solves a problem?</h2>
 <p lang="zh">从一页熟悉的文字里圈出一句，交给未来的自己。字没变，选择却多传了一条信息。机器能自己做出这种选择吗？</p>
 <p lang="en">Circle a line on a page and send it to your future self. The words were already there. Your choice adds information. Can a machine do this on its own?</p>
-<div class="links"><a class="primary" href="#questions" target="_self"><span lang="zh">探索六个大问题　↓</span><span lang="en">Six questions　↓</span></a><a href="https://github.com/ShokouP/AI-Intuition-Index/blob/main/FOUNDATIONS.md"><span lang="zh">手算推导 ↗</span><span lang="en">Derivations ↗</span></a></div>
-<p class="refs"><a class="jump" href="#neurosis" target="_self"><span lang="zh">专题 · 神经症的定义与模型 ↓</span><span lang="en">Neurosis: Definitions and Models ↓</span></a></p>
+<div class="links">
+<a class="primary" href="#questions" target="_self"><span lang="zh">探索六个大问题　↓</span><span lang="en">Six questions　↓</span></a>
+<a class="jump" href="#prior-work" target="_self"><span lang="zh">检索研究先例 ↓</span><span lang="en">Search prior work ↓</span></a>
+</div>
+<p class="refs">
+<a href="https://github.com/ShokouP/AI-Intuition-Index/blob/main/FOUNDATIONS.md"><span lang="zh">手算推导 ↗</span><span lang="en">Derivations ↗</span></a>
+<a class="jump" href="#neurosis" target="_self"><span lang="zh">专题 · 神经症的定义与模型 ↓</span><span lang="en">Neurosis: Definitions and Models ↓</span></a>
+</p>
 </div>
 <div class="demo">
 <div class="kicker"><span lang="zh">可复算例子 · 选盒子</span><span lang="en">Exact example · Two boxes</span><span class="badge">F1</span></div>
@@ -101,6 +107,38 @@
 <a href="https://github.com/ShokouP/AI-Intuition-Index/blob/main/BIG_QUESTIONS/EXTENSIONS.md"><span>20 ↗</span><strong lang="zh">模型与系统子问题</strong><strong lang="en">Engineering questions</strong><small lang="zh">给出可比较的实验条件</small><small lang="en">Conditions for a fair test</small></a>
 <a href="https://github.com/ShokouP/AI-Intuition-Index/blob/main/EVALUATION.md"><span>F1–4 ↗</span><strong lang="zh">复算与实验协议</strong><strong lang="en">Reproduce the results</strong><small lang="zh">精确例子、配对数据与负对照</small><small lang="en">Exact examples and controls</small></a></div>
 </section>
+<section id="prior-work" class="chapter" aria-labelledby="prior-heading">
+<div class="heading">
+<div>
+<h2 id="prior-heading"><span lang="zh">研究先例索引库</span><span lang="en">Prior work index</span></h2>
+<p lang="zh">重合程度按研究问题和方法分级，与文字查重率无关。</p>
+<p lang="en">The levels compare research questions and methods. They do not measure text similarity.</p>
+</div>
+<div class="prior-links">
+<a class="jump" href="https://github.com/ShokouP/AI-Intuition-Index/blob/main/index/OVERLAP.md" data-en-href="https://github.com/ShokouP/AI-Intuition-Index/blob/main/index/OVERLAP.en.md"><span lang="zh">阅读完整目录 ↗</span><span lang="en">Full catalogue ↗</span></a>
+<a class="jump" href="index/overlap.csv" download><span lang="zh">下载 CSV</span><span lang="en">Download CSV</span></a>
+</div>
+</div>
+<fieldset id="prior-filters" disabled>
+<label for="prior-search"><span lang="zh">中英文搜索</span><span lang="en">Search in English or Chinese</span>
+<input id="prior-search" type="search" autocomplete="off" placeholder="题名、编号、关键词或标签"></label>
+<label for="prior-group"><span lang="zh">主题</span><span lang="en">Topic</span>
+<select id="prior-group"></select></label>
+<label for="prior-tier"><span lang="zh">重合程度</span><span lang="en">Overlap</span>
+<select id="prior-tier"></select></label>
+</fieldset>
+<div class="prior-status">
+<p id="prior-count" role="status" tabindex="-1"><span lang="zh">正在载入索引…</span><span lang="en">Loading the index…</span></p>
+<button type="button" id="prior-clear" class="jump" disabled><span lang="zh">清除筛选</span><span lang="en">Clear filters</span></button>
+<button type="button" id="prior-retry" class="jump" hidden><span lang="zh">重新加载</span><span lang="en">Retry</span></button>
+</div>
+<div id="prior-results"></div>
+<div id="prior-pages" hidden>
+<button type="button" id="prior-prev"><span lang="zh">← 上一页</span><span lang="en">← Previous</span></button>
+<span id="prior-page"></span>
+<button type="button" id="prior-next"><span lang="zh">下一页 →</span><span lang="en">Next →</span></button>
+</div>
+</section>
 <article id="neurosis" class="chapter">
 <div class="heading">
 <div>
@@ -133,4 +171,5 @@
 </main>
 <footer class="wrap"><span lang="zh">这里的数值来自概率计算。真实模型能否自主找到线索，仍待检验。</span><span lang="en">Values are exact probabilities. Autonomous discovery by a model remains an open test.</span><a href="https://github.com/ShokouP/AI-Intuition-Index/issues"><span lang="zh">提交反例 ↗</span><span lang="en">Share a counterexample ↗</span></a></footer>
 <script src="site/twinkle.js"></script>
+<script src="site/prior.js"></script>
 </body></html>

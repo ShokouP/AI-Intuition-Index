@@ -6,6 +6,7 @@
 
 | 我要做什么 | 从这里开始 | 证据状态 |
 |---|---|---|
+| 查某个想法已有谁做过 | [双语检索](https://shokou1-twinkle.static.hf.space/#prior-work) · [完整目录](index/OVERLAP.md) · [CSV](index/overlap.csv) | 逐条区分直接先例、部分重合、背景，以及实际核对范围 |
 | 选一个值得反驳的问题 | [大问题专区 / Big Questions](BIG_QUESTIONS/README.md) | 6 个研究问题，每页区分先例、待检验项和放弃条件 |
 | 把问题落到模型上 | [20 项数学与工程子问题](BIG_QUESTIONS/EXTENSIONS.md) | 研究义务和对照清单 |
 | 核对哪些已有先例 | [63 份来源](index/SOURCES.md) · [可下载 CSV](index/sources.csv) | 30 份定位到正文，33 份按摘要筛查 |

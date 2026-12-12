@@ -4,6 +4,7 @@
 
 | Resource | How to use it |
 |---|---|
+| [Bilingual search](https://shokou1-twinkle.static.hf.space/#prior-work) · [Full catalogue](index/OVERLAP.en.md) · [CSV](index/overlap.csv) | Compare direct precedents, partial overlap and background, with evidence labels and what remains open. |
 | [Big Questions](BIG_QUESTIONS/README.en.md) | Six research directions. Each links to an individual brief with an objection or failure condition. |
 | [Engineering checklist](BIG_QUESTIONS/EXTENSIONS.md) | 20 operational subproblems covering action semantics, learning, transfer, service budgets and interactions. |
 | [Prior work](index/SOURCES.en.md) · [Bilingual CSV](index/sources.csv) | 63 linked sources. 30 checked at a specific passage and 33 screened at abstract level. |
