@@ -9,6 +9,10 @@ function initPriorWork() {
   const results = document.getElementById("prior-results");
   const clear = document.getElementById("prior-clear");
   const retry = document.getElementById("prior-retry");
+  const share = document.getElementById("prior-share");
+  const copied = document.getElementById("prior-copied");
+  const manual = document.getElementById("prior-manual");
+  const linkField = document.getElementById("prior-link");
   const pages = document.getElementById("prior-pages");
   const previous = document.getElementById("prior-prev");
   const next = document.getElementById("prior-next");
@@ -95,6 +99,10 @@ function initPriorWork() {
   function render() {
     const english = language === "en";
     filters.disabled = state !== "ready" || !entries.length;
+    share.disabled = filters.disabled;
+    share.hidden = state === "error";
+    copied.textContent = "";
+    manual.hidden = true;
     retry.hidden = state !== "error";
     clear.hidden = state === "error";
     if (state === "loading") {
@@ -119,9 +127,10 @@ function initPriorWork() {
     if (!matches.length && entries.length) {
       count.textContent += english ? " · Try a different query or clear filters." : "。请换个关键词或清除筛选。";
     }
+    const totalPages = Math.ceil(matches.length / pageSize);
+    page = Math.min(page, Math.max(0, totalPages - 1));
     const start = page * pageSize;
     results.replaceChildren(...matches.slice(start, start + pageSize).map(entryRow));
-    const totalPages = Math.ceil(matches.length / pageSize);
     pages.hidden = totalPages <= 1;
     previous.disabled = page === 0;
     next.disabled = page + 1 >= totalPages;
@@ -145,7 +154,49 @@ function initPriorWork() {
     setOptions(topic, english ? "All topics" : "全部主题", topics);
     setOptions(level, english ? "All levels" : "全部重合程度",
       Object.entries(tiers).map(([key, label]) => [key, label[language]]));
-    render();
+  }
+
+  function restoreSearch() {
+    const params = new URLSearchParams(location.search);
+    search.value = params.get("q") || "";
+    const group = (params.get("group") || params.get("topic") || "").toUpperCase();
+    const tier = (params.get("tier") || "").toLowerCase();
+    if (entries.some(entry => entry.group === group)) topic.value = group;
+    if (Object.hasOwn(tiers, tier)) level.value = tier;
+    const requested = Number(params.get("page"));
+    page = Number.isSafeInteger(requested) && requested > 0 ? requested - 1 : 0;
+    if (!location.hash && (search.value || topic.value || level.value || page)) {
+      document.getElementById("prior-work").scrollIntoView();
+    }
+  }
+
+  function searchUrl() {
+    const url = new URL("https://shokou1-twinkle.static.hf.space/");
+    if (search.value) url.searchParams.set("q", search.value);
+    if (topic.value) url.searchParams.set("group", topic.value);
+    if (level.value) url.searchParams.set("tier", level.value);
+    if (page) url.searchParams.set("page", page + 1);
+    url.searchParams.set("lang", language);
+    url.hash = "prior-work";
+    return url.href;
+  }
+
+  async function copySearch() {
+    const url = searchUrl();
+    copied.textContent = "";
+    manual.hidden = true;
+    try {
+      await navigator.clipboard.writeText(url);
+      if (url === searchUrl()) {
+        copied.textContent = language === "en" ? "Search link copied." : "检索链接已复制。";
+      }
+    } catch {
+      if (url !== searchUrl()) return;
+      linkField.value = url;
+      manual.hidden = false;
+      linkField.focus();
+      linkField.select();
+    }
   }
 
   function restart() {
@@ -162,7 +213,7 @@ function initPriorWork() {
 
   async function load() {
     state = "loading";
-    localize();
+    render();
     try {
       const response = await fetch("index/overlap.json", {signal: AbortSignal.timeout(15000)});
       if (!response.ok) throw new Error("Index unavailable");
@@ -177,9 +228,14 @@ function initPriorWork() {
       state = "error";
     }
     localize();
+    if (state === "ready") restoreSearch();
+    render();
   }
 
-  document.getElementById("language").addEventListener("click", localize);
+  document.getElementById("language").addEventListener("click", () => {
+    localize();
+    render();
+  });
   search.addEventListener("input", restart);
   topic.addEventListener("change", restart);
   level.addEventListener("change", restart);
@@ -191,6 +247,9 @@ function initPriorWork() {
   previous.addEventListener("click", () => movePage(-1));
   next.addEventListener("click", () => movePage(1));
   retry.addEventListener("click", load);
+  share.addEventListener("click", copySearch);
+  linkField.addEventListener("click", () => linkField.select());
+  localize();
   load();
 }
 

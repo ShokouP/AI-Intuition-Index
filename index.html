@@ -3,7 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="AI直觉索引 · AI Intuition Index。六个大问题，一次关于信号、答案与行动的可复算实验。">
+<meta name="description" content="模型能否在求解之前，预判哪些信息和计算将决定求解的成败？在 Twinkle 按主题和重合程度检索 243 条中英研究记录，逐项对照已有成果和待检验的问题。">
+<meta name="referrer" content="no-referrer">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Twinkle · AI直觉索引 · AI Intuition Index">
+<meta property="og:description" content="模型能否在求解之前，预判哪些信息和计算将决定求解的成败？按主题与重合程度检索 243 条研究记录，查看原文定位和待检验项。">
+<meta property="og:image" content="https://shokou1-twinkle.static.hf.space/site/twinkle-card-zh.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Twinkle 两盒硬币算例。提示猜中盒号的概率为 75%，按提示选盒的答对率为 7/8，固定选盒为 3/4。">
+<meta property="og:image" content="https://shokou1-twinkle.static.hf.space/site/twinkle-card-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Twinkle’s two-box example. A 75% reliable hint raises answer accuracy from 3/4 with a fixed box to 7/8 with the suggested box.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Twinkle · AI Intuition Index">
+<meta name="twitter:description" content="Can a model anticipate which information and computations will determine success or failure before it solves a problem? Search 243 entries by topic and overlap.">
+<meta name="twitter:image" content="https://shokou1-twinkle.static.hf.space/site/twinkle-card-en.png">
 <title>AI直觉索引 · AI Intuition Index</title>
 <base target="_blank">
 <link rel="stylesheet" href="site/twinkle.css">
@@ -34,6 +50,7 @@
 <p class="refs">
 <a href="https://github.com/ShokouP/AI-Intuition-Index/blob/main/FOUNDATIONS.md"><span lang="zh">手算推导 ↗</span><span lang="en">Derivations ↗</span></a>
 <a class="jump" href="#neurosis" target="_self"><span lang="zh">专题 · 神经症的定义与模型 ↓</span><span lang="en">Neurosis: Definitions and Models ↓</span></a>
+<a href="https://github.com/ShokouP/AI-Intuition-Index/blob/main/SHARE.md#中文" data-en-href="https://github.com/ShokouP/AI-Intuition-Index/blob/main/SHARE.md#english"><span lang="zh">分享卡片 ↗</span><span lang="en">Share cards ↗</span></a>
 </p>
 </div>
 <div class="demo">
@@ -129,9 +146,17 @@
 </fieldset>
 <div class="prior-status">
 <p id="prior-count" role="status" tabindex="-1"><span lang="zh">正在载入索引…</span><span lang="en">Loading the index…</span></p>
+<div class="prior-links">
+<button type="button" id="prior-share" class="jump" disabled><span lang="zh">复制检索链接</span><span lang="en">Copy search link</span></button>
 <button type="button" id="prior-clear" class="jump" disabled><span lang="zh">清除筛选</span><span lang="en">Clear filters</span></button>
 <button type="button" id="prior-retry" class="jump" hidden><span lang="zh">重新加载</span><span lang="en">Retry</span></button>
 </div>
+</div>
+<p id="prior-copied" role="status"></p>
+<label id="prior-manual" for="prior-link" hidden>
+<span lang="zh">请手动复制此链接</span><span lang="en">Copy this link manually</span>
+<input type="text" id="prior-link" readonly autocomplete="off">
+</label>
 <div id="prior-results"></div>
 <div id="prior-pages" hidden>
 <button type="button" id="prior-prev"><span lang="zh">← 上一页</span><span lang="en">← Previous</span></button>

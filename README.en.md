@@ -8,6 +8,10 @@
 
 [Search prior work](https://shokou1-twinkle.static.hf.space/#prior-work) · [Findings and open tests](index/OVERLAP.en.md) · [Download bilingual CSV](index/overlap.csv)
 
+If you remove a document the model has read, will it search for something different next? Will its final answer change? Start with [the document removal experiment in FC-07](https://shokou1-twinkle.static.hf.space/?q=FC-07&lang=en#prior-work) or browse [17 studies on forecasting the value of evidence and computation](https://shokou1-twinkle.static.hf.space/?group=FC&lang=en#prior-work).
+
+[Share this index](SHARE.md#english) · [English graphic](site/twinkle-card-en.png) · [中文图解](site/twinkle-card-zh.png)
+
 Can a machine sense the value of a thought before it knows what that thought means?
 
 Imagine sending a colleague a single sentence from a page you both just read. Every word was already there. What you added was a **choice**. Something about this sentence deserves a second look.

@@ -30,8 +30,7 @@ function draw() {
 p.addEventListener("input", draw);
 wait.addEventListener("change", draw);
 el("reset").addEventListener("click", () => {p.value = "75"; wait.checked = false; draw();});
-lang.addEventListener("click", () => {
-  const toEnglish = document.documentElement.lang !== "en";
+function setLanguage(toEnglish) {
   document.documentElement.lang = toEnglish ? "en" : "zh-CN";
   lang.textContent = toEnglish ? "中文" : "English";
   lang.setAttribute("aria-label", toEnglish ? "切换到中文" : "Switch to English");
@@ -39,5 +38,6 @@ lang.addEventListener("click", () => {
     link.href = toEnglish ? english : chinese;
   }
   draw();
-});
-draw();
+}
+lang.addEventListener("click", () => setLanguage(document.documentElement.lang !== "en"));
+setLanguage(new URLSearchParams(location.search).get("lang") === "en");

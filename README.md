@@ -8,6 +8,10 @@
 
 [在线检索研究先例](https://shokou1-twinkle.static.hf.space/#prior-work) · [逐篇对照与未决问题](index/OVERLAP.md) · [下载双语 CSV](index/overlap.csv)
 
+删掉一篇读过的文档，模型下一步会查什么，最后的答案会变吗？从 [FC-07 的删文档实验](https://shokou1-twinkle.static.hf.space/?q=FC-07#prior-work)读起，或浏览[预测证据与计算收益的 17 项研究](https://shokou1-twinkle.static.hf.space/?group=FC#prior-work)。
+
+[分享这份索引](SHARE.md) · [中文图解](site/twinkle-card-zh.png) · [English graphic](site/twinkle-card-en.png)
+
 一台机器读完一页东西，还说不清自己想问什么。它能不能先圈出一句，留给未来的自己再想一遍？
 
 假如你看过一长段推导，过了一会儿，只把其中一句原封不动地发给另一位研究者。你没有增加一个字，却传递了一个选择。**为什么偏偏是这一句？**

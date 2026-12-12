@@ -82,7 +82,7 @@ h1 .accent{font:normal clamp(36px,4.55vw,63px)/1.12 Georgia,serif;letter-spacing
   border:0;
 }
 #prior-filters label{display:grid;grid-template-columns:minmax(0,1fr);gap:5px;min-width:0}
-#prior-filters input,#prior-filters select{
+#prior-filters input,#prior-filters select,#prior-link{
   width:100%;
   min-width:0;
   height:46px;
@@ -99,6 +99,8 @@ h1 .accent{font:normal clamp(36px,4.55vw,63px)/1.12 Georgia,serif;letter-spacing
 .prior-status button,#prior-pages button{min-height:42px;font-size:14px}
 #prior-work button:disabled{color:var(--muted);opacity:.65;cursor:default}
 #prior-count{scroll-margin:12px}
+#prior-copied:not(:empty),#prior-manual{margin:0 0 16px;color:var(--accent);font-size:14px}
+#prior-manual{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
 .prior-entry{
   display:grid;
   grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);
