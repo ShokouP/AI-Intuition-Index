@@ -4,6 +4,8 @@
 
 [大问题专区](BIG_QUESTIONS/README.md) · [已有研究](index/SOURCES.md) · [数学基础](FOUNDATIONS.md) · [复算与实验](EVALUATION.md) · [全部索引](INDEX.md) · [在线体验](https://huggingface.co/spaces/Shokou1/Twinkle)
 
+[《大模型的数学机制与自适应计算》](editions/2026-12-13/README.md) · [阅读 PDF](editions/2026-12-13/book/reader.pdf) · 2026-12-13
+
 > **Twinkle** · 模型能否在求解之前，预判哪些信息和计算将决定求解的成败？
 
 [在线检索研究先例](https://shokou1-twinkle.static.hf.space/#prior-work) · [逐篇对照与未决问题](index/OVERLAP.md) · [下载双语 CSV](index/overlap.csv)

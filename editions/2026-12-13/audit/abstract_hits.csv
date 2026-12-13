@@ -1,0 +1,484 @@
+﻿arxiv,match,title,link
+2501.02162,report,Optimizing Sequence Alignment with Scored NFAs,https://arxiv.org/abs/2501.02162
+2501.03675,image,SMIR: Efficient Synthetic Data Pipeline To Improve Multi-Image Reasoning,https://arxiv.org/abs/2501.03675
+2501.05767,image,Migician: Revealing the Magic of Free-Form Multi-Image Grounding in Multimodal Large Language Models,https://arxiv.org/abs/2501.05767
+2501.12224,image,TokenVerse: Versatile Multi-concept Personalization in Token Modulation Space,https://arxiv.org/abs/2501.12224
+2501.12617,report,Deep Learning-Based Identification of Inconsistent Method Names: How Far Are We?,https://arxiv.org/abs/2501.12617
+2501.13620,image,A Cognitive Paradigm Approach to Probe the Perception-Reasoning Interface in VLMs,https://arxiv.org/abs/2501.13620
+2501.14510,image,Deep-BrownConrady: Prediction of Camera Calibration and Distortion Parameters Using Deep Learning and Synthetic Data,https://arxiv.org/abs/2501.14510
+2501.15831,McNemar,Skull-stripping induces shortcut learning in MRI-based Alzheimer's disease classification,https://arxiv.org/abs/2501.15831
+2501.16085,image,ARFlow: Autoregressive Flow with Hybrid Linear Attention,https://arxiv.org/abs/2501.16085
+2502.19973,image,Can Large Language Models Unveil the Mysteries? An Exploration of Their Ability to Unlock Information in Complex Scenarios,https://arxiv.org/abs/2502.19973
+2502.20577,image,InstaFace: Identity-Preserving Facial Editing with Single Image Inference,https://arxiv.org/abs/2502.20577
+2503.12271,image,Reflect-DiT: Inference-Time Scaling for Text-to-Image Diffusion Transformers via In-Context Reflection,https://arxiv.org/abs/2503.12271
+2503.14504,image,Aligning Multimodal LLM with Human Preference: A Survey,https://arxiv.org/abs/2503.14504
+2503.14996,report,"Right Answer, Wrong Score: Uncovering the Inconsistencies of LLM Evaluation in Multiple-Choice Question Answering",https://arxiv.org/abs/2503.14996
+2503.15406,image,Visual Persona: Foundation Model for Full-Body Human Customization,https://arxiv.org/abs/2503.15406
+2503.18018,McNemar,Lost in Cultural Translation: Do LLMs Struggle with Math Across Cultural Contexts?,https://arxiv.org/abs/2503.18018
+2503.23605,identification,Partial Transportability for Domain Generalization,https://arxiv.org/abs/2503.23605
+2504.00255,report,SciReplicate-Bench: Benchmarking LLMs in Agent-driven Algorithmic Reproduction from Research Papers,https://arxiv.org/abs/2504.00255
+2504.08441,image,SARFormer -- An Acquisition Parameter Aware Vision Transformer for Synthetic Aperture Radar Data,https://arxiv.org/abs/2504.08441
+2504.10778,report,Deciphering Spin-Parity Assignments of Nuclear Levels,https://arxiv.org/abs/2504.10778
+2504.13765,McNemar,Modeling L1 Influence on L2 Pronunciation: An MFCC-Based Framework for Explainable Machine Learning and Pedagogical Feedback,https://arxiv.org/abs/2504.13765
+2504.14373,image,SEGA: Drivable 3D Gaussian Head Avatar from a Single Image,https://arxiv.org/abs/2504.14373
+2504.16499,image,PRaDA: Projective Radial Distortion Averaging,https://arxiv.org/abs/2504.16499
+2505.10533,image,Enhancing Multi-Image Question Answering via Submodular Subset Selection,https://arxiv.org/abs/2505.10533
+2505.13010,McNemar,To Bias or Not to Bias: Detecting bias in News with bias-detector,https://arxiv.org/abs/2505.13010
+2505.15931,report,AllMetrics: A Unified Python Library for Standardized Metric Evaluation and Robust Data Validation in Machine Learning,https://arxiv.org/abs/2505.15931
+2505.17156,McNemar,PersonaBOT: Bringing Customer Personas to Life with LLMs and RAG,https://arxiv.org/abs/2505.17156
+2505.19031,image,Medical Large Vision Language Models with Multi-Image Visual Ability,https://arxiv.org/abs/2505.19031
+2505.24182,image,Seeing is Not Reasoning: MVPBench for Graph-based Evaluation of Multi-path Visual Physical CoT,https://arxiv.org/abs/2505.24182
+2506.00082,report,An AI-powered Knowledge Hub for Potato Functional Genomics,https://arxiv.org/abs/2506.00082
+2506.03144,image,MERIT: Multilingual Semantic Retrieval with Interleaved Multi-Condition Query,https://arxiv.org/abs/2506.03144
+2506.06643,image,Dark Channel-Assisted Depth-from-Defocus from a Single Image,https://arxiv.org/abs/2506.06643
+2506.06727,image,VisioMath: Benchmarking Figure-based Mathematical Reasoning in LMMs,https://arxiv.org/abs/2506.06727
+2506.07218,McNemar,Perception-R1: Advancing Multimodal Reasoning Capabilities of MLLMs via Visual Perception Reward,https://arxiv.org/abs/2506.07218
+2506.12339,McNemar,"SheetMind: Actions Set Accuracy, Agents Set the Failure Mode",https://arxiv.org/abs/2506.12339
+2506.12727,image,Efficient multi-view training for 3D Gaussian Splatting,https://arxiv.org/abs/2506.12727
+2506.15212,McNemar,LLM vs. SAST: A Technical Analysis on Detecting Coding Bugs of GPT4-Advanced Data Analysis,https://arxiv.org/abs/2506.15212
+2506.16890,report,From Lab to Factory: Pitfalls and Guidelines for Self-/Unsupervised Defect Detection on Low-Quality Industrial Images,https://arxiv.org/abs/2506.16890
+2506.18882,image,Light of Normals: Unified Feature Representation for Universal Photometric Stereo,https://arxiv.org/abs/2506.18882
+2506.20112,McNemar,A Multi-Pass Large Language Model Framework for Precise and Efficient Radiology Report Error Detection,https://arxiv.org/abs/2506.20112
+2506.20964,image,Evidence-based diagnostic reasoning with multi-agent copilot for human pathology,https://arxiv.org/abs/2506.20964
+2506.23366,report,"Density, asymmetry and citation dynamics in scientific literature",https://arxiv.org/abs/2506.23366
+2507.01278,McNemar,Evaluating Large Language Models for Multimodal Simulated Ophthalmic Decision-Making in Diabetic Retinopathy and Glaucoma Screening,https://arxiv.org/abs/2507.01278
+2507.04051,image,"Generate, Refine, and Encode: Leveraging Synthesized Novel Samples for On-the-Fly Fine-Grained Category Discovery",https://arxiv.org/abs/2507.04051
+2507.04903,report,BackFed: An Efficient & Standardized Benchmark Suite for Backdoor Attacks in Federated Learning,https://arxiv.org/abs/2507.04903
+2507.16065,report,Handcrafted vs. Deep Radiomics vs. Fusion vs. Deep Learning: A Comprehensive Review of Machine Learning -Based Cancer Outcome Prediction in PET and SPECT Imaging,https://arxiv.org/abs/2507.16065
+2507.17467,report,Probing Vision-Language Understanding through the Visual Entailment Task: promises and pitfalls,https://arxiv.org/abs/2507.17467
+2507.18881,image,Perspective from a Higher Dimension: Can 3D Geometric Priors Help Visual Floorplan Localization?,https://arxiv.org/abs/2507.18881
+2508.04412,McNemar,Beyond Pixels: Exploring DOM Downsampling for LLM-Based Web Agents,https://arxiv.org/abs/2508.04412
+2508.04899,report,Honest and Reliable Evaluation and Expert Equivalence Testing of Automated Neonatal Seizure Detection,https://arxiv.org/abs/2508.04899
+2508.12461,McNemar,Is GPT-OSS Good? A Comprehensive Evaluation of OpenAI's Latest Open Source Models,https://arxiv.org/abs/2508.12461
+2508.13607,identification,Bounding Causal Effects and Counterfactuals,https://arxiv.org/abs/2508.13607
+2508.20707,McNemar,Can News Predict the Direction of Oil Price Volatility? A Language Model Approach with SHAP Explanations,https://arxiv.org/abs/2508.20707
+2508.21389,report,AllSummedUp: un framework open-source pour comparer les metriques d'evaluation de resume,https://arxiv.org/abs/2508.21389
+2509.09190,image,VQualA 2025 Challenge on Visual Quality Comparison for Large Multimodal Models: Methods and Results,https://arxiv.org/abs/2509.09190
+2509.10337,report,Exact Generalisation Error Exposes Benchmarks Skew Graph Neural Networks Success (or Failure),https://arxiv.org/abs/2509.10337
+2509.14464,report,Not What the Doctor Ordered: Surveying LLM-based De-identification and Quantifying Clinical Information Loss,https://arxiv.org/abs/2509.14464
+2509.17924,McNemar,Medical priority fusion: achieving dual optimization of sensitivity and interpretability in nipt anomaly detection,https://arxiv.org/abs/2509.17924
+2509.19743,report,Rectified Decoupled Dataset Distillation: A Closer Look for Fair and Comprehensive Evaluation,https://arxiv.org/abs/2509.19743
+2509.21788,image,MIRG-RL: Multi-Image Reasoning and Grounding with Reinforcement Learning,https://arxiv.org/abs/2509.21788
+2509.21871,image,Unlocking the Essence of Beauty: Advanced Aesthetic Reasoning with Relative-Absolute Policy Optimization,https://arxiv.org/abs/2509.21871
+2509.23643,image,Griffin: Generative Reference and Layout Guided Image Composition,https://arxiv.org/abs/2509.23643
+2509.24841,McNemar,A Hierarchical Error Framework for Reliable Automated Coding in Communication Research: Applications to Health and Political Communication,https://arxiv.org/abs/2509.24841
+2509.25350,image,The Case for Space: Estimating Precise Time Delays from Ground- and Space-Based Observations of Lensed Supernovae with Glimpse,https://arxiv.org/abs/2509.25350
+2509.26382,image,Impact of Large-Scale Structure along Line-of-Sight on Time-Delay Cosmography,https://arxiv.org/abs/2509.26382
+2510.00163,identification,Partial Identification Approach to Counterfactual Fairness Assessment,https://arxiv.org/abs/2510.00163
+2510.06679,image,DreamOmni2: Multimodal Instruction-based Editing and Generation,https://arxiv.org/abs/2510.06679
+2510.08709,identification,Prior-Free Blackwell,https://arxiv.org/abs/2510.08709
+2510.09148,image,Detecting dark matter substructure with lensed quasars in optical bands,https://arxiv.org/abs/2510.09148
+2510.09510,image,MRMR: A Realistic and Expert-Level Multidisciplinary Benchmark for Reasoning-Intensive Multimodal Retrieval,https://arxiv.org/abs/2510.09510
+2510.10946,identification,Identifying treatment effects on categorical outcomes in IV models,https://arxiv.org/abs/2510.10946
+2511.01047,McNemar,HAFixAgent: History-Aware Agentic Program Repair,https://arxiv.org/abs/2511.01047
+2511.03108,report,miniF2F-Lean Revisited: Reviewing Limitations and Charting a Path Forward,https://arxiv.org/abs/2511.03108
+2511.03768,image,What's in Common? Multimodal Models Hallucinate When Reasoning Across Scenes,https://arxiv.org/abs/2511.03768
+2511.16940,image,MultiPriv: Benchmarking Individual-Level Privacy Reasoning in Vision-Language Models,https://arxiv.org/abs/2511.16940
+2511.18007,image,Is Complete Labeling Necessary? Understanding Active Learning in Longitudinal Medical Imaging,https://arxiv.org/abs/2511.18007
+2511.22843,image,Breaking the Visual Shortcuts in Multimodal Knowledge-Based Visual Question Answering,https://arxiv.org/abs/2511.22843
+2512.01816,image,Envision: Benchmarking Unified Understanding & Generation for Causal World Process Insights,https://arxiv.org/abs/2512.01816
+2512.04660,image,I2I-Bench: A Comprehensive Benchmark Suite for Image-to-Image Editing Models,https://arxiv.org/abs/2512.04660
+2512.07015,McNemar,FVA-RAG: Falsification-Verification Alignment for Mitigating Sycophantic Hallucinations,https://arxiv.org/abs/2512.07015
+2512.08115,identification,Robust Counterfactuals in Centralized Schools Choice Systems: Addressing Gender Inequality in STEM Education,https://arxiv.org/abs/2512.08115
+2512.08437,McNemar,"Public EV Charging Choices: How Users Trade Off Time, Price, and Renewable Energy",https://arxiv.org/abs/2512.08437
+2512.08980,image,Training Multi-Image Vision Agents via End2End Reinforcement Learning,https://arxiv.org/abs/2512.08980
+2512.12718,image,Spinal Line Detection for Posture Evaluation through Train-ing-free 3D Human Body Reconstruction with 2D Depth Images,https://arxiv.org/abs/2512.12718
+2512.14896,McNemar,DrugRAG: Enhancing Pharmacy LLM Performance Through A Novel Retrieval-Augmented Generation Pipeline,https://arxiv.org/abs/2512.14896
+2512.15738,McNemar,Hybrid Quantum-Classical Ensemble Learning for S\&P 500 Directional Prediction,https://arxiv.org/abs/2512.15738
+2512.16918,image,AdaTooler-V: Adaptive Tool-Use for Images and Videos,https://arxiv.org/abs/2512.16918
+2512.22258,McNemar,Logic Sketch Prompting (LSP): A Deterministic and Interpretable Prompting Method,https://arxiv.org/abs/2512.22258
+2512.24000,McNemar,WISE: Web Information Satire and Fakeness Evaluation,https://arxiv.org/abs/2512.24000
+2601.00322,image,Depth-Synergized Mamba Meets Memory Experts for All-Day Image Reflection Separation,https://arxiv.org/abs/2601.00322
+2601.03988,McNemar,Using Small Language Models to Reverse-Engineer Machine Learning Pipelines Structures,https://arxiv.org/abs/2601.03988
+2601.06423,McNemar,Does Inference Scaling Improve Reasoning Faithfulness? A Multi-Model Analysis of Self-Consistency Tradeoffs,https://arxiv.org/abs/2601.06423
+2601.10611,image,Molmo2: Open Weights and Data for Vision-Language Models with Video Understanding and Grounding,https://arxiv.org/abs/2601.10611
+2601.12148,McNemar,Many Hands Make Light Work: An LLM-based Multi-Agent System for Detecting Malicious PyPI Packages,https://arxiv.org/abs/2601.12148
+2602.01797,McNemar,"ORCH: many analyses, one merge-a deterministic multi-agent orchestrator for discrete-choice reasoning with EMA-guided routing",https://arxiv.org/abs/2602.01797
+2602.05178,McNemar,Benchmarking Artificial Intelligence Models for Daily Coastal Hypoxia Forecasting,https://arxiv.org/abs/2602.05178
+2602.05746,McNemar,Learning to Inject: Automated Prompt Injection via Reinforcement Learning,https://arxiv.org/abs/2602.05746
+2602.07787,McNemar,Do Multi-Agents Dream of Electric Screens? Achieving 100% on AndroidWorld Through Task Decomposition,https://arxiv.org/abs/2602.07787
+2602.10144,McNemar,When LLMs get significantly worse: A statistical approach to detect model degradations,https://arxiv.org/abs/2602.10144
+2602.11073,image,Chatting with Images for Introspective Visual Thinking,https://arxiv.org/abs/2602.11073
+2602.14095,McNemar,NEST: Nascent Encoded Steganographic Thoughts,https://arxiv.org/abs/2602.14095
+2602.16061,identification,AI-Generated Measurements for Identification and Inference with Missing Data: A Weak Shadow Variable Approach,https://arxiv.org/abs/2602.16061
+2602.16741,McNemar,Can Adversarial Code Comments Fool AI Security Reviewers -- Large-Scale Empirical Study of Comment-Based Attacks and Defenses Against LLM Code Analysis,https://arxiv.org/abs/2602.16741
+2602.20292,report,Quantifying the Expectation-Realisation Gap for Agentic AI Systems,https://arxiv.org/abs/2602.20292
+2602.20681,identification,Statistical Inference in Causal Partial Identification with Smooth Densities,https://arxiv.org/abs/2602.20681
+2602.21517,image,Which Tool Response Should I Trust? Tool-Expertise-Aware Chest X-ray Agent with Multimodal Agentic Learning,https://arxiv.org/abs/2602.21517
+2602.23292,image,PGVMS: A Prompt-Guided Unified Framework for Virtual Multiplex IHC Staining with Pathological Semantic Learning,https://arxiv.org/abs/2602.23292
+2603.06671,report,ERP-RiskBench: Leakage-Safe Ensemble Learning for Financial Risk,https://arxiv.org/abs/2603.06671
+2603.07048,image,Looking Back and Forth: Cross-Image Attention Calibration and Attentive Preference Learning for Multi-Image Hallucination Mitigation,https://arxiv.org/abs/2603.07048
+2603.19756,report,Extraction of tabulated statistical results with tableParser,https://arxiv.org/abs/2603.19756
+2603.20172,McNemar,Measuring Faithfulness Depends on How You Measure: Classifier Sensitivity in LLM Chain-of-Thought Evaluation,https://arxiv.org/abs/2603.20172
+2603.20252,McNemar,FinReflectKG -- HalluBench: GraphRAG Hallucination Benchmark for Financial Question Answering Systems,https://arxiv.org/abs/2603.20252
+2603.25222,report,Translation or Recitation? Calibrating Evaluation Scores for Machine Translation of Extremely Low-Resource Languages,https://arxiv.org/abs/2603.25222
+2603.28558,McNemar,"T-Norm Operators for EU AI Act Compliance Classification: An Empirical Comparison of Lukasiewicz, Product, and G\""odel Semantics in a Neuro-Symbolic Reasoning System",https://arxiv.org/abs/2603.28558
+2603.28769,McNemar,Spark-LLM-Eval: A Distributed Framework for Statistically Rigorous Large Language Model Evaluation,https://arxiv.org/abs/2603.28769
+2604.02155,McNemar,Brief Is Better: Non-Monotonic Chain-of-Thought Budget Effects in Function-Calling Language Agents,https://arxiv.org/abs/2604.02155
+2604.06846,McNemar,MedDialBench: Benchmarking LLM Diagnostic Robustness under Parametric Adversarial Patient Behaviors,https://arxiv.org/abs/2604.06846
+2604.07705,report,Vision-Language Navigation for Aerial Robots: Towards the Era of Large Language Models,https://arxiv.org/abs/2604.07705
+2604.10293,McNemar,Impact of Validation Strategy on Machine Learning Performance in EEG-Based Alcoholism Classification,https://arxiv.org/abs/2604.10293
+2604.10506,image,A Progressive Training Strategy for Embodied Vision-Language Models to Mitigate Spatio-Temporal Hallucinations,https://arxiv.org/abs/2604.10506
+2604.12213,McNemar,Modality-Native Routing in Agent-to-Agent Networks: A Multimodal A2A Protocol Extension,https://arxiv.org/abs/2604.12213
+2604.13057,McNemar,A Multi-Model Approach to English-Bangla Sentiment Classification of Government Mobile Banking App Reviews,https://arxiv.org/abs/2604.13057
+2604.13400,McNemar,Classical Machine Learning Baselines for Deepfake Audio Detection on the Fake-or-Real Dataset,https://arxiv.org/abs/2604.13400
+2604.14433,image,Zero-Ablation Overstates Register Content Dependence in DINO Vision Transformers,https://arxiv.org/abs/2604.14433
+2604.15376,McNemar,Zoom Consistency: A Free Confidence Signal in Multi-Step Visual Grounding Pipelines,https://arxiv.org/abs/2604.15376
+2604.16421,McNemar,Measuring Representation Robustness in Large Language Models for Geometry,https://arxiv.org/abs/2604.16421
+2604.18567,McNemar,Latent Phase-Shift Rollback: Inference-Time Error Correction via Residual Stream Monitoring and KV-Cache Steering,https://arxiv.org/abs/2604.18567
+2604.21282,McNemar,Strategic Heterogeneous Multi-Agent Architecture for Cost-Effective Code Vulnerability Detection,https://arxiv.org/abs/2604.21282
+2604.22273,McNemar,"Self-Correction as Feedback Control: Error Dynamics, Stability Thresholds, and Prompt Interventions in LLMs",https://arxiv.org/abs/2604.22273
+2604.23398,McNemar,When Corrective Hints Hurt: Prompt Design in Reasoner-Guided Repair of LLM Overcaution on Entailed Negations under OWL~2~DL,https://arxiv.org/abs/2604.23398
+2604.23801,McNemar,Domain Fine-Tuning vs. Retrieval-Augmented Generation for Medical Multiple-Choice Question Answering: A Controlled Comparison at the 4B-Parameter Scale,https://arxiv.org/abs/2604.23801
+2604.23972,McNemar,Quantum Knowledge Graph: Modeling Context-Dependent Triplet Validity,https://arxiv.org/abs/2604.23972
+2604.25478,report,Practical Insights into Fair Comparison and Evaluation Frame for Neutral-Atom Compilers,https://arxiv.org/abs/2604.25478
+2604.25685,McNemar,Robustness Evaluation of a Foundation Segmentation Model Under Simulated Domain Shifts in Abdominal CT: Implications for Health Digital Twin Deployment,https://arxiv.org/abs/2604.25685
+2604.25884,image,QCalEval: Benchmarking Vision-Language Models for Quantum Calibration Plot Understanding,https://arxiv.org/abs/2604.25884
+2605.01654,image,Limit Properties at Critical Indices of Linear Canonical Riesz Potentials and Their Applications to Security of Multi-Image Encryption,https://arxiv.org/abs/2605.01654
+2605.01911,report,SurgCheck: Do Vision-Language Models Really Look at Images in Surgical VQA?,https://arxiv.org/abs/2605.01911
+2605.01945,report,PepSpecBench: A Unified Evaluation Benchmark for Peptide Tandem Mass Spectrometry Prediction,https://arxiv.org/abs/2605.01945
+2605.02073,McNemar,Enhanced LLM Reasoning by Optimizing Reward Functions with Search-Driven Reinforcement Learning,https://arxiv.org/abs/2605.02073
+2605.02363,McNemar,When Correct Isn't Usable: Improving Structured Output Reliability in Small Language Models,https://arxiv.org/abs/2605.02363
+2605.04412,image,Structured 3D Latents Are Surprisingly Powerful: Unleashing Generalizable Style with 2D Diffusion,https://arxiv.org/abs/2605.04412
+2605.04885,report,A Comparative Study of PyCaret AutoML and CNN-BiLSTM for Binary Hate Speech Detection in Indonesian Twitter,https://arxiv.org/abs/2605.04885
+2605.05161,McNemar,Wasserstein-Aligned Localisation for VLM-Based Distributional OOD Detection in Medical Imaging,https://arxiv.org/abs/2605.05161
+2605.06191,report,Systematic Evaluation of Large Language Models for Post-Discharge Clinical Action Extraction,https://arxiv.org/abs/2605.06191
+2605.06643,report,Are We Making Progress in Multimodal Domain Generalization? A Comprehensive Benchmark Study,https://arxiv.org/abs/2605.06643
+2605.06669,McNemar,Evaluating Prompt Injection Defenses for Educational LLM Tutors: Security-Usability-Latency Trade-offs,https://arxiv.org/abs/2605.06669
+2605.07342,McNemar,Mage: Multi-Axis Evaluation of LLM-Generated Executable Game Scenes Beyond Compile-Pass Rate,https://arxiv.org/abs/2605.07342
+2605.10440,McNemar,TourMart: A Parametric Audit Instrument for Commission Steering in LLM Travel Agents,https://arxiv.org/abs/2605.10440
+2605.11143,McNemar,ClinicalBench: Stress-Testing Assertion-Aware Retrieval for Cross-Admission Clinical QA on MIMIC-IV,https://arxiv.org/abs/2605.11143
+2605.11867,report,When Brains Disagree: Biological Ambiguity Underlies the Challenge of Amyloid PET Synthesis from Structural MRI,https://arxiv.org/abs/2605.11867
+2605.12840,identification,Decision Support for Marketplace Policies under Incomplete Evidence: From Replay to Launch Readiness,https://arxiv.org/abs/2605.12840
+2605.12924,identification,IV-ICL: Bounding Causal Effects with Instrumental Variables via In-Context Learning,https://arxiv.org/abs/2605.12924
+2605.13173,image,OxyEcomBench: Benchmarking Multimodal Foundation Models across E-Commerce Ecosystems,https://arxiv.org/abs/2605.13173
+2605.14165,McNemar,DSTAN-Med: Dual-Channel Spatiotemporal Attention with Physiological Plausibility Filtering for False Data Injection Attack Detection in IoT-Based Medical Devices,https://arxiv.org/abs/2605.14165
+2605.16923,image,Neuroscience-inspired Staged Representation Learning with Disentangled Coarse- and Fine-Grained Semantics for EEG Visual Decoding,https://arxiv.org/abs/2605.16923
+2605.17630,image,SegRAG: Retrieval Augmented Spatial Prompting for Open Vocabulary Semantic Segmentation,https://arxiv.org/abs/2605.17630
+2605.17962,image,FinDocMRE: A Benchmark for Document-Level Financial Multimodal Reasoning Evaluation,https://arxiv.org/abs/2605.17962
+2605.18583,McNemar,Overeager Coding Agents: Measuring Out-of-Scope Actions on Benign Tasks,https://arxiv.org/abs/2605.18583
+2605.18647,McNemar,Federated Naive Bayes with Real Mixture of Gaussians and Institutional Governance Regularization for Network Intrusion Detection,https://arxiv.org/abs/2605.18647
+2605.18700,image,A Large-Scale Study on the Accuracy vs Cost Trade-offs of Training and Evaluation Settings in Fine-Grained Image Recognition,https://arxiv.org/abs/2605.18700
+2605.18915,image,DMN: A Compositional Framework for Jailbreaking Multimodal LLMs with Multi-Image Inputs,https://arxiv.org/abs/2605.18915
+2605.19537,report,The Silent Hyperparameter: Quantifying the Impact of Inference Backends on LLM Reproducibility,https://arxiv.org/abs/2605.19537
+2605.19826,McNemar,Explainable Wastewater Digital Twins: Adaptive Context-Conditioned Structured Simulators with Self-Falsifying Decision Support,https://arxiv.org/abs/2605.19826
+2605.20713,image,SAVER: Selective As-Needed Vision Evidence for Multimodal Information Extraction,https://arxiv.org/abs/2605.20713
+2605.25235,McNemar,Constraint-Anchored Attribution: Feasibility-Certified Counterfactuals and Bonferroni-PAC Sufficient Subsets for Neural CO Policies,https://arxiv.org/abs/2605.25235
+2605.25420,McNemar,SomaliBench Eval: Measuring English-to-Somali Refusal Gaps in Open-Weight Language Models,https://arxiv.org/abs/2605.25420
+2605.27955,McNemar,Skill-as-Pseudocode: Refactoring Skill Libraries to Pseudocode for LLM Agents,https://arxiv.org/abs/2605.27955
+2605.28820,image,From Pixels to Words -- Towards Native One-Vision Models at Scale,https://arxiv.org/abs/2605.28820
+2605.29579,image,ReactBench: A Cause-Driven Benchmark for Multimodal Hallucination via Systematic Evaluation,https://arxiv.org/abs/2605.29579
+2605.29738,McNemar,Multi-Legal-Bench: When the Answer Is in the Input. Label Leakage in Legal Benchmarks Built from Court Registries,https://arxiv.org/abs/2605.29738
+2605.31312,image,Learning from Fine-Grained Visual Discrepancies: Mitigating Multimodal Hallucinations via In-Context Visual Contrastive Optimization,https://arxiv.org/abs/2605.31312
+2606.01334,image,HOLA: Holistic Multi-Modal Alignment for Open-Set 3D Recognition,https://arxiv.org/abs/2606.01334
+2606.01435,McNemar,Reliable Post-Retrieval Assembly for Agent Memory: Separating Evidence Extraction from Policy Execution,https://arxiv.org/abs/2606.01435
+2606.01472,McNemar,Hierarchical Online Prompt Mutation with Dual-Loop Feedback for Guardrailed Evidence Document Generation: A Production-Evaluation Case Study,https://arxiv.org/abs/2606.01472
+2606.02287,report,CityTrajBench: A Unified Benchmark for City-Scale Vehicle Trajectory Generation,https://arxiv.org/abs/2606.02287
+2606.03576,McNemar,AutoTail-BSFGM: Class-Balance-Aware Fine-Tuning for Chinese Scholarly Text Classification,https://arxiv.org/abs/2606.03576
+2606.06434,report,rsx: A high-performance streaming toolkit for RAD-seq sex determination,https://arxiv.org/abs/2606.06434
+2606.06660,McNemar,AEGIS: A Backup Reflex for Physical AI,https://arxiv.org/abs/2606.06660
+2606.08098,McNemar,When Does Delegation Beat Majority? A Delegation-Based Aggregator for Multi-Sample LLM Inference,https://arxiv.org/abs/2606.08098
+2606.09410,McNemar,"Capacity, Not Format: Rethinking Structured Reasoning Failures",https://arxiv.org/abs/2606.09410
+2606.09474,report,Training-Free Generalized Few-Shot Segmentation through Open-Vocabulary Semantic Arbitration,https://arxiv.org/abs/2606.09474
+2606.09497,report,Experimental Validation of Skull Acoustic Modelling Strategies for Transcranial Focused Ultrasound Simulation: A Cross-Comparison Study,https://arxiv.org/abs/2606.09497
+2606.09603,McNemar,Automated IEP Generation from Traditional Chinese Parent-Teacher Interviews via Corpus-Grounded Feature Diffusion,https://arxiv.org/abs/2606.09603
+2606.09809,report,Evaluation Cards: An Interpretive Layer for AI Evaluation Reporting,https://arxiv.org/abs/2606.09809
+2606.09900,McNemar,"Less Context, More Accuracy: A Bi-Temporal Memory Engine for LLM Agents Where a Lean Retrieved Context Beats the Full History",https://arxiv.org/abs/2606.09900
+2606.10299,McNemar,What Spatial Memory Must Store: Occlusion as the Test for Language-Agent Memory,https://arxiv.org/abs/2606.10299
+2606.11745,image,From Prompts to Tokens: Internalizing Causal Supervision in Vision-Language Model for Multi-Image Causal Reasoning,https://arxiv.org/abs/2606.11745
+2606.13156,report,Iterative Visual Thinking and the Self-Correction Mirage in VLM Grounding,https://arxiv.org/abs/2606.13156
+2606.13436,report,Evaluation Sovereignty in Metadata-Driven Classification: A Multi-Track Framework for Weakly Supervised Information Systems,https://arxiv.org/abs/2606.13436
+2606.13918,McNemar,Bayesian-Calibrated Detection of Hallucinated Package Imports in AI-Assisted Code,https://arxiv.org/abs/2606.13918
+2606.15031,identification,Partial Identification from LLM Prompts,https://arxiv.org/abs/2606.15031
+2606.15547,McNemar,EcoBin: A Two-Stage Deep Convolutional Neural Network for Contamination-Aware Waste Classification,https://arxiv.org/abs/2606.15547
+2606.16364,McNemar,Looking Is Not Picking: An Attention-Segment Account of Tool-Selection Failures in LLM Agents,https://arxiv.org/abs/2606.16364
+2606.16845,McNemar,Robust Dual-Signal Fusion: Hybrid Neuro-Symbolic Gating with Compressed Chain-of-Thought Refinement for Irony Detection in Social Media Texts,https://arxiv.org/abs/2606.16845
+2606.17188,McNemar,Not Truly Multilingual: Script Consistency as a Missing Dimension in VLM Evaluation,https://arxiv.org/abs/2606.17188
+2606.17412,image,Enhancing Pathological VLMs with Cross-scale Reasoning,https://arxiv.org/abs/2606.17412
+2606.18302,McNemar,"Protein-Based Fish Species Identification: Dataset, Models, and Insights from Native Bangladeshi Fish",https://arxiv.org/abs/2606.18302
+2606.19222,McNemar,Mechanism-Guided Selective Unlearning for RLVR-Induced Reasoning,https://arxiv.org/abs/2606.19222
+2606.19626,McNemar,Toten: A Knowledge-Based System For Structure-Preserving Representation Of Physical Quantities And Technical Notation In Brazilian Portuguese,https://arxiv.org/abs/2606.19626
+2606.19782,McNemar,AgentFinVQA: A Deployable Multi-Agent Pipeline for Auditable Financial Chart QA,https://arxiv.org/abs/2606.19782
+2606.20077,image,The Hidden Evolution of Disguised Visual Context inside the VLM,https://arxiv.org/abs/2606.20077
+2606.20769,McNemar,FirstPass: Grounding AI Scientific Judgment in Multi-Round Editorial Outcomes,https://arxiv.org/abs/2606.20769
+2606.20912,identification,Root Cause Analysis with Latent Confounders using Partial Ancestral Graphs,https://arxiv.org/abs/2606.20912
+2606.22308,McNemar,Specificity- and Calibration-Aware Breast Ultrasound Segmentation via Entropy-Guided Boundary Supervision,https://arxiv.org/abs/2606.22308
+2606.23740,McNemar,Weight-Space Geometry of Offline Reasoning Training,https://arxiv.org/abs/2606.23740
+2606.23767,McNemar,"One Ruler: A Same-Hands Re-Evaluation of Bivariate Causal Direction on Tuebingen, with a Parameter-Free Compression Baseline",https://arxiv.org/abs/2606.23767
+2606.24112,image,ReMMD: Realistic Multilingual Multi-Image Agentic Verification for Multimodal Misinformation Detection,https://arxiv.org/abs/2606.24112
+2606.24370,McNemar,When Helpfulness Overrides Causal Caution: Context-Dependent Suppression and Recovery in LLMs,https://arxiv.org/abs/2606.24370
+2606.26100,McNemar,HierBias: Context-Conditioned Hierarchical Media Bias Detection with Multi-Task Type Classification,https://arxiv.org/abs/2606.26100
+2606.26422,report,Estimating Uncertainty in Classifier Performance with Applications to Large Language Models and Nested Data,https://arxiv.org/abs/2606.26422
+2606.26783,report,"Reproducibility Study of ""AlphaEdit: Null-Space Constrained Knowledge Editing for Language Models""",https://arxiv.org/abs/2606.26783
+2606.27472,McNemar,Supersede: Diagnosing and Training the Memory-Update Gap in LLM Agents,https://arxiv.org/abs/2606.27472
+2606.28374,McNemar,Recursive Self-Evolving Agents via Held-Out Selection,https://arxiv.org/abs/2606.28374
+2606.28666,McNemar,Why Trust Your Agent? Empirical Security Gains from TRiSM-Guided Agentic Workflows in Healthcare,https://arxiv.org/abs/2606.28666
+2606.29278,McNemar,The Complexity Ceiling Benchmark: A Multi-Domain Evaluation of Sequential Reasoning Under Depth Scaling,https://arxiv.org/abs/2606.29278
+2606.29337,report,W4A4 Quantization for Inference on Wan2.2-I2V-A14B,https://arxiv.org/abs/2606.29337
+2606.29733,McNemar,How far do on-premises open LLMs get on Text-to-SQL? A cross-family size and technique frontier on BIRD,https://arxiv.org/abs/2606.29733
+2606.29977,McNemar,A multi-architecture study of specificity refinement and false-positive mechanism analysis in prostate MRI,https://arxiv.org/abs/2606.29977
+2606.30430,report,CAN We Trust Your Results? A Cross-Dataset Study of Automotive IDS Evaluation,https://arxiv.org/abs/2606.30430
+2606.31630,McNemar,"Calibration, Not Compilation: Detecting and Repairing Misspecified Probabilistic Programs Written by Language Models",https://arxiv.org/abs/2606.31630
+2607.00968,McNemar,Quantifying the Affective Gap: A Zero-Shot Evaluation of LLMs on Fine-Grained Emotion Taxonomies,https://arxiv.org/abs/2607.00968
+2607.02271,image,AGVBench: A Reliability-Oriented Benchmark of Data Augmentation for Vein Recognition,https://arxiv.org/abs/2607.02271
+2607.02873,McNemar,Determinants and Limits of LLM Security-Tool Orchestration: A Study with HexStrike-AI,https://arxiv.org/abs/2607.02873
+2607.03062,report,Lightweight Polyp Segmentation via a Gain-Aware Prediction-Space Recursive Controller,https://arxiv.org/abs/2607.03062
+2607.03643,image,Model Confidence-Guided Multi-Image Fusion of Fundus Images for Diabetic Retinopathy Diagnosis,https://arxiv.org/abs/2607.03643
+2607.07724,McNemar,Uncertainty-gated selection for block-sparse attention,https://arxiv.org/abs/2607.07724
+2607.08203,report,Metrics or Mirage? An Audit of Evaluation Inconsistencies in Colonoscopy Polyp Segmentation Benchmarks,https://arxiv.org/abs/2607.08203
+2607.08573,McNemar,SHAP-Weighted Cross-Modal Expert Fusion for Emotion and Sentiment Recognition: Evidence and Limits,https://arxiv.org/abs/2607.08573
+2607.09493,McNemar,Shared Selective Persistent Memory for Agentic LLM Systems,https://arxiv.org/abs/2607.09493
+2607.09691,McNemar,What Context Does a Coding Agent Actually Need to Act?,https://arxiv.org/abs/2607.09691
+2607.09804,McNemar,Trivial Prompt Reframing Bypasses Safety Guardrails in Google\'s MedGemma-4B,https://arxiv.org/abs/2607.09804
+2607.10814,McNemar,Auditing Belief-Conditioned LLM Agents in Hidden-Information Social Deduction Games,https://arxiv.org/abs/2607.10814
+2607.11317,McNemar,Calibrated e-CUSUM Decoding for Quantized Reasoning Models: Why Token Log-Probability Is the Wrong Observable for Decoding Monitors,https://arxiv.org/abs/2607.11317
+2607.11963,report,Evaluating Reliability in Machine Learning Models for Early Chronic Kidney Disease Prediction: A Systematic Review of Data Leakage and Predictor Stability,https://arxiv.org/abs/2607.11963
+2607.12248,McNemar,When Directional Accuracy Lies: A Base-Rate-Honest Benchmark for LoRA-Adapted TimesFM on Equity Forecasting,https://arxiv.org/abs/2607.12248
+2607.13305,McNemar,Accuracy Without Grounding: Diagnosing Visual Dependency Dissociation in Video LLM Benchmarks,https://arxiv.org/abs/2607.13305
+2607.13689,McNemar,Barnamala: Parameter-Efficient Handwritten Devanagari Recognition at Benchmark Saturation,https://arxiv.org/abs/2607.13689
+2607.14520,McNemar,Moment-Resolved Readout and Reservoir Diversity in Nonequilibrium Langevin Computing,https://arxiv.org/abs/2607.14520
+2607.16997,McNemar,PriorProof: A Point-in-Time Measure of Technique Novelty for Formal Proofs,https://arxiv.org/abs/2607.16997
+2607.19476,McNemar,"Detect Early, Escalate Rarely: Anytime Detection of AI-Generated Video from the Compressed Bitstream",https://arxiv.org/abs/2607.19476
+2607.20478,McNemar,Verifier-First Evaluation of Agentic LLMs for Infrastructure-as-Code Generation,https://arxiv.org/abs/2607.20478
+2607.21927,McNemar,RIS-Kernel: A Model-Agnostic Architecture for Long-Context LLM Inference via Sparse Attention,https://arxiv.org/abs/2607.21927
+2607.23346,McNemar,SPRKD: Effective Knowledge Distillation for Deep Neural Networks via Saddle Region Approximation,https://arxiv.org/abs/2607.23346
+2607.23386,McNemar,Confidently Wrong: Exception Chain Collapse in Frontier LLM Rule Evaluation,https://arxiv.org/abs/2607.23386
+2607.23929,McNemar,MemTX: Transactional Belief Commit for Stateful Agent Memory,https://arxiv.org/abs/2607.23929
+2607.24298,image,UMI3D: Robust 3D Generation on Unconstrained Multi-Image Inputs via Simultaneous Focus Cross-Attention Routing,https://arxiv.org/abs/2607.24298
+2607.24371,McNemar,Closed-Loop Validation-Repair for Healthcare Interoperability: A Multi-Model Study of Schema Compliance in Clinical LLMs,https://arxiv.org/abs/2607.24371
+2607.25440,McNemar,Liver Lesion Detection with Task-Specific Organ-Level Tube Current Modulation: A Retrospective Reader Study,https://arxiv.org/abs/2607.25440
+2607.25589,McNemar,Forensic Reproducibility Audit of a Radiology Vision-Language Model Benchmark: From Intended Protocol to Released Artifact,https://arxiv.org/abs/2607.25589
+2607.27421,McNemar,Selecting Open-Weight Language Models for Zero-Shot Intent Classification: A Systematic Evaluation of 41 Models,https://arxiv.org/abs/2607.27421
+2607.28367,report,How Benchmarks Mis-Score Computer-Use Agents,https://arxiv.org/abs/2607.28367
+2607.28399,McNemar,"Why Are GUI Agents Correct but Late? Decode on the Decision-Time Critical Path, Tested with Pre-Compiled Policy Trees",https://arxiv.org/abs/2607.28399
+2608.00932,McNemar,Gaokerena: A Small Persian Medical Language Model Family,https://arxiv.org/abs/2608.00932
+2608.01043,McNemar,Decoy Images Amplify Caption-Mediated Defenses Against Encoded Jailbreaks,https://arxiv.org/abs/2608.01043
+2608.02063,McNemar,Cross-Fitted Residual Utility for Primary-Preserving Cognitive Decision Correction in Automatic Modulation Classification,https://arxiv.org/abs/2608.02063
+2608.02665,McNemar,Single Canonical Prompts Underestimate LLM Safety's Surface-Form Sensitivity,https://arxiv.org/abs/2608.02665
+2608.02687,McNemar,PolicyGuard: Prompt-Configurable Semantic DLP for LLM Coding Agents,https://arxiv.org/abs/2608.02687
+2608.03471,report,Hi-Token: Hierarchical Coordinate Tokenization for Generative Visual Grounding,https://arxiv.org/abs/2608.03471
+2608.03826,image,Geo-Embed: Towards Unified Multimodal Embeddings for Urban Understanding,https://arxiv.org/abs/2608.03826
+2608.04137,McNemar,An Approach for Embedding-Guided Function Reuse Detection in Embedded C Software,https://arxiv.org/abs/2608.04137
+2608.04772,McNemar,Guideline-as-Oracle: Zero-Annotation Training of an Ophthalmic Telephone Triage Agent,https://arxiv.org/abs/2608.04772
+2608.07167,McNemar,NiyamAI - An Intent-Bound AI Agent with Cryptographically Verifiable Guardrails using Zero-Knowledge Proofs,https://arxiv.org/abs/2608.07167
+2608.07481,McNemar,Cross-Model Humor Preference Modeling with Cards Against Humanity,https://arxiv.org/abs/2608.07481
+2608.07498,McNemar,Knowing You Is Everything: LLM Agents Achieve Near-Perfect Profile-Consistent Reaction Prediction in Social Media Simulation,https://arxiv.org/abs/2608.07498
+2608.07543,McNemar,Performance of large language models in the optical diagnosis of colorectal polyps,https://arxiv.org/abs/2608.07543
+2608.07813,McNemar,"When the Judge Should Not Decide: Evidence-Locked, Non-Compensatory Selection Bounds LLM-Judge Failure in Reasoning Pipelines",https://arxiv.org/abs/2608.07813
+2608.08236,McNemar,LatticeMind: A Conflict-Aware Memory Primitive for Multi-Agent Systems,https://arxiv.org/abs/2608.08236
+2608.08503,McNemar,MathShikkha: A Controlled Study of Answer-Only and Chain-of-Thought Supervision for Bangla Mathematical Reasoning in Small Language Models,https://arxiv.org/abs/2608.08503
+2608.08589,McNemar,RobustDefect-LLM: Explainable and Robustness-Aware Industrial Surface Defect Classification with Decision Support and AI-Assisted Reporting,https://arxiv.org/abs/2608.08589
+2608.09942,McNemar,When Chain-of-Thought Helps and When It Hurts: An Empirical Investigation of the Serial-Depth Bottleneck in LLM Reasoning,https://arxiv.org/abs/2608.09942
+2608.12150,McNemar,Who Thinks Best Depends on How Long You Let Them: Budget-Dependent Rankings in LLM Evaluation,https://arxiv.org/abs/2608.12150
+2608.12220,image,SCOUT: Unlocking Enhanced Spatial Reasoning via Structured Chain-of-Thought and Multi-Objective Process Reward,https://arxiv.org/abs/2608.12220
+2608.12611,report,From Visual Widgets to UI Code: Efficient Tool-Grounded Generation,https://arxiv.org/abs/2608.12611
+2608.13459,McNemar,CAPRI: Contract-Aware Proof Repair for Isabelle,https://arxiv.org/abs/2608.13459
+2608.13564,McNemar,Inducing Reward-Free Judging Rubrics that Reduce Over-Crediting in Agent Evaluation,https://arxiv.org/abs/2608.13564
+2608.14741,image,PolyComp: A Polycube-based Benchmark for Compositional 3D Spatial Reasoning in Multimodal Models,https://arxiv.org/abs/2608.14741
+2608.14838,McNemar,The Recall Trap: A Recall-Maximizing Retriever Configuration Reduces Issue Resolution in Fixed-Budget Code Context,https://arxiv.org/abs/2608.14838
+2608.16295,McNemar,"Executable Code Knowledge: Code as a Native, Validation-Carrying Knowledge Representation for AI Coding Agents",https://arxiv.org/abs/2608.16295
+2608.16663,McNemar,Bounded Semantic Planning and Deterministic Compilation for Reliable Enterprise Text-to-SQL,https://arxiv.org/abs/2608.16663
+2608.17784,McNemar,Blinded sample size review for McNemar's test based on primary and surrogate endpoints,https://arxiv.org/abs/2608.17784
+2608.18578,McNemar,Compress and Forget: bitsandbytes Quantization Amplifies Proactive Interference in LLMs,https://arxiv.org/abs/2608.18578
+2608.19564,McNemar,"Remember, Verify, or Ask? Evaluating Memory Decisions at Reuse Time",https://arxiv.org/abs/2608.19564
+2608.20627,McNemar,When Failures Propagate: Causal Failure Attribution in Agentic Retrieval-Augmented Generation,https://arxiv.org/abs/2608.20627
+2608.21595,McNemar,"Perturb the Thought, Not the Pixels: Latent-Space Rollout Diversification for Reinforcement Learning of Vision-Language Models",https://arxiv.org/abs/2608.21595
+2608.22752,McNemar,The Compaction Cliff in Long-Running AI Agent Memory,https://arxiv.org/abs/2608.22752
+2608.22802,McNemar,SDoH-Aware Narrative Anchoring Bias in Medical LLMs for Trustworthy Clinical Decision Support,https://arxiv.org/abs/2608.22802
+2608.23078,McNemar,AgentWeave: Routing Before Reasoning for Efficient Function Calling in Tool-Rich Language Models,https://arxiv.org/abs/2608.23078
+2608.23370,McNemar,Walking on the DARKSIDE,https://arxiv.org/abs/2608.23370
+2608.24105,report,DRRG: A Discrete Diffusion Framework for Radiology Report Generation,https://arxiv.org/abs/2608.24105
+2608.24188,McNemar,Paritok-4B: Intent-Conditioned Context Compression for Coding Agents,https://arxiv.org/abs/2608.24188
+2608.24888,report,SimGuide: Typed Multi-Context User Representations for Preference-Conditioned Agent Planning,https://arxiv.org/abs/2608.24888
+2608.26106,McNemar,A Statistical-Finance Benchmark for Same-Day Directional Stock Prediction: Walk-Forward Evidence from SPY,https://arxiv.org/abs/2608.26106
+2608.26192,McNemar,Comparing Chunking and Embedding Strategies for Turkish RAG Systems,https://arxiv.org/abs/2608.26192
+2608.27239,McNemar,An Offline Smartphone Check for Drug Interactions and Past Reactions in Handwritten Prescriptions: A Technical Feasibility Study in Rural Bangladeshi Outpatient Care,https://arxiv.org/abs/2608.27239
+2608.28596,report,Paper Pilot: A Human-in-the-Loop Expert System for Evidence-Traceable Scientific Manuscript Generation in Applied Sciences,https://arxiv.org/abs/2608.28596
+2608.29800,McNemar,Source-Dependent Deference in Medical Imaging Agents Under Falsified Findings: A Pilot Audit,https://arxiv.org/abs/2608.29800
+2608.29937,McNemar,AcrossWAM1.0:A Modular Latent World-Action Stack for Compact Robot Policies,https://arxiv.org/abs/2608.29937
+2608.30929,McNemar,Annotated Surrogate Retrieval for Polish Statutory Law,https://arxiv.org/abs/2608.30929
+2609.00341,image,Multi-image Overlap Stitching and Automatic Image Construction for Coherent X-ray Imaging,https://arxiv.org/abs/2609.00341
+2609.01084,report,Hardware Acceleration of Block-Diffusion LLM for Edge Devices,https://arxiv.org/abs/2609.01084
+2609.01556,McNemar,"Retrieved but not ranked: surface-form bias in structural retrieval, from mathematics to agent trajectories",https://arxiv.org/abs/2609.01556
+2609.01865,McNemar,ExecRetrieval: Measuring the Functional-Correctness Gap in Code-Embedding Retrieval,https://arxiv.org/abs/2609.01865
+2609.03156,McNemar,"Compound Prompt Constraints in LLM Code Generation: A Factorial Study of Format, Persona, and Urgency",https://arxiv.org/abs/2609.03156
+2609.04123,report,ATIBA: Grounded Integrity and Quality Checking for Research Papers,https://arxiv.org/abs/2609.04123
+2609.05139,McNemar,NS-ST-GraphRAG: Neuro-Symbolic Spatio-Temporal GraphRAG for Literary Knowledge Processing,https://arxiv.org/abs/2609.05139
+2609.05171,image,WeAgent-MMGenEdit: A Full-Stack Recipe for Multimodal Agentic Image Generation and Editing,https://arxiv.org/abs/2609.05171
+2609.05328,report,Embedded Graph Flows for Categorical Graph Generation,https://arxiv.org/abs/2609.05328
+2609.06811,identification,Measuring GEO Visibility: Prompt Corpora Define the Answer Market,https://arxiv.org/abs/2609.06811
+2609.07762,McNemar,Pre-Whitening and BCJR Posterior Distillation for Bi-LSTM Detection in Faster-than-Nyquist Signaling,https://arxiv.org/abs/2609.07762
+2609.07939,image,Bottom-up Modeling of Repeated Elements via Single Image Analysis-by-Synthesis,https://arxiv.org/abs/2609.07939
+2609.09001,McNemar,"Deposon: An Auditable, Conservation-Guaranteed, Game-Theoretically Tested Scattering Layer over LLM Reasoning Paths",https://arxiv.org/abs/2609.09001
+2609.10355,report,Why Is Video Still So Expensive? A Survey of Inference-Efficiency Mechanisms in Video and Audiovisual LLMs,https://arxiv.org/abs/2609.10355
+2609.10356,image,Spot-the-shift: Evaluating Grounded Image Difference Captioning of Long-term Changes,https://arxiv.org/abs/2609.10356
+2609.11180,McNemar,SemVerBench: Benchmarking LLM Comprehension of Version-Constraint Resolution Semantics,https://arxiv.org/abs/2609.11180
+2609.12724,report,Prism-SQA: An Interpretable and Adaptable Neural Framework for Surface Electromyography Quality Assessment,https://arxiv.org/abs/2609.12724
+2609.12875,McNemar,"What an odour descriptor corpus can and cannot measure: valence, attenuation, and the ceiling of the public record",https://arxiv.org/abs/2609.12875
+2609.13239,image,Abstract-LoRA: Unlocking Single-Image Style Transfer through Targeted U-Net Block Training,https://arxiv.org/abs/2609.13239
+2609.13341,report,GrassTop: Grassmannian k-mer Topology for Viral Classification and Phylogenetic Analysis,https://arxiv.org/abs/2609.13341
+2609.13597,identification,"Same Book, Different Fills: Partial Identification of FIFO Execution from Aggregate Order Books",https://arxiv.org/abs/2609.13597
+2609.13856,McNemar,ShopEase: A Generative AI-Based Multi-Agent Framework for Intelligent Enterprise Customer Support Using Hybrid Retrieval-Augmented Generation,https://arxiv.org/abs/2609.13856
+2609.13890,McNemar,Learning How Much to Collaborate: Difficulty-Aware Topology Selection for Multi-Agent Code Generation,https://arxiv.org/abs/2609.13890
+2609.14565,report,TATK: Triple-Aware Top-K Learning with Knowledge-Grounded Verification for LLM-based Sequential Recommendation,https://arxiv.org/abs/2609.14565
+2609.14835,McNemar,ABDS: Classifying Protocol Divergence Causes via AS-Boundary Correlation,https://arxiv.org/abs/2609.14835
+2609.15818,report,Atria Dawn: The Dawn of Agentic Superintelligence,https://arxiv.org/abs/2609.15818
+2609.16012,image,MechReason: Benchmarking Multi-Image Multi-Hop Reasoning in Mechanical Engineering,https://arxiv.org/abs/2609.16012
+2609.17138,McNemar,"From Foundation Embeddings to Cropland Maps: Label Efficiency, Temporal Transferability and Independent Human Validation",https://arxiv.org/abs/2609.17138
+2609.17394,McNemar,"Coding Agents Have Converged: Why the SWE-bench Leaderboard Can No Longer Order Its Top Entries, and What to Measure Instead",https://arxiv.org/abs/2609.17394
+2609.22111,report,Beyond the Text: Verifying That Agent-Written Papers Are Backed by Their Artifacts,https://arxiv.org/abs/2609.22111
+2609.22212,McNemar,A Channel-Boosted Multi-Agent System with Iterative Consultation for Document Sensitivity Classification,https://arxiv.org/abs/2609.22212
+2609.22219,McNemar,"Knowing, and Saying It Only When Asked: LLM Endognostics and the Schizognosis of Minerva-7B",https://arxiv.org/abs/2609.22219
+2609.22705,McNemar,"Analyzing Public Discourse on Urbanism: Topic Clustering, Sentiment Analysis and Retrieval-Augmented Generation using YouTube Comments",https://arxiv.org/abs/2609.22705
+2609.22723,McNemar,ANI-Gamut: Benchmarking Agent Reliability across the Gamut of Agent-Network Interface Abstractions,https://arxiv.org/abs/2609.22723
+2609.23042,McNemar,Secrets That Survive Everything: Runtime Credential Exposure in Production Web Applications,https://arxiv.org/abs/2609.23042
+2609.23301,McNemar,Accurate Distributed Tracing for Large-Scale AI Infrastructure: Time Synchronization as a Foundation for Reliable Observability,https://arxiv.org/abs/2609.23301
+2609.25528,McNemar,Evaluating Shaker for Flaky Test Detection in Python Projects,https://arxiv.org/abs/2609.25528
+2609.26233,McNemar,The Temporal Moderation Gap: Text-to-Video Safety Filters Are Blind to Harm in Motion,https://arxiv.org/abs/2609.26233
+2609.26879,image,EPIMETHEUS: Effective point spread function inferred from mosaics,https://arxiv.org/abs/2609.26879
+2609.27890,McNemar,RelCheck: Dual-Evidence Spatial Grounding for VLM Hallucination Correction,https://arxiv.org/abs/2609.27890
+2609.28007,McNemar,Evaluating Open-Weight LLMs for Turkish Domain Documents Under Retrieval and Hardware Constraints,https://arxiv.org/abs/2609.28007
+2609.29952,McNemar,Augur: A Synthetic Decision Lab for Rehearsing Reactions to Product and Policy Changes,https://arxiv.org/abs/2609.29952
+2609.30568,McNemar,Nearest but Not Dearest: Shared Curator-Feedback Infrastructure for Content-Only Search and Recommendation,https://arxiv.org/abs/2609.30568
+2609.31678,McNemar,When Keywords Drop but Classifiers Hold: Soft Refusals under KV Cache Compression,https://arxiv.org/abs/2609.31678
+2609.31749,McNemar,Fusion Under Component Failure: Negative Results and Failure Modes in Ensemble AI-Generated Image Detection,https://arxiv.org/abs/2609.31749
+2609.32042,McNemar,"Quantization Thresholds Replicate, Failure Modes Do Not: A Three-Model Study of Agentic Tool Use in Polish from 8-bit to 2-bit",https://arxiv.org/abs/2609.32042
+2609.32352,image,EyeVQA: Benchmarking Ophthalmic Vision-Language Models from Recognition to Spatial Grounding,https://arxiv.org/abs/2609.32352
+2609.32513,McNemar,Cross-Domain Few-Shot Writer Adaptation for Real-World Handwritten Mathematical Expression Recognition,https://arxiv.org/abs/2609.32513
+2609.33005,McNemar,Safety-Constrained Cascade Inference for Robust Malaria Cell Classification Under Field Corruptions,https://arxiv.org/abs/2609.33005
+2609.33671,McNemar,COGNIT-Guard: Calibrated Standalone Direct-Decision Guardrails with Heterogeneous CPU-NPU Confidence Cascading under Explicit Latency and False-Positive Constraints,https://arxiv.org/abs/2609.33671
+2609.35865,McNemar,PACT: Pairwise-Anchored Calibrated Tuning for Single-Token Typed Decisions,https://arxiv.org/abs/2609.35865
+2609.36132,identification,Bridge-Anchored Partial Identification of a Target Mean under Outcome-Model Drift,https://arxiv.org/abs/2609.36132
+2609.37456,McNemar,Contact-Adaptive Robotic Ultrasound Probe Control for Tissue Exploration and Continuous Task-Relevant Visualization Using Robot-Free Image-Motion Demonstration,https://arxiv.org/abs/2609.37456
+2609.38983,McNemar,Approval Laundering: Systematizing Approval--Execution Binding Failures in AI Coding-Agent Harnesses,https://arxiv.org/abs/2609.38983
+2609.39325,report,WorkGenesis: Building the Worlds That Teach Agents to Work,https://arxiv.org/abs/2609.39325
+2610.00251,McNemar,The Null Is the Hard Part: Exact Tests for Memorization in Generative Models,https://arxiv.org/abs/2610.00251
+2610.00294,McNemar,LENS-GRF: Permutation-Invariant Lesion Evidence Network with Gated Residual Fusion for Acne Severity Grading and Multi-Rater Clinical Oracle Analysis,https://arxiv.org/abs/2610.00294
+2610.03329,McNemar,SyntaxBench: A Statistical Diagnostic Framework for Character-Level Reasoning in Large Language Models,https://arxiv.org/abs/2610.03329
+2610.03369,McNemar,"Mixture-of-Experts for Cryptocurrency Order Execution: Training Stability, Tail Risk, and Failure Modes",https://arxiv.org/abs/2610.03369
+2610.04146,identification,Partial Identification under Imperfect Measurement: A Distributionally Robust Approach,https://arxiv.org/abs/2610.04146
+2610.04246,report,Benchmarking Psychological Dynamics in Generative Agents,https://arxiv.org/abs/2610.04246
+2610.05732,McNemar,PACMI: Provenance-Aware Cascading Memory Invalidation for Long-Term LLM Agents,https://arxiv.org/abs/2610.05732
+2610.06439,McNemar,Better Call Reward: Reward Hacking as Strategic Abstention in Legal Reasoning Models,https://arxiv.org/abs/2610.06439
+2610.06862,image,Generalizable Robustness Testing of DNN-Based Robotic Navigation Systems via XAI-Guided Search,https://arxiv.org/abs/2610.06862
+2610.08173,McNemar,Beyond the Leaderboard: Multi-Dimensional Evaluation of Dense and Mixture-of-Experts Models for Automated Program Repair,https://arxiv.org/abs/2610.08173
+2610.10261,McNemar,Using Small Language Models to Reverse-Engineer Machine Learning Pipelines Structures,https://arxiv.org/abs/2610.10261
+2610.11015,report,Prompts versus Rules: Auditing and Controlling Speech Naturalness Behaviors in Voice User Simulators,https://arxiv.org/abs/2610.11015
+2610.11344,report,"EvoSim: Learning to Model, Modeling to Learn",https://arxiv.org/abs/2610.11344
+2610.12343,image,Reasoning-Informed Visual Editing,https://arxiv.org/abs/2610.12343
+2610.15117,McNemar,scHFBiMamba: a bidirectional Mamba autoencoder for cardiac disease-state classification from single-nucleus RNA-seq data,https://arxiv.org/abs/2610.15117
+2610.18195,image,Link Both Views: Cross-Image Routing Attention for Dual-Endpoint V2I Beam-Pair Power Prediction,https://arxiv.org/abs/2610.18195
+2610.19564,image,Frame Evidence:A Benchmark for Reference Frames and Visual Evidence in Multi-Image Spatial Reasoning,https://arxiv.org/abs/2610.19564
+2610.20124,report,DreamHMR: From Video Generation to Human Motion Modeling via Structural Focusing,https://arxiv.org/abs/2610.20124
+2610.20561,McNemar,A$^3$PreCore: Robust Rigid Registration for Native FLAIR-Space Brain-Mask Transfer,https://arxiv.org/abs/2610.20561
+2610.20570,McNemar,"Manac\'a-1B-Instruct-2: Reproducible Safety Alignment for a Native Brazilian-Portuguese LLM. Negative DPO Results, a Controlled Composition Scan, and a Silent Failure Mode of the LLM Judge",https://arxiv.org/abs/2610.20570
+2610.21937,image,Flow-CLIP: Image-Conditioned Residual Scoring for CompositionalImage-Text Matching,https://arxiv.org/abs/2610.21937
+2610.23782,McNemar,Enforcing Code Reasoning in Agentic Scaffold for More Effective Issue Resolution,https://arxiv.org/abs/2610.23782
+2610.24503,McNemar,Logical-Space Theory of Ordered-Statistics Decoding for Quantum LDPC Codes,https://arxiv.org/abs/2610.24503
+2610.24962,McNemar,Label-Space Mismatch Distorts Cross-Cohort Evaluation in Breast Cancer Molecular Subtyping,https://arxiv.org/abs/2610.24962
+2610.25516,McNemar,Bud ContextCompact 2.0: Context Compaction for Agent Success and Accuracy with Small Language Models and Constrained Context Windows,https://arxiv.org/abs/2610.25516
+2610.27911,image,MMEnterprise-Bench: Evaluating Enterprise Agents over Evolving Multimodal Records,https://arxiv.org/abs/2610.27911
+2610.30197,McNemar,Alpha: Systematic Fault Injection and Robustness Evaluation for LLM-Driven Embodied Manipulation,https://arxiv.org/abs/2610.30197
+2610.30913,image,Watch and Learn: Teaching Visual In-Context Learning by Removing Textual Shortcuts,https://arxiv.org/abs/2610.30913
+2610.31735,image,Gravitational Lensing of the Bullet Cluster in the CCC+TL Cosmology: A Controlled Proof-of-Concept Study,https://arxiv.org/abs/2610.31735
+2610.32412,McNemar,LeafSkill: Efficient Leaf-Level Action Grounding for Recursive LLM Agents,https://arxiv.org/abs/2610.32412
+2610.32488,identification,Partial Identification of Survival Prediction Performance under Dependent Right Censoring,https://arxiv.org/abs/2610.32488
+2610.32955,McNemar,Measure Before You Train: Typed Decision Models vs. a Classical Baseline vs. a Generative LLM for Routing a Personal Multilingual Inbox,https://arxiv.org/abs/2610.32955
+2610.34127,McNemar,Bug Severity Classification with Fine-Tuned Open LLMs: A Paired Comparison with TF-IDF and CodeBERT Baselines on Eclipse Reports,https://arxiv.org/abs/2610.34127
+2610.35079,McNemar,Toward Fast Human Reaction Modeling from High-Frequency Digital Interaction Data,https://arxiv.org/abs/2610.35079
+2610.36146,image,From Structural Feedback to Prompt Policies: Learning Faithful Text-to-Image Prompt Editors,https://arxiv.org/abs/2610.36146
+2610.37649,identification,Can LLMs Uncover Hidden Physical Laws through Free Exploration?,https://arxiv.org/abs/2610.37649
+2610.38926,image,OneScene-Bench: Do Vision-Language Models Integrate Evidence Across Views?,https://arxiv.org/abs/2610.38926
+2610.39467,image,Calibrating Attention-Based Token Pruning for Efficient Multi-Image Synthesis in UMMs,https://arxiv.org/abs/2610.39467
+2610.39518,report,Category-Anchored Large Language Models for Next POI Recommendation,https://arxiv.org/abs/2610.39518
+2610.40088,image,Neural Blind Deconvolution for Image Scanning Microscopy,https://arxiv.org/abs/2610.40088
+2610.40893,McNemar,"Qistas: A Pre-Registered, Portable Protocol for Fairness Evaluation of Large Language Models",https://arxiv.org/abs/2610.40893
+2611.00120,report,DTP-OPSD: Reinforcement Learning with Distractor-Aware Temporal-Privilege On-Policy Self-Distillation for Temporal Video Grounding,https://arxiv.org/abs/2611.00120
+2611.00323,report,Beyond Semantic IDs: Atomic Creator Tokens for Large-Scale Generative Recommendation,https://arxiv.org/abs/2611.00323
+2611.00351,image,SIEVE: Preserving Cross-Image Evidence via Depth-Aware Token Compression,https://arxiv.org/abs/2611.00351
+2611.00896,McNemar,Verifying Test-State Identity in Paired Evaluation of Vision-Language-Action Models,https://arxiv.org/abs/2611.00896
+2611.01551,report,TopoDPO: Dense Preference Alignment for Structure-Sensitive Aerial Referring Segmentation,https://arxiv.org/abs/2611.01551
+2611.01712,identification,When Disagreement Labels Do Not Identify F1 Rankings,https://arxiv.org/abs/2611.01712
+2611.02334,McNemar,Outdated numeric values from Norwegian statutes and regulations in a further-trained model and its base model: a preregistered paired comparison of Borealis 2 and Gemma 4,https://arxiv.org/abs/2611.02334
+2611.03665,report,Development of tools for all-cause mortality prediction in heart failure patients: a systematic review,https://arxiv.org/abs/2611.03665
+2611.04101,McNemar,Structured Clinical Memory as Context for Probabilistic Decision Models: A Synthetic Evaluation with Jev,https://arxiv.org/abs/2611.04101
+2611.04392,McNemar,Aero-VPA: Few-Step Flow-Matching Control over Non-Reconstructive JEPA Latents for Agile Flight on Edge Hardware,https://arxiv.org/abs/2611.04392
+2611.04624,image,Polyp Matching Using Deep Learning,https://arxiv.org/abs/2611.04624
+2611.04903,image,"Heads That Write, Not Just Point: Image Retrieval Heads in Vision-Language Models",https://arxiv.org/abs/2611.04903
+2611.04997,identification,Auditing Multi-Proxy Explanations of Web User Preferences: Identification Boundaries and Abstention,https://arxiv.org/abs/2611.04997
+2611.05290,McNemar,False Reassurance in LLM Severe-Weather Guidance: A Replayable Evaluation Against Real NWS Alerts,https://arxiv.org/abs/2611.05290
+2611.06047,image,RI-Prune: Relation and Information Aware Visual Token Pruning for Multi-Image Vision-Language Models,https://arxiv.org/abs/2611.06047
+2611.06221,McNemar,FedXCrop: Privacy-Preserving Crop Disease Detection via Federated Learning with Post-Aggregation Explainability under Non-IID Farm Distributions,https://arxiv.org/abs/2611.06221
+2611.06525,McNemar,Construction Contracts for Generated Embedded Domain-Specific Language Programs: A Measurement Protocol and a Conditional Effect,https://arxiv.org/abs/2611.06525
+2611.08048,report,"Performance metrics in machine learning: a scenario-based guide from the confusion matrix to calibration, regression and uncertainty",https://arxiv.org/abs/2611.08048
+2611.08846,report,When F1 Is Not Enough: Auditing Codebooks for LLM-Assisted Annotation,https://arxiv.org/abs/2611.08846
+2611.09327,report,Robust Deep Prototype Classifiers via Lipschitz Training,https://arxiv.org/abs/2611.09327
+2611.09807,McNemar,"Compaction, decay and reinforcement in a two-tier conversational memory: a paired evaluation against retrieval-augmented generation",https://arxiv.org/abs/2611.09807
+2611.09953,McNemar,Confusion-Adaptive Margin Learning for Handwritten Letter Recognition: A Controlled Study on EMNIST Letters,https://arxiv.org/abs/2611.09953
+2611.10249,report,Beyond Frame-Level Accuracy: Analyzing Video-Level Stability in Transformer-Based Deepfake Forensics,https://arxiv.org/abs/2611.10249
+2611.10559,McNemar,CompositionEvidence: Controlling Geometric Evidence for Cinematic Composition Reasoning with Frozen Vision-Language Models,https://arxiv.org/abs/2611.10559
+2611.11985,identification,Trajectory Density Ratios under Weak Support: A Survey across the Sciences,https://arxiv.org/abs/2611.11985
+2611.14209,McNemar,Breakdown of Autoregressive Multi-Step Reasoning Under Concentrated vs. Diffuse Attention Head Dropout,https://arxiv.org/abs/2611.14209
+2611.14418,McNemar,Precision on Demand: Escalating Weight Bits at Uncertain Decoding Steps in a Small Local Model,https://arxiv.org/abs/2611.14418
+2611.14653,report,Establishing Standards for Assessment and Reporting of SNSPD Performance,https://arxiv.org/abs/2611.14653
+2611.14699,McNemar,Conformal Risk Certificates for Portfolio Optimization Under Uncertainty: A Gated Reinforcement-Learning Approach,https://arxiv.org/abs/2611.14699
+2611.16994,identification,Identifiability and partial identification under spatial confounding in additive risk models,https://arxiv.org/abs/2611.16994
+2611.18573,McNemar,LoopSkill: Evidence-Bound Lifecycle Control and the Safety-Liveness Tradeoff in Coding Agents,https://arxiv.org/abs/2611.18573
+2611.19295,McNemar,Optional Traps: An Empirical Study of LLM Agents Against Credential Deception and Alert-Driven Revocation,https://arxiv.org/abs/2611.19295
+2611.19323,identification,The Data Debt of Stockouts: Partial Identification and Minimax-Regret Inventory Control,https://arxiv.org/abs/2611.19323
+2611.19359,McNemar,One Run Is Not Enough: Reminding a small Gemma 4 coding agent of its last finding made no measurable difference in a paired test,https://arxiv.org/abs/2611.19359
+2611.22461,McNemar,Surfacing Disagreement Beats Resolving It: A Gated Ablation Study of Provenance-Weighted Memory for Multi-Agent Debate,https://arxiv.org/abs/2611.22461
+2611.23144,image,$\pi^4$: A Foundation Model for 4D Scene Geometry and Motion,https://arxiv.org/abs/2611.23144
+2611.23250,report,"What Moves the Ceiling on Automated Audit: from General Code to Scientific Code, Results and Data",https://arxiv.org/abs/2611.23250
+2611.23335,McNemar,"Truthgate: Checking Coding Agents Against a Record They Cannot Edit - Cheating, Deterrence and Disclosure on Impossible Tasks",https://arxiv.org/abs/2611.23335
+2611.24821,McNemar,On the Validity of Fisher Randomization Tests under the Weak Null,https://arxiv.org/abs/2611.24821
+2611.25071,McNemar,"FinVeriQA: Financial Research Agents for Question Answering: Routing, Retrieval, MCP Tool Use, and Provenance-Aware Evidence Verification",https://arxiv.org/abs/2611.25071
+2611.26298,image,DailySafe: Benchmarking Dynamic Safety Awareness in Everyday Multi-Turn Multimodal Interactions,https://arxiv.org/abs/2611.26298
+2611.26914,McNemar,Multi-Tier Edge Triage: Optimizing Latency for Safe Clinical Agents,https://arxiv.org/abs/2611.26914
+2611.27753,report,SUPERVISE: A Unified Framework for Standardized and Reproducible Superpixel Evaluation,https://arxiv.org/abs/2611.27753
+2611.28924,image,OmniDecisionBench: Evaluating and Benchmarking the Multimodal Jev-Style System One Decision Models,https://arxiv.org/abs/2611.28924
+2611.29006,McNemar,NoHairCache: Calibrate-Once KV Cache Eviction with One Power-Law Exponent,https://arxiv.org/abs/2611.29006
+2611.29151,McNemar,"Medical Specialty Prediction from Bangla Patient Narratives: A Comparative Study of ML, DL, Transformers, and LLMs",https://arxiv.org/abs/2611.29151
+2611.30241,report,SonicRender: Structured and Time-Grounded Rendering of Multi-Event Audio Scene Generation,https://arxiv.org/abs/2611.30241
+2611.31263,McNemar,Evaluating Large Language Models on Iranian Doctoral Entrance Exams in Electrical and Computer Engineering,https://arxiv.org/abs/2611.31263
+2611.31826,McNemar,VG-GP: Uncertainty-Gated Visuo-Geometric Memory for Negative-Transfer-Resistant Grasp Adaptation,https://arxiv.org/abs/2611.31826
+2611.32316,image,ASTERISM: Do Multimodal LLMs Actually Look at All the Images?,https://arxiv.org/abs/2611.32316
+2611.32848,report,Measurement Artifacts in Trustworthiness Evaluations of Quantized Small Language Models,https://arxiv.org/abs/2611.32848
+2611.32982,image,When Repair Accuracy Misleads: Training a VLM on Its Own Failures,https://arxiv.org/abs/2611.32982
+2611.33323,image,StyleID++: Position-Decoupled and Structure-Coherent Style Retrieval across Diffusion Architectures,https://arxiv.org/abs/2611.33323
+2611.33990,report,geo-eval-harness: An Evaluation Harness for Geospatial Foundation Models,https://arxiv.org/abs/2611.33990
+2611.34436,report,Grounding User Preferences in Shared Multimodal Concepts for Recommendation,https://arxiv.org/abs/2611.34436
+2611.35246,McNemar,Do Language Models Still Need the Compiler? Direct Editing of Executables and the Decoding Bottleneck,https://arxiv.org/abs/2611.35246
+2611.37140,McNemar,The Resolution Blind Spot: How Proxy Metrics and LLM-as-a-Judge Mask Forgetting and Reject Pareto-Superior Models in Low-Resource 7B Fine-Tuning,https://arxiv.org/abs/2611.37140
+2611.38069,McNemar,QRNet: QR-Specific Representation Learning for Direct Image-Based Quishing Detection,https://arxiv.org/abs/2611.38069
+2611.38980,McNemar,BTS: Blind Trust Syndrome in Vision-Language Models (VLMs) via Pointwise Mutual Information and Image-Free Contrastive Decoding,https://arxiv.org/abs/2611.38980
+2611.39382,McNemar,EpiArb: Hierarchy Residuals for Selective Cascades in Schema Decision Models,https://arxiv.org/abs/2611.39382
+2611.39650,McNemar,Improving and Inspecting Cross-View Consistency in Design-Print Virtual Try-On with a General-Purpose Image Generation API,https://arxiv.org/abs/2611.39650
+2611.39979,McNemar,Adaptive Temporal Retrieval for Time-Sensitive Question Answering,https://arxiv.org/abs/2611.39979
+2611.41071,McNemar,When the Winner's Curse Protects: Exact Update Audits After LLM Model Selection,https://arxiv.org/abs/2611.41071
+2611.41222,McNemar,Curbing Error Propagation in Reasoning Agents via Scoped Arithmetic Feedback,https://arxiv.org/abs/2611.41222
+2612.00338,report,Automatic Detection and Classification of Diabetic Retinopathy Stages Using CNN,https://arxiv.org/abs/2612.00338
+2612.00783,image,"Label by Looking, Steer by Thinking: Visual Concept Labeling and Intervention",https://arxiv.org/abs/2612.00783
+2612.01547,McNemar,"Silent Blending in Cross-Paradigm Health Agents: Paradigm-Aware Retrieval for Disclosing Disagreement Across Allopathic, Ayurvedic and Fitness Knowledge",https://arxiv.org/abs/2612.01547
+2612.01675,McNemar,COMPASS: Physics-aware adaptive autonomy for particle accelerator commissioning,https://arxiv.org/abs/2612.01675
+2612.02739,McNemar,Automated Machine Learning for Time-Series Early Warning Systems: Separating Signal from Mirage Alarms,https://arxiv.org/abs/2612.02739
+2612.03312,McNemar,"LLM Report Pseudo-Labeling for Multi-Label Knee MRI Classification: Shared Errors, Bounded Student Gains, and Evaluation Pitfalls",https://arxiv.org/abs/2612.03312
+2612.03912,McNemar,When Does Preference Optimization Transfer to Reasoning? A Preference-Signal Ablation on Llama-3.2-3B-Instruct,https://arxiv.org/abs/2612.03912
+2612.03914,McNemar,"""I Know Better Than You"" : Evaluating Silent Instruction Overrides Across 15 Frontier and Open-Source Language Models in Enterprise Workflows",https://arxiv.org/abs/2612.03914
+2612.05677,image,High-Efficient Deduplication for Cloud-Native AI Container Images,https://arxiv.org/abs/2612.05677
+2612.05766,image,Multi-Camera for Multi-Illuminant White Balance,https://arxiv.org/abs/2612.05766
+2612.05897,image,Counterfactual First-Success Injection for Text-to-Image Diffusion RL,https://arxiv.org/abs/2612.05897
+2612.06161,report,NetHack+: A Configurable Environment for Long-Horizon Agent Research,https://arxiv.org/abs/2612.06161
+2612.06489,identification,"Governing Dynamics of Asymmetric Trust Evolution in Multi-Agent Systems: Evidence, Inference, and Reliance",https://arxiv.org/abs/2612.06489
+2612.06553,McNemar,"Ranking Beyond Retrieval: Bounded Personalization, LLM Reranking and Exact-Name Resolution for Enterprise MCP Tool Discovery",https://arxiv.org/abs/2612.06553
+2612.06722,image,GRAFT: Graph-Propagated Transduction for Training-Free Cross-Domain Few-Shot Segmentation,https://arxiv.org/abs/2612.06722
+2612.07510,McNemar,InterLat: Editable and Composable Reasoning Workspaces with Dependency-Driven Local Re-execution,https://arxiv.org/abs/2612.07510
+2612.11906,report,LLM Evaluation Discrepancies and How to Prevent Them,https://arxiv.org/abs/2612.11906
+2612.13330,McNemar,Execution-Verified Multiagent Pipelines for Natural Language Visualization Code Generation,https://arxiv.org/abs/2612.13330
+2612.13699,image,TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images,https://arxiv.org/abs/2612.13699
+2612.14093,McNemar,"Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies",https://arxiv.org/abs/2612.14093
+2612.16375,McNemar,CareCall-Bench: Do AI Front-Desk Agents Stay Safe and Private When Patients Call in Hinglish?,https://arxiv.org/abs/2612.16375
+2612.16477,McNemar,When the Gate Fails: Failure Semantics and the Limits of Pre-Tool Mediation in AI Agents,https://arxiv.org/abs/2612.16477
+2612.16679,McNemar,Accurate but Not Always Reliable: Auditing Calibration and Interpretability of Federated Gastrointestinal Endoscopy Classifiers under Client Heterogeneity,https://arxiv.org/abs/2612.16679
+2612.16742,McNemar,"When the Gain Is in the Ruler: Criteria, Sampling, and Models: Quantifying Measurement Sensitivity in Post-Training and Agent Evaluation",https://arxiv.org/abs/2612.16742
+2612.17347,image,MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search,https://arxiv.org/abs/2612.17347
