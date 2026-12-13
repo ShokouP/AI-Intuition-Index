@@ -8,6 +8,8 @@ Explore 81 LLM research ideas for a thesis or replication study. The guides pair
 
 [Nine English research guides](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/guides/README.md) · [Machine-readable topic index](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/research-index.json) · [Subscribe via Atom](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/feed.xml)
 
+If these notes helped you choose a topic, star the [GitHub repository](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation) or like the [Hugging Face Space](https://huggingface.co/spaces/Shokou1/LLM-Papers-Twinkle) to find them again later.
+
 ## Where to start
 
 - **Exploring AI research directions.** Pick a failure you can measure in the table below. [Browse all 81 questions by area](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/).

@@ -8,6 +8,8 @@
 
 [9 份英文选题指南](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/guides/README.md) · [81 个专题数据](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/research-index.json) · [订阅更新](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/feed.xml)
 
+如果这些笔记帮你找到了研究方向，欢迎在 [GitHub 点个 Star](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation)，或在 [Hugging Face 点个 Like](https://huggingface.co/spaces/Shokou1/LLM-Papers-Twinkle)。
+
 ## 按进度选入口
 
 - **还没定方向**　先从下表选一个能观察到的现象，再看[九个方向的 81 个问题](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/zh.html)。
