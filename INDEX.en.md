@@ -1,5 +1,7 @@
 # AI Research Ideas, Thesis Topics and Research Gaps · Twinkle
 
+[LLM Papers](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-papers.html) · [Benchmarks & code](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/methods-and-benchmarks.html) · [2026](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-papers-2026.html) · [2025](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-papers-2025.html) · [1974–2024](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-papers-earlier.html)
+
 [English topic guide](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/) · [中文选题总览](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/zh.html) · [Search 243 research records](https://shokou1-llm-papers-twinkle.static.hf.space/?lang=en#prior-work)
 
 [Nine English research guides](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/guides/README.md) · [Machine-readable topic index](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/research-index.json) · [Subscribe via Atom](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/feed.xml)

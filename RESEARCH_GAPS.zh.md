@@ -1,5 +1,7 @@
 # AI 研究方向、论文选题与研究空白 · 81 个候选问题
 
+[论文检索](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-papers.html) · [方法、基准与代码](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/methods-and-benchmarks.html) · [2026](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-papers-2026.html) · [2025](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-papers-2025.html) · [1974–2024](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-papers-earlier.html)
+
 从 9 个大模型研究方向挑选论文课题。81 个候选问题按已有工作、尚待验证的假设和实验对照组织，附论文原文、中文推演和复算脚本。
 
 [中文选题总览](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/zh.html) · [English topic guide](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/) · [查 243 条研究记录](https://shokou1-llm-papers-twinkle.static.hf.space/#prior-work)

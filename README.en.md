@@ -1,4 +1,6 @@
-# AI Research Ideas, Thesis Topics and Research Gaps · LLMs
+# LLM Papers · AI Research Ideas, Thesis Topics and Research Gaps
+
+[LLM Papers](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-papers.html) · [Benchmarks & code](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/methods-and-benchmarks.html) · [2026](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-papers-2026.html) · [2025](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-papers-2025.html) · [1974–2024](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-papers-earlier.html)
 
 [中文首页](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/README.md) · [Research questions in Markdown](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/RESEARCH_GAPS.md) · [Interactive topic browser](https://shokou1-llm-papers-twinkle.static.hf.space/?lang=en#directions)
 
@@ -11,6 +13,21 @@ Explore 81 LLM research ideas for a thesis or replication study. The guides pair
 - **Exploring AI research directions.** Pick a failure you can measure in the table below. [Browse all 81 questions by area](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/).
 - **Choosing an undergraduate thesis.** Start with [a paired evaluation using published counts](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/mcnemar-aggregate-scores.html) or [a counterexample in constrained decoding](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/grammar-constrained-decoding.html). Both can start on a CPU.
 - **Preparing a graduate proposal.** Compare [test-time compute allocation](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/test-time-compute-allocation.html) against an equal-cost shuffle. Look for the same intervention in [prior work](https://shokou1-llm-papers-twinkle.static.hf.space/?lang=en#prior-work) before proposing a new method.
+
+## Paper reading notes and worked examples
+
+Search 1,334 bibliography entries by title or arXiv ID. Start with one of 18 paper readings and check the example using the Python standard library.
+
+| Paper | What can change the conclusion? |
+|---|---|
+| [Learning How Hard to Think](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/paper-learning-how-hard.html) | Which input gains more from another sample? |
+| [RAG query robustness](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/paper-rag-query-robustness.html) | Can a typo damage retrieval while Recall@5 stays perfect? |
+| [VersionRAG](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/paper-versionrag.html) | When is retrieving the newest document the wrong decision? |
+| [τ-bench / tau-bench](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/paper-tau-bench.html) | Does a higher average agent success rate imply repeatable success? |
+| [KIVI](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/paper-kivi.html) | Why can the grouping axis matter more than the bit count? |
+| [MathBench](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/paper-mathbench.html) | Can an English sampling policy transfer to Chinese mathematics questions? |
+
+[All 18 paper notes](papers/README.md) · [Recompute with Python](examples/worked_examples.py) · [Paper index JSON](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/paper-index.json)
 
 ## Nine research areas in large language models
 

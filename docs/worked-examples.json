@@ -1,0 +1,435 @@
+{
+  "test-time-compute": {
+    "columns": [
+      "Extra draw",
+      "Gain",
+      "Net after 0.04 charge"
+    ],
+    "rows": [
+      [
+        "Easy",
+        "1/50",
+        "-1/50"
+      ],
+      [
+        "Hard",
+        "1/5",
+        "4/25"
+      ],
+      [
+        "Random, equally likely",
+        "11/100",
+        "7/100"
+      ]
+    ]
+  },
+  "learning-how-hard": {
+    "columns": [
+      "Input",
+      "One draw",
+      "Two draws",
+      "Gain"
+    ],
+    "rows": [
+      [
+        "A",
+        "1/5",
+        "21/100",
+        "1/100"
+      ],
+      [
+        "B",
+        "7/10",
+        "41/50",
+        "3/25"
+      ]
+    ]
+  },
+  "uab": {
+    "columns": [
+      "Pilot votes",
+      "Entropy (bits)",
+      "Extra votes for a possible tie"
+    ],
+    "rows": [
+      [
+        "4 to 0",
+        "0.000",
+        "4"
+      ],
+      [
+        "3 to 1",
+        "0.811",
+        "2"
+      ],
+      [
+        "2 to 2",
+        "1.000",
+        "0"
+      ]
+    ]
+  },
+  "mathbench": {
+    "columns": [
+      "Group",
+      "Basic / advanced items",
+      "Correct",
+      "Accuracy"
+    ],
+    "rows": [
+      [
+        "A",
+        "8 / 2",
+        "8",
+        "80%"
+      ],
+      [
+        "B",
+        "2 / 8",
+        "2",
+        "20%"
+      ],
+      [
+        "Balanced",
+        "5 / 5",
+        "5",
+        "50%"
+      ]
+    ]
+  },
+  "rag-query-robustness": {
+    "columns": [
+      "Query",
+      "First relevant rank",
+      "Recall@5",
+      "Reciprocal rank"
+    ],
+    "rows": [
+      [
+        "Original",
+        "1",
+        "1",
+        "1"
+      ],
+      [
+        "Typo",
+        "5",
+        "1",
+        "1/5"
+      ]
+    ]
+  },
+  "hoh": {
+    "columns": [
+      "Retrieved",
+      "Any version hit",
+      "Current hit",
+      "Obsolete present"
+    ],
+    "rows": [
+      [
+        "v1",
+        "1",
+        "0",
+        "1"
+      ],
+      [
+        "v2",
+        "1",
+        "1",
+        "0"
+      ],
+      [
+        "v1 + v2",
+        "1",
+        "1",
+        "1"
+      ]
+    ]
+  },
+  "versionrag": {
+    "columns": [
+      "Query day",
+      "Valid value",
+      "Latest-only value",
+      "Absolute error"
+    ],
+    "rows": [
+      [
+        "9",
+        "5",
+        "7",
+        "2"
+      ],
+      [
+        "10",
+        "7",
+        "7",
+        "0"
+      ],
+      [
+        "19",
+        "7",
+        "7",
+        "0"
+      ]
+    ]
+  },
+  "uaeval4rag": {
+    "columns": [
+      "Policy",
+      "Refuse without answer",
+      "Refuse despite answer",
+      "Overall refusal"
+    ],
+    "rows": [
+      [
+        "A",
+        "5/5",
+        "0/5",
+        "1/2"
+      ],
+      [
+        "B",
+        "0/5",
+        "5/5",
+        "1/2"
+      ]
+    ]
+  },
+  "tau-bench": {
+    "columns": [
+      "Agent",
+      "Successes in two trials per task",
+      "Per trial",
+      "Both trials succeed"
+    ],
+    "rows": [
+      [
+        "A",
+        "2 / 0",
+        "1/2",
+        "1/2"
+      ],
+      [
+        "B",
+        "1 / 1",
+        "1/2",
+        "0"
+      ]
+    ]
+  },
+  "mantis": {
+    "columns": [
+      "Case",
+      "A alone correct",
+      "B alone correct",
+      "Both needed by ablation"
+    ],
+    "rows": [
+      [
+        "Same successes",
+        "1, 2",
+        "1, 2",
+        "2"
+      ],
+      [
+        "Disjoint successes",
+        "1, 2",
+        "3, 4",
+        "0"
+      ]
+    ]
+  },
+  "mixtral": {
+    "columns": [
+      "Denominator",
+      "Expert output",
+      "After residual of −8/9"
+    ],
+    "rows": [
+      [
+        "7",
+        "1",
+        "1/9"
+      ],
+      [
+        "9",
+        "7/9",
+        "-1/9"
+      ]
+    ]
+  },
+  "kivi": {
+    "columns": [
+      "Grouping",
+      "Ranges",
+      "Steps over 3 intervals"
+    ],
+    "rows": [
+      [
+        "Rows",
+        "99, 99",
+        "33, 33"
+      ],
+      [
+        "Columns",
+        "1, 1",
+        "1/3, 1/3"
+      ]
+    ]
+  },
+  "pagedattention": {
+    "columns": [
+      "Common tokens",
+      "Complete blocks",
+      "Reusable tokens",
+      "Partial tail"
+    ],
+    "rows": [
+      [
+        "15",
+        "0",
+        "0",
+        "15"
+      ],
+      [
+        "16",
+        "1",
+        "16",
+        "0"
+      ],
+      [
+        "31",
+        "1",
+        "16",
+        "15"
+      ],
+      [
+        "32",
+        "2",
+        "32",
+        "0"
+      ]
+    ]
+  },
+  "ruler": {
+    "columns": [
+      "Alignment of failures",
+      "Hit rate A",
+      "Hit rate B",
+      "Joint coverage"
+    ],
+    "rows": [
+      [
+        "Same misses",
+        "4/5",
+        "4/5",
+        "4/5"
+      ],
+      [
+        "Disjoint misses",
+        "4/5",
+        "4/5",
+        "3/5"
+      ]
+    ]
+  },
+  "lora": {
+    "columns": [
+      "Update",
+      "Diagonal",
+      "Determinant",
+      "Rank"
+    ],
+    "rows": [
+      [
+        "First",
+        "(1, 0)",
+        "0",
+        "1"
+      ],
+      [
+        "Second",
+        "(0, 1)",
+        "0",
+        "1"
+      ],
+      [
+        "Sum",
+        "(1, 1)",
+        "1",
+        "2"
+      ]
+    ]
+  },
+  "dpo": {
+    "columns": [
+      "Policy odds",
+      "Reference odds",
+      "Relative odds",
+      "Log margin sign"
+    ],
+    "rows": [
+      [
+        "3",
+        "1",
+        "3",
+        "positive"
+      ],
+      [
+        "3",
+        "3",
+        "1",
+        "zero"
+      ],
+      [
+        "3",
+        "9",
+        "1/3",
+        "negative"
+      ]
+    ]
+  },
+  "temperature-scaling": {
+    "columns": [
+      "Temperature",
+      "Odds",
+      "Top probability",
+      "Pass threshold 0.75"
+    ],
+    "rows": [
+      [
+        "1",
+        "4",
+        "4/5",
+        "yes"
+      ],
+      [
+        "2",
+        "2",
+        "2/3",
+        "no"
+      ]
+    ]
+  },
+  "self-consistency": {
+    "columns": [
+      "Error structure",
+      "Single vote",
+      "Three-vote majority"
+    ],
+    "rows": [
+      [
+        "Independent",
+        "3/5",
+        "81/125"
+      ],
+      [
+        "All copies",
+        "3/5",
+        "3/5"
+      ]
+    ]
+  }
+}

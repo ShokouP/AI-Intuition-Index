@@ -1,4 +1,6 @@
-# AI 研究方向、论文选题与研究空白
+# AI 研究方向、论文选题与研究空白 · LLM Papers
+
+[论文检索](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-papers.html) · [方法、基准与代码](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/methods-and-benchmarks.html) · [2026](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-papers-2026.html) · [2025](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-papers-2025.html) · [1974–2024](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-papers-earlier.html)
 
 [English · AI Research Ideas, Thesis Topics and Research Gaps](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/README.en.md) · [中文 Markdown 目录](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/RESEARCH_GAPS.zh.md) · [按方向浏览](https://shokou1-llm-papers-twinkle.static.hf.space/#directions)
 
@@ -11,6 +13,21 @@
 - **还没定方向**　先从下表选一个能观察到的现象，再看[九个方向的 81 个问题](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/zh.html)。
 - **正在选本科毕设**　可以从[公开分数的配对检验](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/11.md)或[约束解码的最小反例](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/42.md)入手。两者都能先用 CPU 复算。
 - **准备硕士开题**　从[同预算下的推理分配](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/44.md)开始，写出最接近的方法、仍未排除的解释和能区分二者的对照，再去[核对文献](https://shokou1-llm-papers-twinkle.static.hf.space/#prior-work)。
+
+## 从论文原文到最小对照
+
+按题名或 arXiv 编号查 1,334 条书目。18 篇精读从一篇论文出发，给出一组能手算的对照。原论文报告的结果与另设的算例分别标注。
+
+| 论文 | 改变结论的条件 |
+|---|---|
+| [Learning How Hard to Think](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/paper-learning-how-hard.html) | 首答准确率最低的那组，可能恰好是追加采样最不划算的那组。把两档预算下的结果按题配对，才看得到边际收益。 |
+| [RAG query robustness](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/paper-rag-query-robustness.html) | 错别字把唯一相关文档从第 1 位推到第 5 位，Recall@5 仍然满分。只读第一段的下游系统却已经丢掉了证据。 |
+| [VersionRAG](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/paper-versionrag.html) | 在带生效日期的条文里，发布日期、查询日期和适用日期可能各不相同。先固定时间口径，再评估检索。 |
+| [τ-bench / tau-bench](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/paper-tau-bench.html) | 同样四次执行成功两次，成功可以集中在同一个任务，也可以分散在两个任务。换成连续两次都成功，结论就会分开。 |
+| [KIVI](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/paper-kivi.html) | 同一列持续出现大值时，沿行定标会让小值和大值共用量程。先查分组轴，再比较量化位数。 |
+| [MathBench](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/paper-mathbench.html) | 比较中英文数学题上的预算策略时，先对齐学段和题型。即使各层准确率完全相同，样本构成也会改变总分。 |
+
+[全部 18 篇精读](papers/README.md) · [复算脚本](examples/worked_examples.py) · [Paper index JSON](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/paper-index.json)
 
 ## 大模型研究方向与候选论文选题
 
