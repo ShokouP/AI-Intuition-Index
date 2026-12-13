@@ -2,6 +2,8 @@
 
 [中文选题总览](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/zh.html) · [English topic guide](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/) · [查 243 条研究记录](https://shokou1-llm-papers-twinkle.static.hf.space/#prior-work)
 
+[9 份英文选题指南](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/guides/README.md) · [81 个专题数据](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/research-index.json) · [订阅更新](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/feed.xml)
+
 ## 大模型研究方向与候选论文选题
 
 | 方向 | 可以继续追问的细节 | 先核对什么 |

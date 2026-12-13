@@ -1,0 +1,14 @@
+#topic-finder{margin:14px 0 28px;color:var(--ink,#212124);font-size:16px;overflow-wrap:anywhere}
+#topic-finder label{display:block;font-size:.93rem;font-weight:620;margin:0 0 9px}
+#topic-finder .search-row{display:flex;align-items:center;gap:12px}
+#topic-finder input{display:block;border:1px solid var(--line,#d2d0de);background:white;box-shadow:none;border-radius:8px;color:#1b2133;min-width:0;flex:1;width:100%;font:inherit;font-size:16px;padding:12px 14px;height:auto}
+#topic-finder button{border:0;color:var(--accent);background:none;font:inherit;font-size:14px;cursor:pointer}
+#topic-finder [role=status]:not(:empty){margin:16px 0 8px;color:var(--muted);font-size:.9rem}
+#topic-finder ol{padding:0;list-style:none;margin:0}
+#topic-finder li{border-top:1px solid var(--line,#dfddea);padding:12px 0;display:grid;column-gap:18px;grid-template-columns:1fr max-content;align-items:baseline}
+#topic-finder li span{grid-column:1/-1;font-size:.84rem;color:var(--muted);line-height:1.6;margin-bottom:4px}
+#topic-finder li a{color:var(--accent);font-weight:520;line-height:1.5;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+#topic-finder li a:last-child{font-size:.84rem}
+#topic-finder [hidden]{display:none!important}
+@media(max-width:550px){#topic-finder li{grid-template-columns:1fr;row-gap:5px}}
+

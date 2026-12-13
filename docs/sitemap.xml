@@ -1,86 +1,95 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/paired-accuracy-overlap.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/recurrent-depth-repairs.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/moe-zero-expert.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/kv-page-directory.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/recurrent-state-invalidation.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/memory-decay-decision-margin.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/data-filter-audit.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/gradient-projection-conflict.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/checkpoint-interval.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/irrevocable-majority.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/mcnemar-aggregate-scores.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/agent-memory-query-cost.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/counterexample-search-coverage.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/document-token-pruning.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/settling-signal-value.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/tensor-buffer-lifetime.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/kv-cache-reserve-quantile.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/benchmark-contamination-order.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/looped-transformer-block-order.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/fixed-point-stopping.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/second-pass-revision.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/looped-kv-reuse.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/speculative-draft-length.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/moe-capacity-coverage.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/moe-shared-expert.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/moe-budget-over-time.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/depth-routing-interaction.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/rope-shift-invariance.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/rope-context-interpolation.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/gqa-kv-cache.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/latent-attention-rope.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/sliding-window-reach.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/online-softmax-precision.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/kv-quantization-outliers.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/prefix-cache-page-sharing.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/joint-evidence-recall.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/temperature-calibration.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/typical-nucleus-sampling.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/importance-weight-ess.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/speculative-sampling-residual.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/tree-speculative-mask.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/grammar-constrained-decoding.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/self-consistency-correlated-errors.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/test-time-compute-allocation.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/early-stopping-self-consistency.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/tied-token-embeddings.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/perplexity-tokenization.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/compute-optimal-scaling.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/repeated-training-data.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/adam-bias-correction.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/adamw-weight-decay.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/lora-merge-rank.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/stochastic-rounding-accumulation.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/gradient-accumulation-tokens.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/sft-answer-length-weighting.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/reward-kl-tradeoff.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/dpo-reference-margin.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/group-relative-advantage.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/reasoning-length-truncation.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/distillation-kl-direction.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/contrastive-decoding-filter.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/negative-answer-supervision.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/proof-search-verification.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/hybrid-search-rank-fusion.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/multi-hop-rag-evidence.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/agent-tool-critical-path.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/agent-evidence-stopping.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/agent-failure-attribution.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/recursive-agent-improvement.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/research-agent-handoffs.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/agent-independent-validation.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/scientific-agent-reproducibility.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/vision-token-resolution.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/image-text-retrieval-asymmetry.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/multimodal-feature-alignment.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/multi-image-ablation.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/vlm-active-view-selection.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/video-reasoning-evaluator.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/simulation-transfer-evaluation.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/benchmark-ranking-uncertainty.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-benchmark-distribution-shift.html</loc></url>
-  <url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/zh.html</loc></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/zh.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/rag-evaluation-research-ideas.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-agent-evaluation-research-ideas.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-benchmark-reliability-research-ideas.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/test-time-compute-research-ideas.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/multimodal-reasoning-research-ideas.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/mixture-of-experts-research-ideas.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-inference-kv-cache-research-ideas.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-decoding-research-ideas.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-training-alignment-research-ideas.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/multi-hop-rag-evidence.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/joint-evidence-recall.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/hybrid-search-rank-fusion.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/agent-memory-query-cost.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/memory-decay-decision-margin.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/recurrent-state-invalidation.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/agent-failure-attribution.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/agent-evidence-stopping.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/recursive-agent-improvement.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/agent-tool-critical-path.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/research-agent-handoffs.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/agent-independent-validation.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/scientific-agent-reproducibility.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/settling-signal-value.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/mcnemar-aggregate-scores.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/benchmark-ranking-uncertainty.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-benchmark-distribution-shift.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/benchmark-contamination-order.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/counterexample-search-coverage.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/data-filter-audit.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/paired-accuracy-overlap.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/test-time-compute-allocation.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/second-pass-revision.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/recurrent-depth-repairs.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/looped-transformer-block-order.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/fixed-point-stopping.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/self-consistency-correlated-errors.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/early-stopping-self-consistency.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/irrevocable-majority.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/proof-search-verification.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/multi-image-ablation.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/vlm-active-view-selection.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/document-token-pruning.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/multimodal-feature-alignment.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/image-text-retrieval-asymmetry.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/vision-token-resolution.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/video-reasoning-evaluator.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/simulation-transfer-evaluation.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/moe-zero-expert.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/moe-shared-expert.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/moe-capacity-coverage.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/moe-budget-over-time.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/depth-routing-interaction.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/looped-kv-reuse.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/speculative-draft-length.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/speculative-sampling-residual.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/tree-speculative-mask.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/kv-cache-reserve-quantile.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/prefix-cache-page-sharing.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/kv-page-directory.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/tensor-buffer-lifetime.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/rope-shift-invariance.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/rope-context-interpolation.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/gqa-kv-cache.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/latent-attention-rope.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/sliding-window-reach.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/online-softmax-precision.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/kv-quantization-outliers.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/grammar-constrained-decoding.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/temperature-calibration.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/typical-nucleus-sampling.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/importance-weight-ess.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/contrastive-decoding-filter.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/dpo-reference-margin.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/group-relative-advantage.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/reasoning-length-truncation.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/reward-kl-tradeoff.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/distillation-kl-direction.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/negative-answer-supervision.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/lora-merge-rank.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/sft-answer-length-weighting.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/gradient-accumulation-tokens.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/adam-bias-correction.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/adamw-weight-decay.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/stochastic-rounding-accumulation.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/gradient-projection-conflict.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/checkpoint-interval.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/tied-token-embeddings.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/perplexity-tokenization.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/compute-optimal-scaling.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/repeated-training-data.html</loc><lastmod>2026-12-13</lastmod></url>
 </urlset>

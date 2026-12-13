@@ -4,9 +4,13 @@
 
 [中文选题总览](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/zh.html) · [English topic guide](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/) · [查 243 条研究记录](https://shokou1-llm-papers-twinkle.static.hf.space/#prior-work)
 
+[9 份英文选题指南](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/guides/README.md) · [81 个专题数据](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/research-index.json) · [订阅更新](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/feed.xml)
+
 这里的“研究空白”指需要进一步查证的候选切入点。开题前先核对原文和后续工作是否已经用同样的数据、对照与指标回答了这个问题。
 
 ## RAG 与长上下文
+
+[英文指南与研究对照](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/guides/rag-evaluation-research-ideas.md)
 
 **已有工作**　FRAMES 将检索、推理和事实性放在同一批多文档问题上评估。 [Fact, Fetch, and Reason: A Unified Evaluation of Retrieval-Augmented Generation](<https://arxiv.org/html/2409.12941#S2>)
 
@@ -22,6 +26,8 @@
 | [长提示词只改一处，后面的哪些循环状态还能复用？](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/05.md) | [English](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/recurrent-state-invalidation.html) | [Gated Delta Networks: Improving Mamba2 with Delta Rule](<https://arxiv.org/abs/2412.06464>) |
 
 ## 智能体与工具调用
+
+[英文指南与研究对照](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/guides/llm-agent-evaluation-research-ideas.md)
 
 **已有工作**　ASSAY 在相同轨迹前缀上比较启用和关闭改动的后续表现。 [ASSAY: Testing Harness Edits Where the Agent Fails](<https://arxiv.org/abs/2612.17171>)
 
@@ -40,6 +46,8 @@
 
 ## 大模型评测与数据污染
 
+[英文指南与研究对照](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/guides/llm-benchmark-reliability-research-ideas.md)
+
 **已有工作**　DISC 报告了多种方法相对同一份初答的改对、改错数。 [Denoising Iterative Self-Correction: Structured Verification Loops for Reliable LLM Reasoning](<https://arxiv.org/abs/2606.21724>)
 
 **可以检验的差异**　枚举符合表格的逐题分歧数，检查检验结论会不会变。若会变，找出最少还要报告哪一列。
@@ -55,6 +63,8 @@
 | [两个模型准确率相同，按样本路由最多能多答对多少？](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/01.md) | [English](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/paired-accuracy-overlap.html) | [Simulating Study Data to Support Expected Value of Sample Information Calculations: A Tutorial](<https://pmc.ncbi.nlm.nih.gov/articles/PMC8793320/>) |
 
 ## 推理与测试时计算
+
+[英文指南与研究对照](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/guides/test-time-compute-research-ideas.md)
 
 **已有工作**　Scaling LLM Test-Time Compute Optimally 研究了推理预算和问题难度之间的关系。 [Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters](<https://arxiv.org/abs/2408.03314>)
 
@@ -74,6 +84,8 @@
 
 ## 多模态与视觉推理
 
+[英文指南与研究对照](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/guides/multimodal-reasoning-research-ideas.md)
+
 **已有工作**　MI-MMSearch 对多图输入做了逐图留空对照。 [MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search](<https://arxiv.org/abs/2612.17347>)
 
 **可以检验的差异**　按样本配对两次遮挡的结果，再加入无关图像替换对照，区分共同依赖和占位符干扰。
@@ -91,6 +103,8 @@
 
 ## MoE 与自适应路由
 
+[英文指南与研究对照](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/guides/mixture-of-experts-research-ideas.md)
+
 **已有工作**　Mixtral 和 DeepSeekMoE 给出了路由设计，LongCat-Flash 包含零计算专家。 [Mixtral of Experts](<https://arxiv.org/abs/2401.04088>) · [DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models](<https://arxiv.org/abs/2401.06066>) · [LongCat-Flash Technical Report](<https://arxiv.org/abs/2509.01322>)
 
 **可以检验的差异**　固定旧专家的输出和权重，只改变分母是否包含零输出专家，核对残差相加后何时翻号。
@@ -104,6 +118,8 @@
 | [动态深度和专家路由的收益能直接相加吗？](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/27.md) | [English](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/depth-routing-interaction.html) | [MoRE: Mixture of Reused Experts](<https://arxiv.org/abs/2609.18176>) |
 
 ## 高效推理与 KV 缓存
+
+[英文指南与研究对照](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/guides/llm-inference-kv-cache-research-ideas.md)
 
 **已有工作**　PagedAttention 用分页管理键值缓存并支持共享。 [Efficient Memory Management for Large Language Model Serving with PagedAttention](<https://arxiv.org/abs/2309.06180>)
 
@@ -129,6 +145,8 @@
 
 ## 采样、解码与不确定性
 
+[英文指南与研究对照](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/guides/llm-decoding-research-ideas.md)
+
 **已有工作**　语法约束解码的可行性检查会排除无法合法完成的前缀。 [Flexible and Efficient Grammar-Constrained Decoding](<https://arxiv.org/abs/2502.05111>)
 
 **可以检验的差异**　枚举一棵短语法树，比较局部掩码与全局条件化。再令各前缀的合法续写概率相同作为对照。
@@ -142,6 +160,8 @@
 | [对比解码为什么可能选中两个模型都不信任的词元？](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/61.md) | [English](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/contrastive-decoding-filter.html) | [Contrastive Decoding: Open-ended Text Generation as Optimization](<https://arxiv.org/html/2210.15097#S3.SS1>) |
 
 ## 训练、微调与偏好对齐
+
+[英文指南与研究对照](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/guides/llm-training-alignment-research-ideas.md)
 
 **已有工作**　LoRA 用低秩矩阵乘积表示权重更新。 [LoRA: Low-Rank Adaptation of Large Language Models](<https://arxiv.org/abs/2106.09685>)
 

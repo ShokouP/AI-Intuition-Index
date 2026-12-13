@@ -4,6 +4,8 @@
 
 想做大模型研究，可以先找一篇接近自己想法的论文，看看它还没排除哪种解释。Twinkle 把 9 个方向的 81 个候选问题连到原始文献、数学推演和实验对照，方便选本科毕业设计、准备课题组讨论和硕士开题。
 
+[9 份英文选题指南](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/guides/README.md) · [81 个专题数据](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/research-index.json) · [订阅更新](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/feed.xml)
+
 ## 按进度选入口
 
 - **还没定方向**　先从下表选一个能观察到的现象，再看[九个方向的 81 个问题](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/zh.html)。

@@ -1,0 +1,2478 @@
+{
+ "title": "AI Research Ideas, Thesis Topics and Research Gaps",
+ "description": "Explore 81 LLM research questions across nine areas. Compare prior work, open problems and experimental controls for a thesis, replication study or research proposal.",
+ "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/",
+ "dateModified": "2026-12-13",
+ "scope": "Treat each gap as a hypothesis. Before claiming novelty, check whether follow-up studies already use the same data, controls and outcomes.",
+ "topics": [
+  {
+   "title": "Multi-hop RAG evaluation and evidence chain recall",
+   "question": "Does higher passage recall complete more multi-hop RAG evidence chains?",
+   "summary": "A retrieval gain can be spread across incomplete answers. To evaluate multi-hop RAG, count queries with a complete supporting set under the same top-k budget.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/multi-hop-rag-evidence.html",
+   "area": "RAG evaluation and long-context research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/rag-evaluation-research-ideas.html",
+   "workedExample": "A retriever can cover three of four required facts on every query and complete no chain. With two required hops and marginal hits of 0.80 and 0.75, joint coverage can range from 0.55 to 0.75.",
+   "comparison": "At a fixed passage budget, pair retrieved facts by question and enumerate acceptable evidence chains. Compare chain completion with answer correctness. Inspect correct answers that lack a complete annotated chain for alternative evidence.",
+   "diagnostic": "Label each required fact and any alternative sufficient sets. Log whether the corpus contains an answer before scoring retrieval. A query can lack a source altogether, lose an available passage at retrieval or fail in the reader despite complete evidence.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/65.md",
+   "scripts": [
+    "index-next/v81/check_64_72.py",
+    "index-next/v81/recheck46_81.py"
+   ],
+   "papers": [
+    {
+     "title": "Fact, Fetch, and Reason: A Unified Evaluation of Retrieval-Augmented Generation",
+     "url": "https://arxiv.org/html/2409.12941#S2",
+     "year": "2024"
+    },
+    {
+     "title": "NeocorRAG: Less Irrelevant Information, More Explicit Evidence, and More Effective Recall via Evidence Chains",
+     "url": "https://arxiv.org/abs/2604.27852",
+     "year": "2026"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/joint-evidence-recall.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/hybrid-search-rank-fusion.html"
+   ],
+   "additionalReading": {
+    "title": "UAEval4RAG",
+    "url": "https://aclanthology.org/2025.acl-long.415/",
+    "focus": "Questions unanswerable from a given knowledge base",
+    "question": "Separate corpus-level unanswerability from an answerable query whose supporting chain is absent from the top results. A larger retrieval budget can only fix the latter.",
+    "code": "https://github.com/SalesforceAIResearch/Unanswerability_RAGE"
+   }
+  },
+  {
+   "title": "RULER long-context retrieval and multi-hop accuracy",
+   "question": "Can single-fact recall predict whether an LLM retrieves both facts?",
+   "summary": "Long-context retrieval scores for individual facts leave their joint hit rate unknown. A multi-hop answer may require both facts on the same query.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/joint-evidence-recall.html",
+   "area": "RAG evaluation and long-context research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/rag-evaluation-research-ideas.html",
+   "workedExample": "Two facts retrieved on 80% and 75% of queries can occur together on 55% to 75%. Multiplying the rates selects just one dependence pattern.",
+   "comparison": "Keep marginal hits fixed and permute which queries fail together. Compare any-hit, all-hit and answer accuracy. For alternative valid chains, label success against each sufficient set.",
+   "diagnostic": "Keep the prompt and document length fixed while varying the locations of two facts. Pair the two hit indicators by query and compare the observed intersection with the product of marginal recalls.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/36.md",
+   "scripts": [
+    "index-next/v81/check_28_36.py"
+   ],
+   "papers": [
+    {
+     "title": "RULER: What's the Real Context Size of Your Long-Context Language Models?",
+     "url": "https://arxiv.org/abs/2404.06654",
+     "year": "2024"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/multi-hop-rag-evidence.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/multi-image-ablation.html"
+   ]
+  },
+  {
+   "title": "Hybrid retrieval and reciprocal rank fusion in RAG",
+   "question": "Does reciprocal rank fusion reward duplicate evidence?",
+   "summary": "A dense retriever and BM25 can repeatedly return the same evidence. Rank fusion may lift a repeated fact above a second fact a question needs.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/hybrid-search-rank-fusion.html",
+   "area": "RAG evaluation and long-context research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/rag-evaluation-research-ideas.html",
+   "workedExample": "Reciprocal rank fusion rewards documents that rank well across lists. Two nearly identical retrievers can reinforce the same source while an essential second source stays below the cutoff.",
+   "comparison": "Fix the passage budget. Compare sparse, dense and fused lists, then duplicate one ranking as a control. Record distinct supporting facts, full chains and source diversity alongside rank metrics.",
+   "diagnostic": "For versioned documents, assign a fact ID and a version ID to each passage. Compare fusion before and after deduplication at a fixed cutoff. Keep two editions distinct whenever the question asks what changed between them.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/64.md",
+   "scripts": [
+    "index-next/v81/check_64_72.py",
+    "index-next/v81/recheck46_81.py"
+   ],
+   "papers": [
+    {
+     "title": "Reciprocal Rank Fusion Outperforms Condorcet and Individual Rank Learning Methods",
+     "url": "https://cormack.uwaterloo.ca/cormack/cormacksigir09-rrf.pdf",
+     "year": "2009"
+    },
+    {
+     "title": "The Probabilistic Relevance Framework: BM25 and Beyond",
+     "url": "https://doi.org/10.1561/1500000019",
+     "year": "2009"
+    },
+    {
+     "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+     "url": "https://aclanthology.org/2020.emnlp-main.550.pdf#page=5",
+     "year": "2020"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/multi-hop-rag-evidence.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/agent-evidence-stopping.html"
+   ],
+   "additionalReading": {
+    "title": "VersionRAG",
+    "url": "https://arxiv.org/abs/2510.08109",
+    "focus": "Version-aware retrieval over changing documents",
+    "question": "Use version-sensitive questions to check whether rank fusion promotes an obsolete passage. Compare the version selected with the one valid at the query date.",
+    "code": "https://github.com/jofulab/versionrag"
+   }
+  },
+  {
+   "title": "Agent memory retrieval under a fixed step budget",
+   "question": "When should an LLM agent spend its last steps on memory lookup?",
+   "summary": "A memory query is useful only if the agent can still act on the result. Count the retrieval step against the same finite horizon as execution.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/agent-memory-query-cost.html",
+   "area": "RAG evaluation and long-context research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/rag-evaluation-research-ideas.html",
+   "workedExample": "The lookup can improve the next decision while consuming the only step left to execute it. Its value depends on what can still be completed after retrieval.",
+   "comparison": "Replay equal-horizon episodes with and without a memory query. Vary the steps remaining at the fork. Count unfinished plans and successful repairs separately.",
+   "diagnostic": "At the same state, log which actions remain feasible before and after the lookup. A correct memory hit followed by a timeout reveals an execution constraint that a standalone retrieval score cannot capture.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/12.md",
+   "scripts": [
+    "index-next/depth/decisions.py",
+    "edition2/derivations/calc_evaluation.py",
+    "index-next/v81/recheck01_12.py"
+   ],
+   "papers": [
+    {
+     "title": "ViReSkill: Vision-Grounded Replanning with Skill Memory for LLM-Based Planning in Lifelong Robot Learning",
+     "url": "https://arxiv.org/abs/2509.24219",
+     "year": "2025"
+    },
+    {
+     "title": "Search-R1: Training LLMs to Reason and Leverage Search Engines with Reinforcement Learning",
+     "url": "https://arxiv.org/abs/2503.09516",
+     "year": "2025"
+    },
+    {
+     "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+     "url": "https://arxiv.org/abs/2210.03629",
+     "year": "2022"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/agent-evidence-stopping.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/agent-tool-critical-path.html"
+   ],
+   "additionalReading": {
+    "title": "Adaptive-RAG",
+    "url": "https://arxiv.org/abs/2403.14403",
+    "focus": "Retrieval choices conditioned on question complexity",
+    "question": "Label the examples whose answers change after retrieval. Among the hardest examples, how many can the extra call still help?"
+   }
+  },
+  {
+   "title": "Memory decay and long-context retrieval accuracy",
+   "question": "When does a fading memory change a long-context answer?",
+   "summary": "The half-life of a memory trace and the time until its answer changes measure different events. The competing answer sets the decision margin.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/memory-decay-decision-margin.html",
+   "area": "RAG evaluation and long-context research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/rag-evaluation-research-ideas.html",
+   "workedExample": "A decaying contribution changes the winner only if it crosses the gap between competing readouts. Two decisions with identical decay and different margins can fail at different times.",
+   "comparison": "Hold the write sequence fixed and vary the readout margin. Plot the first decision flip against the state half-life. Report cases with no flip before the horizon.",
+   "diagnostic": "Compare traces with the same decay factor and different initial distractor strengths. A trace that never crosses the competing score during the observation window contributes a lower bound on the time to failure.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/06.md",
+   "scripts": [
+    "edition2/derivations/calc_luna.py",
+    "edition2/derivations/calc_original.py",
+    "index-next/depth/middle.py"
+   ],
+   "papers": [
+    {
+     "title": "Using Fast Weights to Attend to the Recent Past",
+     "url": "https://arxiv.org/abs/1610.06258",
+     "year": "2016"
+    },
+    {
+     "title": "GRPO-λ: Credit Assignment improves LLM Reasoning",
+     "url": "https://arxiv.org/abs/2510.00194",
+     "year": "2025"
+    },
+    {
+     "title": "Selective Successor Eligibility Traces for RLVR",
+     "url": "https://arxiv.org/abs/2605.05965",
+     "year": "2026"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/recurrent-state-invalidation.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/fixed-point-stopping.html"
+   ]
+  },
+  {
+   "title": "Prefix edits and recurrent state cache invalidation",
+   "question": "Which cached Gated DeltaNet states survive a prompt edit?",
+   "summary": "A prompt edit changes the state entering an unchanged suffix. Exact reuse depends on where the recurrent update erases that difference.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/recurrent-state-invalidation.html",
+   "area": "RAG evaluation and long-context research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/rag-evaluation-research-ideas.html",
+   "workedExample": "An unchanged suffix can inherit a different recurrent state. A reset that discards the complete edited state cuts the dependency even if the suffix stays long.",
+   "comparison": "Trace an edit through the state updates. Compare suffix reuse with full recomputation under hard resets and soft decay. Report the first mismatching read and its distance from the edit.",
+   "diagnostic": "Follow two states through the same suffix and check their difference immediately after a candidate reset. Matching the current output alone is insufficient when a later readout can observe a component that the current one ignores.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/05.md",
+   "scripts": [
+    "index-next/depth/middle.py",
+    "index-next/v81/recheck01_12.py",
+    "edition2/derivations/calc_luna.py",
+    "edition2/derivations/calc_original.py"
+   ],
+   "papers": [
+    {
+     "title": "Gated Delta Networks: Improving Mamba2 with Delta Rule",
+     "url": "https://arxiv.org/abs/2412.06464",
+     "year": "2024"
+    },
+    {
+     "title": "Erase-then-Delta Attention: Decoupling Erase and Write Addresses in Delta-Rule Linear Attention",
+     "url": "https://arxiv.org/abs/2606.26560",
+     "year": "2026"
+    },
+    {
+     "title": "TreeWY: Speculative Verification for Gated DeltaNet Hybrids",
+     "url": "https://arxiv.org/abs/2608.20961",
+     "year": "2026"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/memory-decay-decision-margin.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/looped-kv-reuse.html"
+   ]
+  },
+  {
+   "title": "LLM agent evaluation with paired retries and tool replay",
+   "question": "Did an agent harness edit fix the failure or get a luckier retry?",
+   "summary": "A successful agent retry can reflect a different tool response. Paired replay from the last common state isolates the contribution of a harness edit.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/agent-failure-attribution.html",
+   "area": "LLM agent evaluation and tool-use research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-agent-evaluation-research-ideas.html",
+   "workedExample": "A successful rerun can result from a changed tool response, starting state or random draw. A matched fork puts the intervention at the same decision point.",
+   "comparison": "Freeze the state before the failure and pair edited and unedited continuations. Count both repairs and regressions on new states. Repeat with a no-op edit to measure disagreement caused by replay noise.",
+   "diagnostic": "Keep the question, state and available budget identical at the fork. A no-op edit estimates variation between two runs of the same policy. Compare this variation with the repair rate attributed to the edit on held-out states.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/68.md",
+   "scripts": [
+    "index-next/v81/check_64_72.py",
+    "index-next/v81/recheck46_81.py"
+   ],
+   "papers": [
+    {
+     "title": "ASSAY: Testing Harness Edits Where the Agent Fails",
+     "url": "https://arxiv.org/abs/2612.17171",
+     "year": "2026"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/recursive-agent-improvement.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/mcnemar-aggregate-scores.html"
+   ]
+  },
+  {
+   "title": "RAG abstention and optimal stopping for search agents",
+   "question": "When should a retrieval agent search again, answer or abstain?",
+   "summary": "Evidence can reduce uncertainty without changing the answer an agent should give. Compare the expected reduction in decision loss with another retrieval step.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/agent-evidence-stopping.html",
+   "area": "LLM agent evaluation and tool-use research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-agent-evaluation-research-ideas.html",
+   "workedExample": "An observation can reduce uncertainty yet leave the preferred action unchanged for every outcome. Under a fixed decision loss, that observation has zero immediate decision value.",
+   "comparison": "Replay a state with two remaining hypotheses. Compare answering now and buying one more observation under the same error costs. Vary the observation price and the remaining horizon.",
+   "diagnostic": "Construct paired queries with the same first retrieval. In one corpus the missing fact exists beyond the cutoff, while in the other it is absent. Score further retrieval, answering and abstaining separately under one declared cost of error.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/67.md",
+   "scripts": [
+    "index-next/v81/check_64_72.py",
+    "index-next/v81/recheck46_81.py"
+   ],
+   "papers": [
+    {
+     "title": "Lazy Agents Answer Against Their Own Beliefs: Reinforcement Learning with Verifiable Beliefs Teaches Them to Act on What They Believe",
+     "url": "https://arxiv.org/abs/2611.32884",
+     "year": "2026"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/agent-memory-query-cost.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/multi-hop-rag-evidence.html"
+   ],
+   "additionalReading": {
+    "title": "UAEval4RAG",
+    "url": "https://aclanthology.org/2025.acl-long.415/",
+    "focus": "Evaluating rejection of unanswerable requests",
+    "question": "For each query, distinguish refusal with missing evidence from refusal despite a sufficient passage. Count the tool calls made before each decision.",
+    "code": "https://github.com/SalesforceAIResearch/Unanswerability_RAGE"
+   }
+  },
+  {
+   "title": "Recursive self-improvement in web search agents",
+   "question": "Does a better search agent also design better agent harnesses?",
+   "summary": "An executor can retain previous gains after the ability to propose useful edits stalls. Compare each generation of the optimizer from a common starting state.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/recursive-agent-improvement.html",
+   "area": "LLM agent evaluation and tool-use research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-agent-evaluation-research-ideas.html",
+   "workedExample": "An executor can keep gains inherited from earlier versions even after the ability to propose useful changes stalls. The final executor score combines both effects.",
+   "comparison": "Give each generation the same set of fresh starting executors and equal editing budgets. Compare gains from a common start with the cumulative trajectory. Keep evaluation tasks out of the editing loop.",
+   "diagnostic": "Give every generation the same unmodified executor and equal edit budget. Evaluate its proposed revision on fresh tasks. Plot these gains alongside those of the inherited executor to distinguish transfer from accumulation.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/69.md",
+   "scripts": [
+    "index-next/v81/check_64_72.py",
+    "index-next/v81/recheck46_81.py"
+   ],
+   "papers": [
+    {
+     "title": "Improving the Improver: Does Recursive Harness Improvement Emerge in Web Search Agents?",
+     "url": "https://arxiv.org/abs/2612.14010",
+     "year": "2026"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/agent-failure-attribution.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/research-agent-handoffs.html"
+   ]
+  },
+  {
+   "title": "Parallel tool calling and LLM agent latency",
+   "question": "Which tool calls can an agent run in parallel to reduce latency?",
+   "summary": "The critical path of a tool dependency graph sets a lower bound on completion time. Shared resources can create extra waits between independent calls.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/agent-tool-critical-path.html",
+   "area": "LLM agent evaluation and tool-use research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-agent-evaluation-research-ideas.html",
+   "workedExample": "Only calls on a binding dependency path can shorten the ideal schedule when accelerated. Two independent calls can still compete for one limited resource.",
+   "comparison": "Compare serial and parallel schedules on the same dependency graph. Add one shared resource limit. Track queue time, critical-path duration and final completion time separately.",
+   "diagnostic": "Record request-ready, start and finish times. A call waiting for an input has a dependency delay. A ready call waiting for an available worker has a scheduling delay. Compare these delays before increasing concurrency.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/66.md",
+   "scripts": [
+    "index-next/v81/check_64_72.py",
+    "index-next/v81/recheck46_81.py"
+   ],
+   "papers": [
+    {
+     "title": "CATP-LLM: Empowering Large Language Models for Cost-Aware Tool Planning",
+     "url": "https://arxiv.org/html/2411.16313#S3.S1",
+     "year": "2024"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/agent-memory-query-cost.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/agent-failure-attribution.html"
+   ]
+  },
+  {
+   "title": "AI research agent benchmarks and artifact handoffs",
+   "question": "Can one research agent build on another agent’s intermediate result?",
+   "summary": "An end-to-end AI research benchmark depends on the quality of intermediate artifacts. A clean reference input can conceal failures inherited from an earlier stage.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/research-agent-handoffs.html",
+   "area": "LLM agent evaluation and tool-use research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-agent-evaluation-research-ideas.html",
+   "workedExample": "Scoring each stage with a clean reference input hides errors inherited from the previous stage. A reproducible artifact can be useful even when its creator cannot finish the full workflow.",
+   "comparison": "Cross reference and generated artifacts with the same downstream evaluator. Compare success after a clean restart, missing dependencies and recovery time. Separate interface errors from scientific errors.",
+   "diagnostic": "Keep the downstream task fixed and exchange only the artifact passed to it. Compare the performance loss after a handoff with the loss after a restart using the same artifact to separate compatibility and state dependence.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/70.md",
+   "scripts": [
+    "index-next/v81/check_64_72.py",
+    "index-next/v81/recheck46_81.py"
+   ],
+   "papers": [
+    {
+     "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+     "url": "https://arxiv.org/abs/2612.17333",
+     "year": "2026"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/scientific-agent-reproducibility.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/recursive-agent-improvement.html"
+   ]
+  },
+  {
+   "title": "Numerical verification for self-optimizing AI systems",
+   "question": "How can an agent check an inference optimization independently?",
+   "summary": "When the evaluator shares the optimized computation, a numerical discrepancy can enter both sides of a comparison. Keep an independent reference for each operation.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/agent-independent-validation.html",
+   "area": "LLM agent evaluation and tool-use research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-agent-evaluation-research-ideas.html",
+   "workedExample": "A change to a compute path can also change the reference used to evaluate the next change. Aggregate throughput may rise even when isolated inputs silently diverge.",
+   "comparison": "Keep a frozen independent reference and replay boundary inputs before accepting a revision. Compare elementwise deviations, task outputs and throughput. Test whether reverting one change restores agreement.",
+   "diagnostic": "Choose small inputs with known outputs and compare every intermediate result against the frozen reference. A throughput gain and an aggregate score can coexist with errors on individual cases.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/71.md",
+   "scripts": [
+    "index-next/v81/check_64_72.py",
+    "index-next/v81/recheck46_81.py"
+   ],
+   "papers": [
+    {
+     "title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
+     "url": "https://arxiv.org/abs/2612.11567",
+     "year": "2026"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/online-softmax-precision.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/scientific-agent-reproducibility.html"
+   ]
+  },
+  {
+   "title": "Reproducibility in scientific AI agent benchmarks",
+   "question": "Can another researcher reproduce a result from an agent’s files?",
+   "summary": "A research agent can deliver a convincing report while omitting the intermediate data needed to reproduce it. Clean execution makes those dependencies observable.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/scientific-agent-reproducibility.html",
+   "area": "LLM agent evaluation and tool-use research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-agent-evaluation-research-ideas.html",
+   "workedExample": "A plausible report may depend on undeclared files or a mutable preprocessing step. Rerunning the artifact in a clean environment tests a different property from scoring the written answer.",
+   "comparison": "Pin data versions, split definitions and numerical tolerances. Compare original and independent reruns on the same inputs. Record the first divergent intermediate and any undeclared dependency.",
+   "diagnostic": "On a public numeric example, save input hashes, declared versions and the exact scoring rule. Compare the first output that differs during replay. The failure may occur before the final analysis is even reached.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/72.md",
+   "scripts": [
+    "index-next/v81/check_64_72.py",
+    "index-next/v81/recheck46_81.py"
+   ],
+   "papers": [
+    {
+     "title": "AI4Sci-Bench: End-To-End Science Tasks for AI Agents",
+     "url": "https://arxiv.org/abs/2612.13502",
+     "year": "2026"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/research-agent-handoffs.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/agent-independent-validation.html"
+   ]
+  },
+  {
+   "title": "Observation latency in embodied agent control",
+   "question": "When is it worth waiting for a sensor before an agent acts?",
+   "summary": "A reliable observation can arrive too late to improve a decision. Compare a delayed sensor with a fixed timer at the same action deadline.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/settling-signal-value.html",
+   "area": "LLM agent evaluation and tool-use research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-agent-evaluation-research-ideas.html",
+   "workedExample": "Waiting can prevent an action on an unstable state. A signal that arrives after the action deadline loses its value even if it classifies the state perfectly.",
+   "comparison": "Replay a fixed set of settling times. Compare a timer with a delayed signal as the deadline varies. Price failed actions and waiting in the same units before locating the crossover.",
+   "diagnostic": "Timestamp the physical event, the sensor report and the last feasible action separately. The decision can use only reports delivered before that cutoff. Evaluate earlier and later deadlines on the same event trace.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/15.md",
+   "scripts": [
+    "edition2/derivations/calc_evaluation.py",
+    "index-next/v81/recheck13_18.py",
+    "index-next/v81/probing.py",
+    "index-next/depth/late.py"
+   ],
+   "papers": [
+    {
+     "title": "Domain Randomization for Transferring Deep Neural Networks from Simulation to the Real World",
+     "url": "https://arxiv.org/abs/1703.06907",
+     "year": "2017"
+    },
+    {
+     "title": "Diffusion Policy: Visuomotor Policy Learning via Action Diffusion",
+     "url": "https://arxiv.org/abs/2303.04137",
+     "year": "2023"
+    },
+    {
+     "title": "Mastering Diverse Domains through World Models",
+     "url": "https://arxiv.org/abs/2301.04104",
+     "year": "2023"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/agent-evidence-stopping.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/simulation-transfer-evaluation.html"
+   ]
+  },
+  {
+   "title": "McNemar’s test for aggregate LLM benchmark scores",
+   "question": "Can aggregate accuracy identify a significant paired difference?",
+   "summary": "The exact McNemar test uses discordant pairs. Equal accuracy gains can fall on opposite sides of a significance threshold when the overlaps differ.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/mcnemar-aggregate-scores.html",
+   "area": "LLM benchmark reliability and evaluation research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-benchmark-reliability-research-ideas.html",
+   "workedExample": "Ten wins and two losses give the same net lead as eleven wins and three losses. The exact two-sided McNemar p-values are 0.03857 and 0.05737. The missing quantity is the number of disagreements.",
+   "comparison": "Enumerate the joint tables consistent with the published repair and regression counts. If the feasible p-values straddle the decision threshold, request an overlap count or per-item predictions.",
+   "diagnostic": "For a common binary test set, the net accuracy gain in counts gives wins minus losses. Ask for wins plus losses as well. Both counts can then be recovered even if the authors cannot release individual predictions.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/11.md",
+   "scripts": [
+    "edition2/derivations/calc_evaluation.py",
+    "edition2/derivations/calc_original.py",
+    "index-next/v81/recheck01_12.py",
+    "index-next/depth/decisions.py"
+   ],
+   "papers": [
+    {
+     "title": "Denoising Iterative Self-Correction: Structured Verification Loops for Reliable LLM Reasoning",
+     "url": "https://arxiv.org/abs/2606.21724",
+     "year": "2026"
+    },
+    {
+     "title": "Training Verifiers to Solve Math Word Problems",
+     "url": "https://arxiv.org/abs/2110.14168",
+     "year": "2021"
+    },
+    {
+     "title": "LLMs Gaming Verifiers: RLVR can Lead to Reward Hacking",
+     "url": "https://arxiv.org/abs/2604.15149",
+     "year": "2026"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/paired-accuracy-overlap.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/benchmark-ranking-uncertainty.html"
+   ]
+  },
+  {
+   "title": "Paired bootstrap confidence intervals for LLM leaderboards",
+   "question": "How often would resampling reverse an LLM benchmark ranking?",
+   "summary": "The stability of a leaderboard gap depends on the distribution of paired score differences. Large gains on a few examples can dominate the mean.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/benchmark-ranking-uncertainty.html",
+   "area": "LLM benchmark reliability and evaluation research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-benchmark-reliability-research-ideas.html",
+   "workedExample": "The same mean lead can come from a few large differences or many small ones. The distribution of paired differences governs how often resampling reverses the ranking.",
+   "comparison": "Resample shared item IDs for both systems and record ties and reversals. Repeat with clusters when prompts share a source. Compare the two estimates before reporting leaderboard stability.",
+   "diagnostic": "Sample item IDs once for each bootstrap replicate and use the same draw for both systems. When questions share a passage, repeat the analysis with passage-level resampling to measure sensitivity to dependence.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/80.md",
+   "scripts": [
+    "index-next/v81/check_73_81.py"
+   ],
+   "papers": [
+    {
+     "title": "Statistical Significance Tests for Machine Translation Evaluation",
+     "url": "https://aclanthology.org/W04-3250.pdf#page=6",
+     "year": "2004"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/mcnemar-aggregate-scores.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-benchmark-distribution-shift.html"
+   ]
+  },
+  {
+   "title": "LLM benchmark drift and ranking reversals under covariate shift",
+   "question": "How much task mixture shift would reverse a model ranking?",
+   "summary": "An LLM leaderboard can change when the task mixture changes even if every within-group score is stable. Reweighting estimates the crossover.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-benchmark-distribution-shift.html",
+   "area": "LLM benchmark reliability and evaluation research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-benchmark-reliability-research-ideas.html",
+   "workedExample": "Suppose one system leads by 10 percentage points on short inputs and trails by 20 on long ones. With long-input share p, its accuracy lead is (1−3p)/10. The ranking flips at p=1/3 while both group scores stay fixed.",
+   "comparison": "Estimate paired differences by group, then sweep the mixture weights. Compare the reweighted prediction with a later sample. A change within groups requires more than a mixture correction.",
+   "diagnostic": "Estimate the lead under the new input mixture using the old within-group scores. Compare it with the observed lead and its sampling uncertainty. A remaining discrepancy motivates checking for a change within groups.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/81.md",
+   "scripts": [
+    "index-next/v81/check_73_81.py"
+   ],
+   "papers": [
+    {
+     "title": "Covariate Shift Adaptation by Importance Weighted Cross Validation",
+     "url": "https://www.jmlr.org/papers/volume8/sugiyama07a/sugiyama07a.pdf#page=4",
+     "year": "2007"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/benchmark-ranking-uncertainty.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/importance-weight-ess.html"
+   ]
+  },
+  {
+   "title": "Benchmark contamination and test order permutation",
+   "question": "Can a permutation test distinguish memorization from benchmark structure?",
+   "summary": "A black-box contamination test can favor the original test order because adjacent examples share context. Block permutations preserve local dependencies.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/benchmark-contamination-order.html",
+   "area": "LLM benchmark reliability and evaluation research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-benchmark-reliability-research-ideas.html",
+   "workedExample": "An unusually high rank for the original order is informative only against plausible permutations. Shuffling linked passages can destroy coherence independently of memorization.",
+   "comparison": "Compare unrestricted and block-preserving permutations. Freeze the scoring rule and account for ties. If the rank changes sharply, isolate sequence structure before attributing it to exposure.",
+   "diagnostic": "Shuffle whole passages with their questions attached, then compare with a shuffle of individual questions. An effect that appears only when passage structure is destroyed warrants a check for coherence effects.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/18.md",
+   "scripts": [
+    "edition2/derivations/calc_evaluation.py",
+    "index-next/v81/recheck13_18.py",
+    "index-next/depth/late.py"
+   ],
+   "papers": [
+    {
+     "title": "Proving Test Set Contamination in Black Box Language Models",
+     "url": "https://arxiv.org/abs/2310.17623",
+     "year": "2023"
+    },
+    {
+     "title": "WildIng: A Wildlife Image Invariant Representation Model for Geographical Domain Shift",
+     "url": "https://arxiv.org/abs/2601.00993",
+     "year": "2026"
+    },
+    {
+     "title": "OpenWildlife: Open-Vocabulary Multi-Species Wildlife Detector for Geographically-Diverse Aerial Imagery",
+     "url": "https://arxiv.org/abs/2506.19204",
+     "year": "2025"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/counterexample-search-coverage.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-benchmark-distribution-shift.html"
+   ]
+  },
+  {
+   "title": "Zero failures and confidence bounds for LLM evaluation",
+   "question": "How much evidence does a counterexample search with no failures provide?",
+   "summary": "A zero-failure confidence bound depends on the number of independent trials under a stated distribution. Adaptive prompt revisions change that denominator.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/counterexample-search-coverage.html",
+   "area": "LLM benchmark reliability and evaluation research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-benchmark-reliability-research-ideas.html",
+   "workedExample": "For n independent draws with a fixed failure probability p, zero failures occur with probability (1−p)ⁿ. Adaptive search can spend many attempts on the same region.",
+   "comparison": "Separate discovery from a fresh audit sampled from a declared distribution. Report independent trials and the one-sided bound 1−0.05^(1/n). Repeated variants of one seed require a dependence analysis.",
+   "diagnostic": "Keep seed prompts in separate groups. Use the exploratory search to identify possible failures, then take a fresh independent sample for the probability estimate. Counting related variations as new trials can make the interval artificially narrow.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/13.md",
+   "scripts": [
+    "edition2/derivations/calc_evaluation.py",
+    "index-next/v81/recheck13_18.py",
+    "index-next/depth/late.py"
+   ],
+   "papers": [
+    {
+     "title": "Mathematical Discoveries from Program Search with Large Language Models",
+     "url": "https://github.com/google-deepmind/funsearch",
+     "year": "2024"
+    },
+    {
+     "title": "A 50-Vertex Cubic Counterexample to the Domination-versus-Edge-Domination Conjecture",
+     "url": "https://arxiv.org/abs/2609.10783",
+     "year": "2026"
+    },
+    {
+     "title": "The signature and cusp geometry of hyperbolic knots",
+     "url": "https://arxiv.org/abs/2111.15323",
+     "year": "2021"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/benchmark-contamination-order.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/benchmark-ranking-uncertainty.html"
+   ]
+  },
+  {
+   "title": "Training data selection and rejection sampling bias",
+   "question": "How can an audit estimate false rejections in LLM data filtering?",
+   "summary": "A review queue optimized to rescue useful training examples overrepresents likely mistakes. Estimating the rejection rate requires known sampling probabilities.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/data-filter-audit.html",
+   "area": "LLM benchmark reliability and evaluation research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-benchmark-reliability-research-ideas.html",
+   "workedExample": "Reviewing the riskiest rejected examples may recover many useful records. Their error rate describes that selected subset, leaving the rest of the rejected pool unidentified.",
+   "comparison": "Allocate part of the review budget to random samples in each rejection stratum. Compare rescued counts and probability-weighted error estimates. A stratum with zero inclusion probability prevents a full-population estimate.",
+   "diagnostic": "Keep the selection probability with each reviewed record. A high recovery rate in a priority queue can coexist with a low false-rejection rate overall. Compare a weighted estimate with the same sample scored as if it were uniform.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/07.md",
+   "scripts": [
+    "edition2/derivations/calc_training.py",
+    "index-next/v81/recheck01_12.py",
+    "index-next/depth/middle.py"
+   ],
+   "papers": [
+    {
+     "title": "DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining",
+     "url": "https://arxiv.org/abs/2305.10429",
+     "year": "2023"
+    },
+    {
+     "title": "Self-Instruct: Aligning Language Models with Self-Generated Instructions",
+     "url": "https://arxiv.org/abs/2212.10560",
+     "year": "2022"
+    },
+    {
+     "title": "Let Training Guide Selection: Online Synthetic Data Filtering via Real-Anchored Utility",
+     "url": "https://arxiv.org/abs/2609.29988",
+     "year": "2026"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/importance-weight-ess.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/reasoning-length-truncation.html"
+   ]
+  },
+  {
+   "title": "LLM routing accuracy and the oracle gap",
+   "question": "How much can a router gain from two LLMs with equal accuracy?",
+   "summary": "Paired errors determine the ceiling for model selection. A cheap routing signal can recover only the part of that ceiling it can predict before inference.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/paired-accuracy-overlap.html",
+   "area": "LLM benchmark reliability and evaluation research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-benchmark-reliability-research-ideas.html",
+   "workedExample": "Two systems each solve 80 of 100 items. Their errors can coincide or be disjoint. An oracle choosing per item could therefore solve anywhere from 80 to 100.",
+   "comparison": "Join outcomes by item ID. On held-out items compare the best fixed choice, a pre-answer signal and the oracle. Charge for acquiring the signal. A large oracle gap can coexist with zero usable gain.",
+   "diagnostic": "Make a two-by-two table of correct and incorrect answers. A router earns its advantage on the two off-diagonal cells alone. Score its decisions there, then multiply by the frequency of disagreements on the full test set.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/01.md",
+   "scripts": [
+    "edition2/derivations/calc_choice.py",
+    "index-next/depth/early.py"
+   ],
+   "papers": [
+    {
+     "title": "Simulating Study Data to Support Expected Value of Sample Information Calculations: A Tutorial",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8793320/",
+     "year": "2022"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/mcnemar-aggregate-scores.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/test-time-compute-allocation.html"
+   ],
+   "additionalReading": {
+    "title": "RouteLLM",
+    "url": "https://arxiv.org/abs/2406.18665",
+    "focus": "Router selection and the strong-model call budget",
+    "question": "Compare the router with a random assignment at the same call rate. Use the oracle only to bound the remaining opportunity."
+   }
+  },
+  {
+   "title": "Adaptive test-time compute allocation for LLM reasoning",
+   "question": "Does first-answer confidence help allocate an LLM inference budget?",
+   "summary": "An adaptive reasoning policy can beat a weak fixed budget by changing the mix of short and long answers. Shuffle that mix to isolate prompt selection.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/test-time-compute-allocation.html",
+   "area": "Adaptive test-time compute and LLM reasoning research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/test-time-compute-research-ideas.html",
+   "workedExample": "A weak fixed allocation can make any routing rule look useful. If decision signals carry no information about the better action, a matched random mixture can reproduce the allocation in expectation.",
+   "comparison": "Select fixed budgets on validation data. On held-out traces compare the best feasible fixed policy, shuffled assignments and the router. Charge for routing and keep the total compute cap unchanged.",
+   "diagnostic": "For a small language model, compare a first-answer confidence threshold with the best validation-tuned fixed budget and a shuffled allocation. Within matched cost groups keep the number of extensions unchanged. Record tokens spent estimating confidence, then compare net repairs on held-out questions.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/44.md",
+   "scripts": [
+    "index-next/v81/check_37_45.py"
+   ],
+   "papers": [
+    {
+     "title": "Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters",
+     "url": "https://arxiv.org/abs/2408.03314",
+     "year": "2024"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/second-pass-revision.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/early-stopping-self-consistency.html"
+   ],
+   "additionalReading": {
+    "title": "Is That Your Final Answer?",
+    "url": "https://aclanthology.org/2025.acl-short.50/",
+    "focus": "Confidence-based selective answering under test-time scaling",
+    "question": "Changing an abstention threshold changes which answers are scored. For a compute allocation study, hold coverage fixed and compare which prompts receive extra work.",
+    "code": "https://github.com/wjurayj/final_answer"
+   }
+  },
+  {
+   "title": "LLM self-correction and adaptive second-pass routing",
+   "question": "Can first-answer confidence predict which prompts need revision?",
+   "summary": "Low confidence may identify an incorrect answer that another pass cannot repair. Selective revision depends on the difference between fixes and regressions.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/second-pass-revision.html",
+   "area": "Adaptive test-time compute and LLM reasoning research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/test-time-compute-research-ideas.html",
+   "workedExample": "The change in overall accuracy subtracts regressions from repairs. Two revision policies can tie even if one changes many more answers and is much harder to route safely.",
+   "comparison": "Log the four first-pass and second-pass correctness cells. Compare an observable gate with random selection at equal cost. Keep reference answers out of the gate inputs.",
+   "diagnostic": "Group first answers by a signal computed before revision. Within each group retain both directions of change. Compare the ordering by initial error rate with the ordering by net repairs per unit of added compute.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/21.md",
+   "scripts": [
+    "index-next/v81/check_19_27.py"
+   ],
+   "papers": [
+    {
+     "title": "Think-at-Hard: Dynamic Looped Transformers for Improved Reasoning",
+     "url": "https://arxiv.org/abs/2511.08577",
+     "year": "2025"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/test-time-compute-allocation.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/recurrent-depth-repairs.html"
+   ],
+   "additionalReading": {
+    "title": "Is That Your Final Answer?",
+    "url": "https://aclanthology.org/2025.acl-short.50/",
+    "focus": "Confidence thresholds for selective question answering",
+    "question": "Confidence can predict whether to abstain. A second pass poses a different question. Among low-confidence answers, which ones are actually repaired?",
+    "code": "https://github.com/wjurayj/final_answer"
+   }
+  },
+  {
+   "title": "Adaptive depth in looped Transformers",
+   "question": "When does a deeper Transformer loop break more answers than it repairs?",
+   "summary": "An early exit policy needs both correction and regression rates. Compare the two transitions at each recurrent depth before extrapolating an accuracy curve.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/recurrent-depth-repairs.html",
+   "area": "Adaptive test-time compute and LLM reasoning research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/test-time-compute-research-ideas.html",
+   "workedExample": "If an extra step repairs 30% of failures and breaks 10% of successes, its net gain at accuracy a is 0.3(1−a)−0.1a. The sign changes at 3/4.",
+   "comparison": "Pair first and second outputs at a fixed answer length. Estimate both transition rates by difficulty. If they vary with depth, discard the single stationary threshold.",
+   "diagnostic": "Estimate the transition matrix on the inputs that actually reach each loop. A gate that already removed easy examples changes the mix of remaining inputs, so a threshold fitted on the full set may move.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/02.md",
+   "scripts": [
+    "edition2/derivations/calc_choice.py",
+    "edition2/derivations/calc_original.py",
+    "index-next/depth/early.py",
+    "index-next/v81/recheck01_12.py"
+   ],
+   "papers": [
+    {
+     "title": "Universal Transformers",
+     "url": "https://arxiv.org/abs/1807.03819",
+     "year": "2018"
+    },
+    {
+     "title": "Adaptive Depth in Looped Transformers: Diagnosing Learned Halting Gates and Trajectory Readouts",
+     "url": "https://arxiv.org/abs/2607.20519",
+     "year": "2026"
+    },
+    {
+     "title": "Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation",
+     "url": "https://arxiv.org/abs/2507.10524",
+     "year": "2025"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/second-pass-revision.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/fixed-point-stopping.html"
+   ]
+  },
+  {
+   "title": "Selective block looping in recurrent Transformers",
+   "question": "Does block order matter at a fixed Transformer depth budget?",
+   "summary": "Equal numbers of layer calls can implement different functions. Repeating a whole stack interleaves updates that local block repetition keeps together.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/looped-transformer-block-order.html",
+   "area": "Adaptive test-time compute and LLM reasoning research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/test-time-compute-research-ideas.html",
+   "workedExample": "For A(x)=x+1 and B(x)=2x, applying A, B, A, B to zero returns 6. Applying A, A, B, B returns 8. A threshold of 7 separates the decisions at the same four calls.",
+   "comparison": "Compare two legal execution orders with equal block counts and an explicit cache policy. Include commuting transforms as a negative control and log the first state divergence.",
+   "diagnostic": "Write out the order of block applications for each legal schedule. Compare a commuting example with a noncommuting pair. Holding the call count fixed isolates order only when every schedule uses the same blocks equally often.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/19.md",
+   "scripts": [
+    "index-next/v81/check_19_27.py"
+   ],
+   "papers": [
+    {
+     "title": "Training-Free Looped Transformers",
+     "url": "https://arxiv.org/abs/2605.23872",
+     "year": "2026"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/recurrent-depth-repairs.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/depth-routing-interaction.html"
+   ]
+  },
+  {
+   "title": "Residual error bounds for deep equilibrium models",
+   "question": "Can a recurrent model stop with a small residual and a large error?",
+   "summary": "A small fixed-point residual can be misleading near a weak contraction. The contraction factor determines how much error the stopping tolerance permits.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/fixed-point-stopping.html",
+   "area": "Adaptive test-time compute and LLM reasoning research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/test-time-compute-research-ideas.html",
+   "workedExample": "A contraction with factor q gives a residual-to-error bound proportional to 1/(1−q). As q approaches one, a small update can coexist with a large distance to the fixed point.",
+   "comparison": "Sweep q on a scalar recurrence at a fixed residual tolerance. Compare residual stopping with a known solution. With no contraction certificate, measure output stability independently.",
+   "diagnostic": "For a scalar affine recurrence, solve the fixed point and plot the residual and true error at every step. The gap widens near a contraction factor of one. A numerical residual alone cannot certify the contraction assumption.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/20.md",
+   "scripts": [
+    "index-next/v81/check_19_27.py"
+   ],
+   "papers": [
+    {
+     "title": "Deep Equilibrium Models",
+     "url": "https://arxiv.org/abs/1909.01377",
+     "year": "2019"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/looped-transformer-block-order.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/recurrent-depth-repairs.html"
+   ]
+  },
+  {
+   "title": "Self-consistency voting with correlated reasoning errors",
+   "question": "Why does chain-of-thought self-consistency stop improving?",
+   "summary": "Reasoning paths can repeat a shared mistake on the same questions. A fixed marginal error rate allows very different returns from extra samples.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/self-consistency-correlated-errors.html",
+   "area": "Adaptive test-time compute and LLM reasoning research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/test-time-compute-research-ideas.html",
+   "workedExample": "If all paths fail together on one subset, more votes cannot rescue that subset. The same single-path error rate can arise from independent or shared mistakes.",
+   "comparison": "Group paths by item and estimate joint failure across seeds and prompt families. Compare a shuffled independent baseline with intact groups at equal vote counts.",
+   "diagnostic": "Keep each question’s full vote vector. Contrast random subsets of its own paths with votes pooled across questions at the same marginal accuracy. The pooled version removes the item-specific dependence of interest.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/43.md",
+   "scripts": [
+    "index-next/v81/check_37_45.py"
+   ],
+   "papers": [
+    {
+     "title": "Self-Consistency Improves Chain of Thought Reasoning in Language Models",
+     "url": "https://arxiv.org/abs/2203.11171",
+     "year": "2022"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/irrevocable-majority.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/early-stopping-self-consistency.html"
+   ],
+   "additionalReading": {
+    "title": "Difficulty-Adaptive Self-Consistency",
+    "url": "https://aclanthology.org/2025.findings-naacl.383/",
+    "focus": "Adaptive sampling across questions of different difficulty",
+    "question": "Within each difficulty band, estimate how often independent samples land on the same wrong answer. Check whether increasing the sample budget changes that fraction.",
+    "code": "https://github.com/WangXinglin/DSC"
+   }
+  },
+  {
+   "title": "Early stopping and confidence in self-consistency decoding",
+   "question": "When does an early voting exit preserve the wrong LLM answer?",
+   "summary": "Agreement with the final vote and correctness against the answer key are separate outcomes. Measure both before attributing a gain to confidence-based stopping.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/early-stopping-self-consistency.html",
+   "area": "Adaptive test-time compute and LLM reasoning research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/test-time-compute-research-ideas.html",
+   "workedExample": "Matching the winner of a full vote and matching the correct answer are different events. A stopping rule can preserve a confidently wrong majority.",
+   "comparison": "Replay identical vote streams under a lead rule and a confidence rule. Log votes saved, flips against the full vote and errors against ground truth. Stratify by shared failure patterns.",
+   "diagnostic": "Cross-tabulate early and full decisions against the gold label. The cell where both agree on an error can grow even as the stopping rule looks more faithful. Track that cell across confidence thresholds.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/45.md",
+   "scripts": [
+    "index-next/v81/check_37_45.py"
+   ],
+   "papers": [
+    {
+     "title": "CGES: Confidence-Guided Early Stopping for Efficient and Accurate Self-Consistency",
+     "url": "https://arxiv.org/abs/2511.02603",
+     "year": "2025"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/irrevocable-majority.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/self-consistency-correlated-errors.html"
+   ],
+   "additionalReading": {
+    "title": "Difficulty-Adaptive Self-Consistency",
+    "url": "https://aclanthology.org/2025.findings-naacl.383/",
+    "focus": "Difficulty-based allocation of a sampling budget",
+    "question": "With the same total number of paths, compare stopping on agreement with allocating by predicted difficulty. Count unanimous errors in each group.",
+    "code": "https://github.com/WangXinglin/DSC"
+   }
+  },
+  {
+   "title": "Exact early stopping for self-consistency voting",
+   "question": "How early can self-consistency stop without changing the vote?",
+   "summary": "The leader in a fixed-budget majority vote is safe once its margin exceeds all remaining votes. The tie-breaking rule decides the equality case.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/irrevocable-majority.html",
+   "area": "Adaptive test-time compute and LLM reasoning research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/test-time-compute-research-ideas.html",
+   "workedExample": "A strict lead larger than the number of remaining votes survives every completion. At equality an adversarial completion can still force a tie.",
+   "comparison": "Replay vote prefixes against a fixed full budget. Compare strict and non-strict stopping under the actual tie rule. Check every stopped decision against its full prefix completion.",
+   "diagnostic": "Retain the runner-up count at each prefix. Replay the boundary prefix with every remaining vote assigned to that runner-up and apply the production tie rule. This checks the guarantee without assuming independent samples.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/10.md",
+   "scripts": [
+    "edition2/derivations/calc_training.py",
+    "index-next/v81/recheck01_12.py",
+    "edition2/derivations/calc_original.py",
+    "index-next/depth/middle.py",
+    "edition2/derivations/calc_choice.py"
+   ],
+   "papers": [
+    {
+     "title": "CGES: Confidence-Guided Early Stopping for Efficient and Accurate Self-Consistency",
+     "url": "https://arxiv.org/abs/2511.02603",
+     "year": "2025"
+    },
+    {
+     "title": "PICARD: Parsing Incrementally for Constrained Auto-Regressive Decoding from Language Models",
+     "url": "https://arxiv.org/abs/2109.05093",
+     "year": "2021"
+    },
+    {
+     "title": "Beam Search, Self-Consistency, and the Limits of Inference-Time Scaling for Grammar-Constrained Text-to-SQL in Small Language Models",
+     "url": "https://arxiv.org/abs/2608.25761",
+     "year": "2026"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/self-consistency-correlated-errors.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/early-stopping-self-consistency.html"
+   ]
+  },
+  {
+   "title": "Proof search and verification cost in formal reasoning",
+   "question": "How much work remains after a proof search expands a node?",
+   "summary": "Proof assistants can require every subgoal of one tactic to close. A search tree with many alternative tactics has a different completion cost.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/proof-search-verification.html",
+   "area": "Adaptive test-time compute and LLM reasoning research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/test-time-compute-research-ideas.html",
+   "workedExample": "Trying an alternative tactic and discharging every subgoal have different completion rules. Expanding the same number of nodes can leave very different amounts of unfinished work.",
+   "comparison": "Compare proof trees with matched node counts and different branching patterns. Record open obligations, verified leaves and cumulative checker time. Credit a parent only after its required children close.",
+   "diagnostic": "Tag each branch as a choice among tactics or a set of required subgoals. Record verifier calls, failed branches and outstanding obligations. Equal node counts can then be compared at the same completion criterion.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/63.md",
+   "scripts": [
+    "index-next/v81/check_55_63.py"
+   ],
+   "papers": [
+    {
+     "title": "DeepSeek-Prover-V1.5: Harnessing Proof Assistant Feedback for Reinforcement Learning and Monte-Carlo Tree Search",
+     "url": "https://arxiv.org/html/2408.08152#S3.SS1",
+     "year": "2024"
+    },
+    {
+     "title": "FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning",
+     "url": "https://arxiv.org/abs/2612.17241",
+     "year": "2026"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/agent-tool-critical-path.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/test-time-compute-allocation.html"
+   ]
+  },
+  {
+   "title": "Multi-image VQA evaluation with paired image ablations",
+   "question": "Do image ablations identify questions that require both views?",
+   "summary": "Equal accuracy drops after masking two images can hide disjoint failures. Item-level overlap helps distinguish shared dependence from separate visual tasks.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/multi-image-ablation.html",
+   "area": "Multimodal reasoning and VLM evaluation research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/multimodal-reasoning-research-ideas.html",
+   "workedExample": "Removing either image may cost three correct answers. If the same three items fail both times, the overlap is three. If the losses are disjoint, it is zero.",
+   "comparison": "Match predictions by item across the full input and both single-image masks. Hold slots fixed and record repairs too. Compare overlapping failures with matched irrelevant-image controls before inferring joint dependence.",
+   "diagnostic": "Start with questions answered correctly using both views. Record the joint mask-failure table and compare it with an irrelevant-image control. A shared failure after both interventions can also result from an unexpected input format.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/76.md",
+   "scripts": [
+    "index-next/v81/check_73_81.py",
+    "index-next/v81/recheck46_81.py"
+   ],
+   "papers": [
+    {
+     "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+     "url": "https://arxiv.org/abs/2612.17347",
+     "year": "2026"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/vlm-active-view-selection.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/joint-evidence-recall.html"
+   ]
+  },
+  {
+   "title": "Adaptive visual reasoning and multi-image selection",
+   "question": "Which image should a vision-language model inspect next?",
+   "summary": "The best next view distinguishes the remaining candidate answers. A highly uncertain image can simply repeat evidence the model has already used.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/vlm-active-view-selection.html",
+   "area": "Multimodal reasoning and VLM evaluation research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/multimodal-reasoning-research-ideas.html",
+   "workedExample": "The most uncertain view may repeat evidence already available. A less ambiguous view can be more valuable if it separates the two answers still in contention.",
+   "comparison": "Replay each prefix with stopping, a random next view and a selected view at equal visual cost. Count corrected and damaged answers by prefix. Check whether the policy sees future views during selection.",
+   "diagnostic": "Hold the previous views fixed and compare one additional image with one extra reasoning step on the existing views. Account for the cost of encoding the new image when matching the budgets.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/77.md",
+   "scripts": [
+    "index-next/v81/check_73_81.py",
+    "index-next/v81/recheck46_81.py"
+   ],
+   "papers": [
+    {
+     "title": "JeVLM: System 1.5 Made Easy for VLMs",
+     "url": "https://arxiv.org/abs/2612.04177",
+     "year": "2026"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/multi-image-ablation.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/agent-evidence-stopping.html"
+   ]
+  },
+  {
+   "title": "Vision token pruning for document question answering",
+   "question": "Can a vision-language model keep every digit but lose the price?",
+   "summary": "Document VQA can fail when visual token pruning removes a small punctuation mark. Exact numeric fields reveal errors that digit recall misses.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/document-token-pruning.html",
+   "area": "Multimodal reasoning and VLM evaluation research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/multimodal-reasoning-research-ideas.html",
+   "workedExample": "Removing a tiny decimal point changes 12.8 into 128 while leaving all three digits intact. Pixel area alone misses the cost of pruning that small region.",
+   "comparison": "Match visual token counts across query-aware and fixed pruning. Ask for the name and the price on the same document. Compare punctuation retention and exact numeric accuracy.",
+   "diagnostic": "Pair a numeric question and a text question about the same image. Keep the visual budget fixed and record whether the region containing the decimal point survived. This separates a lost visual cue from a formatting error in the answer.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/14.md",
+   "scripts": [
+    "edition2/derivations/calc_evaluation.py",
+    "index-next/v81/recheck13_18.py",
+    "index-next/depth/late.py"
+   ],
+   "papers": [
+    {
+     "title": "GridPrune: From \"Where to Look\" to \"What to Select\" in Visual Token Pruning for MLLMs",
+     "url": "https://arxiv.org/abs/2511.10081",
+     "year": "2025"
+    },
+    {
+     "title": "Beyond Accuracy: Evaluating Evidence Preservation under Visual Token Pruning in MLLMs",
+     "url": "https://arxiv.org/abs/2612.01178",
+     "year": "2026"
+    },
+    {
+     "title": "BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models",
+     "url": "https://arxiv.org/abs/2301.12597",
+     "year": "2023"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/vision-token-resolution.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/multi-image-ablation.html"
+   ]
+  },
+  {
+   "title": "Cross-modal feature alignment and VLM reconstruction error",
+   "question": "Can a vision-language model reconstruct both modalities without aligning them?",
+   "summary": "A reconstruction loss can leave relative orientation unresolved. A compensated rotation preserves the reconstruction while changing cross-modal similarities.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/multimodal-feature-alignment.html",
+   "area": "Multimodal reasoning and VLM evaluation research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/multimodal-reasoning-research-ideas.html",
+   "workedExample": "A latent rotation paired with its inverse decoder can preserve reconstruction while changing image-to-text similarities. Independent reconstructions leave relative orientation unconstrained.",
+   "comparison": "Rotate only one representation and compensate its decoder. Compare reconstruction error, cross-modal retrieval and paired alignment before and after. A shared coordinate constraint narrows the ambiguity.",
+   "diagnostic": "Test an orthogonal transformation that changes just one modality while its decoder applies the inverse. If the architecture ties both decoders or requires nonnegative sparse codes, first check whether the transformation remains admissible.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/75.md",
+   "scripts": [
+    "index-next/v81/check_73_81.py",
+    "index-next/v81/recheck46_81.py"
+   ],
+   "papers": [
+    {
+     "title": "Same Concept, Different Directions: Cross-Modal Feature Heterogeneity in Sparse Autoencoders",
+     "url": "https://arxiv.org/abs/2606.29888",
+     "year": "2026"
+    },
+    {
+     "title": "Natural Emergence of Cross-Modal Features in VLM Residual Streams",
+     "url": "https://arxiv.org/abs/2612.17128",
+     "year": "2026"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/image-text-retrieval-asymmetry.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/multi-image-ablation.html"
+   ]
+  },
+  {
+   "title": "CLIP retrieval and asymmetric image-text Recall@K",
+   "question": "Why do CLIP image-to-text and text-to-image retrieval scores differ?",
+   "summary": "A shared similarity matrix can have different row and column winners. Bidirectional retrieval also depends on how many captions count as positives.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/image-text-retrieval-asymmetry.html",
+   "area": "Multimodal reasoning and VLM evaluation research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/multimodal-reasoning-research-ideas.html",
+   "workedExample": "The best caption in a row of a similarity matrix can have a stronger image in its column. A shared similarity score gives two different rankings.",
+   "comparison": "Compute both directional recalls and reciprocal nearest-neighbor counts. Repeat with all valid captions marked. Compare the remaining asymmetry after removing false negatives.",
+   "diagnostic": "Use the same score matrix for both directions and mark every valid match. Count mutually top-ranked pairs separately. A one-caption evaluation can misclassify a valid alternative caption as a retrieval error.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/74.md",
+   "scripts": [
+    "index-next/v81/check_73_81.py"
+   ],
+   "papers": [
+    {
+     "title": "Learning Transferable Visual Models From Natural Language Supervision",
+     "url": "https://arxiv.org/abs/2103.00020",
+     "year": "2021"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/multimodal-feature-alignment.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/hybrid-search-rank-fusion.html"
+   ]
+  },
+  {
+   "title": "Visual token counts and ViT attention memory",
+   "question": "How much does doubling image resolution cost a vision Transformer?",
+   "summary": "With fixed patch size, doubling both image dimensions quadruples the patch count. Dense attention pairs then grow roughly sixteenfold.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/vision-token-resolution.html",
+   "area": "Multimodal reasoning and VLM evaluation research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/multimodal-reasoning-research-ideas.html",
+   "workedExample": "With a 16-pixel patch width, increasing a square image from 224 to 448 pixels takes the patch count from 196 to 784. Including one class token gives 38,809 versus 616,225 attention scores per head.",
+   "comparison": "Log patch counts before and after merging. Compare fixed-patch and fixed-token settings on small-detail questions. Include text tokens separately when counting the full attention matrix.",
+   "diagnostic": "Separate the number of attention scores from the memory actually materialized by the implementation. A tiled kernel can compute the same interactions without allocating the full score matrix.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/73.md",
+   "scripts": [
+    "index-next/v81/check_73_81.py"
+   ],
+   "papers": [
+    {
+     "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+     "url": "https://arxiv.org/abs/2010.11929",
+     "year": "2020"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/document-token-pruning.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/vlm-active-view-selection.html"
+   ]
+  },
+  {
+   "title": "Video reasoning benchmarks and temporal consistency",
+   "question": "Can a video evaluator detect impossible motion between keyframes?",
+   "summary": "A first-frame and last-frame metric is blind to paths that share endpoints. A constraint on intermediate motion can separate otherwise identical scores.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/video-reasoning-evaluator.html",
+   "area": "Multimodal reasoning and VLM evaluation research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/multimodal-reasoning-research-ideas.html",
+   "workedExample": "A straight path and a detour can share first and last frames. An evaluator that uses only those frames assigns them identical evidence about the intervening motion.",
+   "comparison": "Construct pairs with identical endpoints and different middle trajectories. Sweep frame sampling times and compare trajectory constraints with endpoint scores. Include a pair that differs only between sampled times.",
+   "diagnostic": "Keep the first and last frames identical while varying one intermediate position. Place the change once at a sampled time and once between samples to identify what the evaluation schedule can observe.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/78.md",
+   "scripts": [
+    "index-next/v81/check_73_81.py"
+   ],
+   "papers": [
+    {
+     "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
+     "url": "https://arxiv.org/abs/2611.34813",
+     "year": "2026"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/simulation-transfer-evaluation.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/document-token-pruning.html"
+   ]
+  },
+  {
+   "title": "Real-to-simulation transfer and held-out scene evaluation",
+   "question": "Can a generated simulator generalize beyond a recorded trajectory?",
+   "summary": "Replaying a trajectory can fit a demonstration without recovering its dynamics. A held-out initial state tests whether the resulting behavior adapts.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/simulation-transfer-evaluation.html",
+   "area": "Multimodal reasoning and VLM evaluation research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/multimodal-reasoning-research-ideas.html",
+   "workedExample": "A program can reproduce one demonstration by replaying fixed coordinates. The same replay fails when the initial scene changes in a way that requires a different trajectory.",
+   "comparison": "Freeze the submitted artifact, perturb one scene parameter and rerun the original evaluator. Compare absolute and scene-relative trajectories. Verify that each changed scene still admits a solution.",
+   "diagnostic": "Freeze the simulator before varying the initial scene. Compare it with a fixed replay and a reference trajectory under the same change. Measure deviation at intermediate times as well as at the endpoint.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/79.md",
+   "scripts": [
+    "index-next/v81/check_73_81.py",
+    "index-next/v81/recheck46_81.py"
+   ],
+   "papers": [
+    {
+     "title": "Real2SimLab: A Unified Platform for Real-to-Simulation Transfer",
+     "url": "https://arxiv.org/abs/2611.34849",
+     "year": "2026"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/video-reasoning-evaluator.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/settling-signal-value.html"
+   ]
+  },
+  {
+   "title": "Zero experts and top-k MoE gate normalization",
+   "question": "Can a zero-output expert flip a mixture-of-experts prediction?",
+   "summary": "A zero expert with positive routing weight can shrink a normalized MoE output enough to reverse the sign after a residual connection.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/moe-zero-expert.html",
+   "area": "Mixture-of-experts routing and model sparsity research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/mixture-of-experts-research-ideas.html",
+   "workedExample": "Under renormalization, adding a zero-output expert of weight 2 to a mean of 1 with weight 7 rescales it to 7/9. A fixed residual of −8/9 turns a positive readout into a negative one.",
+   "comparison": "Inspect the denominator after routing. Compare inclusion and exclusion of the zero expert while retaining all other weights and outputs. If a live expert was displaced, isolate that change separately.",
+   "diagnostic": "Hold the selected nonzero experts fixed. Log the weight sum before and after the zero expert enters. If top-k admission also displaces an active expert, run the displacement case separately to identify how much of the change comes from the denominator.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/03.md",
+   "scripts": [
+    "edition2/derivations/calc_choice.py",
+    "edition2/derivations/calc_original.py",
+    "index-next/depth/early.py"
+   ],
+   "papers": [
+    {
+     "title": "Mixtral of Experts",
+     "url": "https://arxiv.org/abs/2401.04088",
+     "year": "2024"
+    },
+    {
+     "title": "DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models",
+     "url": "https://arxiv.org/abs/2401.06066",
+     "year": "2024"
+    },
+    {
+     "title": "LongCat-Flash Technical Report",
+     "url": "https://arxiv.org/abs/2509.01322",
+     "year": "2025"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/moe-shared-expert.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/moe-capacity-coverage.html"
+   ]
+  },
+  {
+   "title": "Shared experts and decision margins in DeepSeekMoE",
+   "question": "Can a shared expert reverse which routing action wins?",
+   "summary": "An identical shared expert contribution cancels in a linear difference. A threshold or loss applied afterward can still change the preferred action.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/moe-shared-expert.html",
+   "area": "Mixture-of-experts routing and model sparsity research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/mixture-of-experts-research-ideas.html",
+   "workedExample": "A common additive term cancels in a linear output difference. It can move both candidates across a decision boundary or change which one is closer to a target.",
+   "comparison": "Keep routed outputs fixed and sweep the shared contribution. Compare raw differences with task loss and decision flips. Check whether the reported gain survives a linear readout.",
+   "diagnostic": "Measure the routed difference before adding the shared branch, then measure the final loss difference after addition. A stable first quantity and a changing second one identify sensitivity to the downstream decision rule.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/25.md",
+   "scripts": [
+    "index-next/v81/check_19_27.py"
+   ],
+   "papers": [
+    {
+     "title": "DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models",
+     "url": "https://arxiv.org/abs/2401.06066",
+     "year": "2024"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/moe-zero-expert.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/depth-routing-interaction.html"
+   ]
+  },
+  {
+   "title": "Expert Choice routing and MoE token coverage",
+   "question": "Why can fully occupied MoE experts still skip tokens?",
+   "summary": "Expert Choice constrains how many tokens each expert accepts. The union of the selected sets determines how many distinct tokens receive computation.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/moe-capacity-coverage.html",
+   "area": "Mixture-of-experts routing and model sparsity research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/mixture-of-experts-research-ideas.html",
+   "workedExample": "Two experts can spend their capacity on the same tokens. Counting filled slots measures assignments, whereas coverage counts distinct tokens served.",
+   "comparison": "Keep the same expert quotas and vary the overlap of selected tokens. Report uncovered tokens, repeated assignments and fallback work together. A coverage constraint changes the feasible routing set.",
+   "diagnostic": "Plot the histogram of expert assignments per token, including the zero bin. Hold each expert’s load fixed and vary the overlap of their selected tokens. Load balance alone cannot recover the zero bin.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/24.md",
+   "scripts": [
+    "index-next/v81/check_19_27.py"
+   ],
+   "papers": [
+    {
+     "title": "Mixture-of-Experts with Expert Choice Routing",
+     "url": "https://arxiv.org/abs/2202.09368",
+     "year": "2022"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/moe-zero-expert.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/moe-budget-over-time.html"
+   ]
+  },
+  {
+   "title": "Dynamic top-k MoE routing with a limited expert budget",
+   "question": "Should a router spend its last expert call on the current token?",
+   "summary": "A router may gain on this token while sacrificing a better use of the same call later. The tradeoff depends on whether unused expert capacity carries forward.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/moe-budget-over-time.html",
+   "area": "Mixture-of-experts routing and model sparsity research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/mixture-of-experts-research-ideas.html",
+   "workedExample": "A positive immediate gain can be smaller than the expected value of reserving the slot. An expiring budget and a transferable budget imply different decisions.",
+   "comparison": "Compare greedy and two-step allocation on matched request pairs. Sweep the distribution of the second request. Include a budget that resets each step as a control.",
+   "diagnostic": "Compare two token orders with the same gains and one transferable extra activation. Repeat with a separate quota at each token. If saving a call is impossible, the opportunity cost from the later token disappears.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/26.md",
+   "scripts": [
+    "index-next/v81/check_19_27.py",
+    "index-next/v81/gap_verify.py"
+   ],
+   "papers": [
+    {
+     "title": "Uncertainty Is Not Enough: Value-of-Information Routing for Mixtures of LoRA Experts",
+     "url": "https://arxiv.org/abs/2608.02528",
+     "year": "2026"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/test-time-compute-allocation.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/agent-memory-query-cost.html"
+   ]
+  },
+  {
+   "title": "Joint adaptive depth and mixture-of-experts routing",
+   "question": "Do extra Transformer depth and extra experts have additive value?",
+   "summary": "A second pass can change which specialist is useful. A factorial ablation reveals the interaction that separate depth and routing comparisons leave unresolved.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/depth-routing-interaction.html",
+   "area": "Mixture-of-experts routing and model sparsity research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/mixture-of-experts-research-ideas.html",
+   "workedExample": "If deeper computation changes which expert is useful, the joint gain contains an interaction. Separate ablations leave that term unidentified.",
+   "comparison": "Evaluate a two-by-two grid of depth and routing choices on each item. Subtract both single changes from the joint improvement. Compare feasible choices again under the same total cost.",
+   "diagnostic": "Collect one outcome for every combination of the two depth choices and two expert choices. Subtract the expert gain at shallow depth from that at greater depth, then repeat with compute charges included.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/27.md",
+   "scripts": [
+    "index-next/v81/check_19_27.py",
+    "index-next/v81/interaction.py"
+   ],
+   "papers": [
+    {
+     "title": "MoRE: Mixture of Reused Experts",
+     "url": "https://arxiv.org/abs/2609.18176",
+     "year": "2026"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/looped-transformer-block-order.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/moe-shared-expert.html"
+   ]
+  },
+  {
+   "title": "KV cache sharing in looped Transformers",
+   "question": "What does keeping only the final loop’s KV cache save?",
+   "summary": "Recurrent depth shares weights across loops. Dropping intermediate key-value states saves persistent memory but can add reconstruction work at decode time.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/looped-kv-reuse.html",
+   "area": "Efficient LLM inference and KV cache research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-inference-kv-cache-research-ideas.html",
+   "workedExample": "A smaller persistent cache leaves a separate question about the work needed to reconstruct missing states. Peak storage and total attention work can move in opposite directions.",
+   "comparison": "Draw a dependency trace for prefill and the first two decode steps. Count resident entries, repeated projections and reads. Mark any use of a different loop’s keys as an approximation.",
+   "diagnostic": "For each loop, record bytes retained after prefill, maximum temporary bytes and the number of key-value projections repeated during decoding. Different prompt and output lengths can reverse a comparison based on one of those columns.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/22.md",
+   "scripts": [
+    "index-next/v81/check_19_27.py",
+    "index-next/v81/clock_multislot.py"
+   ],
+   "papers": [
+    {
+     "title": "Memory-Efficient Looped Transformer: Decoupling Compute from Memory in Looped Language Models",
+     "url": "https://arxiv.org/abs/2605.07721",
+     "year": "2026"
+    },
+    {
+     "title": "Mixture-of-Loops Transformer",
+     "url": "https://arxiv.org/abs/2611.34923",
+     "year": "2026"
+    },
+    {
+     "title": "LoopExit: Prefill Early Exit with Cache Sharing for Looped Transformers",
+     "url": "https://arxiv.org/abs/2612.17080",
+     "year": "2026"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/speculative-draft-length.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/recurrent-state-invalidation.html"
+   ]
+  },
+  {
+   "title": "Speculative decoding for looped Transformers",
+   "question": "When should a looped model draft one more block before verification?",
+   "summary": "In multi-block speculative decoding a later draft matters only if earlier tokens survive. Conditional acceptance and verification cost determine its value.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/speculative-draft-length.html",
+   "area": "Efficient LLM inference and KV cache research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-inference-kv-cache-research-ideas.html",
+   "workedExample": "The next block pays off only when the accepted prefix reaches it. An unconditional acceptance average obscures both survival to that point and the cost of verification.",
+   "comparison": "Group draft traces by current accepted length and shallow verdict. Compare stopping and extension at the same depth. Include the cost of discarded blocks when estimating useful tokens per unit time.",
+   "diagnostic": "For each block position count how many attempts reach it and how many tokens it contributes on those attempts. Multiply those two rates before comparing with the added verification time, including work spent on discarded blocks.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/23.md",
+   "scripts": [
+    "index-next/v81/check_19_27.py"
+   ],
+   "papers": [
+    {
+     "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+     "url": "https://arxiv.org/abs/2612.11533",
+     "year": "2026"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/speculative-sampling-residual.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/tree-speculative-mask.html"
+   ]
+  },
+  {
+   "title": "Speculative decoding rejection and residual sampling",
+   "question": "Why resample from the positive residual after a draft rejection?",
+   "summary": "The accepted part of a draft already covers some target probability. The residual distribution supplies the missing mass required for exact speculative sampling.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/speculative-sampling-residual.html",
+   "area": "Efficient LLM inference and KV cache research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-inference-kv-cache-research-ideas.html",
+   "workedExample": "Accepted proposals already supply the pointwise overlap of draft and target mass. Sampling the full target again after rejection counts some of that mass twice.",
+   "comparison": "Enumerate a two-token proposal and target. Compare the exact final marginals under positive-residual and full-target fallback. Keep the acceptance rule identical and handle a zero rejection probability separately.",
+   "diagnostic": "Use a two-token vocabulary and a nonzero rejection probability. Add the accepted mass and the rejection-weighted fallback mass for each token. Compare this sum with the target before testing longer drafts.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/40.md",
+   "scripts": [
+    "index-next/v81/check_37_45.py"
+   ],
+   "papers": [
+    {
+     "title": "Accelerating Large Language Model Decoding with Speculative Sampling",
+     "url": "https://arxiv.org/abs/2302.01318",
+     "year": "2023"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/speculative-draft-length.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/grammar-constrained-decoding.html"
+   ]
+  },
+  {
+   "title": "Tree attention masks for speculative decoding",
+   "question": "Can parallel draft verification leak information between branches?",
+   "summary": "An ancestor mask keeps each candidate on its serial decoding path. A flattened causal mask may expose a sibling that the candidate should never see.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/tree-speculative-mask.html",
+   "area": "Efficient LLM inference and KV cache research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-inference-kv-cache-research-ideas.html",
+   "workedExample": "A token on one branch shares ancestors with another branch, yet their sibling tokens never coexist on its serial path. A flat causal mask can allow an extra dependency.",
+   "comparison": "Compare path-by-path scores with a tree mask and a flattened mask. Perturb one sibling only. An unaffected branch should keep its positions, allowed ancestors and resulting scores.",
+   "diagnostic": "Change one sibling token while holding the query branch and its position IDs fixed. A change in that branch’s score reveals an unintended dependency. Repeat with the serial prefix as the reference.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/41.md",
+   "scripts": [
+    "index-next/v81/check_37_45.py"
+   ],
+   "papers": [
+    {
+     "title": "SpecInfer: Accelerating Generative Large Language Model Serving with Tree-based Speculative Inference and Verification",
+     "url": "https://arxiv.org/html/2305.09781#S4.S2",
+     "year": "2023"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/speculative-sampling-residual.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/sliding-window-reach.html"
+   ]
+  },
+  {
+   "title": "KV cache reservation under uncertain output length",
+   "question": "Which output-length quantile should an LLM server reserve?",
+   "summary": "The relative costs of evicting a request and reserving an idle KV page select the optimal demand quantile under linear costs.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/kv-cache-reserve-quantile.html",
+   "area": "Efficient LLM inference and KV cache research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-inference-kv-cache-research-ideas.html",
+   "workedExample": "When unused space and overflow have different linear costs, their ratio selects a demand quantile. The mean can be a poor reservation even for a stable workload.",
+   "comparison": "Replay request lengths under multiple overflow prices. Compare the empirical cost of mean and quantile reservations. Recheck the optimum when eviction costs jump by a page.",
+   "diagnostic": "Estimate demand in allocatable pages and preserve the last partial page. Plot wasted capacity and overflow events separately. A jump in the cost of overflow at a batch boundary can invalidate a rule derived from constant marginal costs.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/17.md",
+   "scripts": [
+    "edition2/derivations/calc_luna.py",
+    "index-next/v81/recheck13_18.py",
+    "index-next/depth/late.py"
+   ],
+   "papers": [
+    {
+     "title": "LAPS: A Length-Aware-Prefill LLM Serving System",
+     "url": "https://arxiv.org/abs/2601.11589",
+     "year": "2026"
+    },
+    {
+     "title": "Deadline-Aware Adaptive Prefill Chunking for Efficient Large Language Model Serving",
+     "url": "https://arxiv.org/abs/2609.07883",
+     "year": "2026"
+    },
+    {
+     "title": "Tokens in the Bank: Cumulative Deadlines and Slack Reserves for Chunked-Prefill LLM Serving",
+     "url": "https://arxiv.org/abs/2612.10091",
+     "year": "2026"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/prefix-cache-page-sharing.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/gqa-kv-cache.html"
+   ]
+  },
+  {
+   "title": "PagedAttention prefix caching and shared KV pages",
+   "question": "How many KV pages can two requests actually share?",
+   "summary": "A long matching prompt can still end halfway through a cache block. Page size and the copy-on-write policy determine reusable capacity.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/prefix-cache-page-sharing.html",
+   "area": "Efficient LLM inference and KV cache research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-inference-kv-cache-research-ideas.html",
+   "workedExample": "A common prefix can end inside the next page. With full-page sharing, only complete prefix pages are reusable and a diverging tail can trigger a private copy.",
+   "comparison": "Sweep the fork point across a page boundary. Count physical pages before and after each append. Compare full-page sharing with explicit copy-on-write for partial pages.",
+   "diagnostic": "Sweep the shared prefix one token at a time across a block boundary. Count physical allocations before and after divergence. A token-level hit rate cannot reveal the extra page allocated to a private tail.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/35.md",
+   "scripts": [
+    "index-next/v81/check_28_36.py"
+   ],
+   "papers": [
+    {
+     "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+     "url": "https://arxiv.org/abs/2309.06180",
+     "year": "2023"
+    },
+    {
+     "title": "Fixed Memory, Long Context: Semantic Gravity Fields for Unmodified Language Models",
+     "url": "https://arxiv.org/abs/2612.17084",
+     "year": "2026"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/kv-page-directory.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/kv-cache-reserve-quantile.html"
+   ]
+  },
+  {
+   "title": "Sparse attention and KV cache page lookup latency",
+   "question": "When does a key-value page index slow down sparse attention?",
+   "summary": "A KV cache lookup can save memory traffic while delaying the first data request. Compare the cost of page selection with the transfer time it can hide.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/kv-page-directory.html",
+   "area": "Efficient LLM inference and KV cache research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-inference-kv-cache-research-ideas.html",
+   "workedExample": "A directory can prevent unnecessary page reads, yet waiting for it adds a serial dependency. Saving bytes need not shorten the critical path.",
+   "comparison": "Replay identical requests with eager fetch and directory-first fetch. Sweep lookup latency and concurrency, logging bytes and completion times separately. Find the first regime where the faster policy changes.",
+   "diagnostic": "Draw a timeline from index lookup to the last page read. Mark which requests could start before selection completed. Only the time removed from a path that controls completion can reduce end-to-end latency.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/04.md",
+   "scripts": [
+    "edition2/derivations/calc_original.py",
+    "index-next/depth/early.py",
+    "index-next/v81/recheck01_12.py",
+    "edition2/derivations/calc_luna.py"
+   ],
+   "papers": [
+    {
+     "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+     "url": "https://arxiv.org/abs/2309.06180",
+     "year": "2023"
+    },
+    {
+     "title": "DeepSeek-V3.2: Pushing the Frontier of Open Large Language Models",
+     "url": "https://arxiv.org/abs/2512.02556",
+     "year": "2025"
+    },
+    {
+     "title": "Verify Before You Fetch: Reliable KV Cache Compression for LLM Inference",
+     "url": "https://arxiv.org/abs/2611.11319",
+     "year": "2026"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/prefix-cache-page-sharing.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/kv-cache-reserve-quantile.html"
+   ]
+  },
+  {
+   "title": "Tensor buffer reuse in asynchronous inference",
+   "question": "When is it safe to overwrite a shared inference buffer?",
+   "summary": "A tensor stays live until its last reader finishes. Asynchronous execution can make the order of completed reads differ from the submitted graph.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/tensor-buffer-lifetime.html",
+   "area": "Efficient LLM inference and KV cache research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-inference-kv-cache-research-ideas.html",
+   "workedExample": "The last submitted read may complete after the next write. One outstanding branch is enough to invalidate a schedule that looks safe in submission order.",
+   "comparison": "Construct a dependency trace with one delayed reader. Compare a reuse rule based on launch order with a completion barrier. Count stale reads and the extra wait at each reuse.",
+   "diagnostic": "Add a second consumer on another stream and vary only its completion time. Mark the first write that overlaps an unfinished read. A valid lifetime analysis must account for that branch even if it rarely determines latency.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/16.md",
+   "scripts": [
+    "edition2/derivations/calc_luna.py",
+    "index-next/v81/recheck13_18.py",
+    "index-next/depth/late.py"
+   ],
+   "papers": [
+    {
+     "title": "Futureproof Static Memory Planning",
+     "url": "https://arxiv.org/abs/2504.04874",
+     "year": "2025"
+    },
+    {
+     "title": "LATTICE: Constraint-Directed Scheduling, Memory Planning, and Pipeline Refinement for NPUs",
+     "url": "https://arxiv.org/abs/2607.17422",
+     "year": "2026"
+    },
+    {
+     "title": "MCUNet: Tiny Deep Learning on IoT Devices",
+     "url": "https://arxiv.org/abs/2007.10319",
+     "year": "2020"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/kv-page-directory.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/agent-tool-critical-path.html"
+   ]
+  },
+  {
+   "title": "RoPE translation invariance and sliding-window attention",
+   "question": "Does shifting every position change rotary attention scores?",
+   "summary": "Rotary embeddings preserve relative phase under a common shift. A sliding window can change the attended keys even when the surviving pairwise scores agree.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/rope-shift-invariance.html",
+   "area": "Efficient LLM inference and KV cache research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-inference-kv-cache-research-ideas.html",
+   "workedExample": "Moving a query and its keys by the same offset preserves their relative phases. Changing the window at the same time can remove a competing key and change the normalized output.",
+   "comparison": "First translate positions with a frozen candidate set. Then move a window boundary across one high-scoring key. Compare logits for shared keys, normalization and final readout separately.",
+   "diagnostic": "Shift query and key positions while keeping absolute mask membership fixed. Compare logits for each surviving pair before comparing normalized attention. A changed denominator can explain an output difference with identical logits.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/28.md",
+   "scripts": [
+    "index-next/v81/check_28_36.py"
+   ],
+   "papers": [
+    {
+     "title": "RoFormer: Enhanced Transformer with Rotary Position Embedding",
+     "url": "https://arxiv.org/abs/2104.09864",
+     "year": "2021"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/rope-context-interpolation.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/latent-attention-rope.html"
+   ]
+  },
+  {
+   "title": "RoPE position interpolation and YaRN context extension",
+   "question": "What happens to short-range position resolution after context extension?",
+   "summary": "RoPE scaling can reduce long-distance phase extrapolation while making adjacent positions harder to separate in some frequency bands.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/rope-context-interpolation.html",
+   "area": "Efficient LLM inference and KV cache research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-inference-kv-cache-research-ideas.html",
+   "workedExample": "Scaling distances down can keep long-range phases in range while compressing the separation of neighboring positions. Different frequency bands experience different phase errors.",
+   "comparison": "For each band measure phase separation at short offsets and phase drift at long offsets. Compare uniform and selective scaling at the same target length. Keep the content vectors fixed.",
+   "diagnostic": "Measure phase separation for nearby tokens and phase range for distant pairs in the same band. Compare uniform position interpolation with a frequency-dependent schedule at matched target context length.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/29.md",
+   "scripts": [
+    "index-next/v81/check_28_36.py"
+   ],
+   "papers": [
+    {
+     "title": "YaRN: Efficient Context Window Extension of Large Language Models",
+     "url": "https://arxiv.org/html/2309.00071#S3.SS2",
+     "year": "2023"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/rope-shift-invariance.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/sliding-window-reach.html"
+   ]
+  },
+  {
+   "title": "Grouped-query attention and KV cache memory",
+   "question": "Does GQA reduce peak inference memory in proportion to KV heads?",
+   "summary": "Grouped-query attention reduces cached keys and values per token. Other live tensors and page rounding can dilute the saving in peak memory.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/gqa-kv-cache.html",
+   "area": "Efficient LLM inference and KV cache research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-inference-kv-cache-research-ideas.html",
+   "workedExample": "Under grouped-query attention, cached elements scale with the number of KV heads. Query heads, temporary activations and allocation padding follow different rules.",
+   "comparison": "Hold query count, width, precision and sequence length fixed. Compare calculated KV bytes with allocated pages and peak total bytes. Check whether an implementation expands grouped keys before use.",
+   "diagnostic": "At a fixed batch size, separate the slope of cache bytes against token count from the memory that remains at zero cached tokens. Repeat across a page boundary to expose allocator rounding.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/30.md",
+   "scripts": [
+    "index-next/v81/check_28_36.py"
+   ],
+   "papers": [
+    {
+     "title": "GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints",
+     "url": "https://arxiv.org/html/2305.13245#S2.SS2",
+     "year": "2023"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/latent-attention-rope.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/kv-quantization-outliers.html"
+   ]
+  },
+  {
+   "title": "Multi-head latent attention and RoPE projection absorption",
+   "question": "When can an MLA decoder absorb a key projection into the query?",
+   "summary": "A shared linear key expansion can move across a dot product. A position-dependent rotation between the factors can obstruct the same transformation.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/latent-attention-rope.html",
+   "area": "Efficient LLM inference and KV cache research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-inference-kv-cache-research-ideas.html",
+   "workedExample": "A fixed projection can be absorbed into a query before the dot product. A different rotation at each key position can prevent one shared projected query from serving every position.",
+   "comparison": "Compare expanded and absorbed scores on two positions. Insert rotation before and after projection and measure the discrepancy. Separate the positional subspace when the operations fail to commute.",
+   "diagnostic": "Write the score for two key positions using one query. Check whether a single transformed query gives both scores for arbitrary latent vectors. Keep the decoupled positional component separate in the comparison.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/31.md",
+   "scripts": [
+    "index-next/v81/check_28_36.py"
+   ],
+   "papers": [
+    {
+     "title": "DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model",
+     "url": "https://arxiv.org/html/2405.04434#S2.SS1.SSS2",
+     "year": "2024"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/gqa-kv-cache.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/rope-shift-invariance.html"
+   ]
+  },
+  {
+   "title": "Sliding-window attention and receptive field depth",
+   "question": "How many local attention layers connect distant tokens?",
+   "summary": "The attention mask bounds how far a signal can travel per layer. Global tokens or dilation change the shortest path through the network.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/sliding-window-reach.html",
+   "area": "Efficient LLM inference and KV cache research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-inference-kv-cache-research-ideas.html",
+   "workedExample": "With a causal window of w positions including self, one layer reaches at most w−1 steps back. A path through the mask only establishes that influence is possible.",
+   "comparison": "Trace connectivity across layers before measuring actual weights. Add one global edge while holding local width fixed. Compare the first reachable layer with the first detectable effect of an edit.",
+   "diagnostic": "Build a reachability table from the actual mask, including self and padding conventions. Once a path exists, measure sensitivity separately. A path with negligible weight can carry almost no useful information.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/32.md",
+   "scripts": [
+    "index-next/v81/check_28_36.py"
+   ],
+   "papers": [
+    {
+     "title": "Longformer: The Long-Document Transformer",
+     "url": "https://arxiv.org/html/2004.05150#S3.SS1",
+     "year": "2020"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/joint-evidence-recall.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/rope-context-interpolation.html"
+   ]
+  },
+  {
+   "title": "FlashAttention and online softmax rounding error",
+   "question": "Why can exact tiled attention depend on reduction order?",
+   "summary": "Online softmax rescales earlier contributions when a new maximum arrives. Finite precision can erase those contributions in one tile order first.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/online-softmax-precision.html",
+   "area": "Efficient LLM inference and KV cache research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-inference-kv-cache-research-ideas.html",
+   "workedExample": "When a later tile raises the running maximum, the old numerator and denominator must both be rescaled. Rounding can erase small contributions in one tile order first.",
+   "comparison": "Compare a high-precision reference with two tile orders on the same logits. Vary accumulator precision separately from input precision. Record the first lost contribution and final output error.",
+   "diagnostic": "Choose logits with one late maximum and compare both tile orders against a high-precision reference. Track the running maximum, normalizer and weighted numerator to locate the first discrepancy.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/33.md",
+   "scripts": [
+    "index-next/v81/check_28_36.py"
+   ],
+   "papers": [
+    {
+     "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+     "url": "https://arxiv.org/abs/2205.14135",
+     "year": "2022"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/kv-quantization-outliers.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/stochastic-rounding-accumulation.html"
+   ]
+  },
+  {
+   "title": "KV cache quantization and outlier grouping in KIVI",
+   "question": "Should a KV cache quantize per token or per channel?",
+   "summary": "An outlier expands the scale for its entire quantization group. The axis of grouping determines which neighboring key or value entries lose resolution.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/kv-quantization-outliers.html",
+   "area": "Efficient LLM inference and KV cache research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-inference-kv-cache-research-ideas.html",
+   "workedExample": "An extreme value stretches the quantization scale for every entry in its group. A channel outlier and a token outlier therefore contaminate different neighbors.",
+   "comparison": "Place one outlier in a fixed matrix, then transpose its pattern. Compare per-token and per-channel scales at equal bit and metadata budgets. Report untouched entries as well as the maximum error.",
+   "diagnostic": "Move one outlier across a small matrix while holding its magnitude and the bit width fixed. Compare errors on the other entries and inspect their contribution to the resulting attention scores.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/34.md",
+   "scripts": [
+    "index-next/v81/check_28_36.py"
+   ],
+   "papers": [
+    {
+     "title": "KIVI: A Tuning-Free Asymmetric 2bit Quantization for KV Cache",
+     "url": "https://arxiv.org/html/2402.02750#S3.SS2",
+     "year": "2024"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/online-softmax-precision.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/gqa-kv-cache.html"
+   ]
+  },
+  {
+   "title": "Grammar-constrained decoding and conditional sampling",
+   "question": "Does a legal token mask preserve the distribution of valid strings?",
+   "summary": "A grammar mask checks whether a prefix can be completed. Exact conditioning also depends on the probability mass of its legal continuations.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/grammar-constrained-decoding.html",
+   "area": "LLM decoding, calibration and sampling research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-decoding-research-ideas.html",
+   "workedExample": "If aa and bb are the only legal strings and have original masses 3/10 and 1/25, conditioning gives aa probability 15/17. A local mask keeps the original first-token probability of 3/5 for a, then forces the second token.",
+   "comparison": "Enumerate all completions of a tiny grammar. Compare locally normalized decoding with rejection sampling from the full sequence distribution. Include equal continuation masses as a control.",
+   "diagnostic": "Enumerate the valid leaves of a short prefix tree and sum their original probabilities below each child. Compare those branch weights with local renormalization. Unequal continuation masses identify the first biased choice.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/42.md",
+   "scripts": [
+    "index-next/v81/check_37_45.py"
+   ],
+   "papers": [
+    {
+     "title": "Flexible and Efficient Grammar-Constrained Decoding",
+     "url": "https://arxiv.org/abs/2502.05111",
+     "year": "2025"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/speculative-sampling-residual.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/typical-nucleus-sampling.html"
+   ]
+  },
+  {
+   "title": "Temperature scaling and LLM confidence calibration",
+   "question": "Can calibration change a greedy answer at fixed logits?",
+   "summary": "A positive temperature preserves the top token at a fixed decoding step. An abstention threshold can turn the same confidence change into a different decision.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/temperature-calibration.html",
+   "area": "LLM decoding, calibration and sampling research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-decoding-research-ideas.html",
+   "workedExample": "A single positive temperature preserves strict ordering. Confidence thresholds and sampling probabilities still change as the distribution spreads.",
+   "comparison": "Compare argmax, threshold-based abstention and sampled decisions over the same logit rows. An argmax reversal calls for checking ties, low precision or another logit transformation.",
+   "diagnostic": "For identical logits, report the top token, its calibrated probability and the accept-or-abstain action side by side. If the token changes, inspect tie handling, precision or another logit transformation.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/37.md",
+   "scripts": [
+    "index-next/v81/check_37_45.py"
+   ],
+   "papers": [
+    {
+     "title": "On Calibration of Modern Neural Networks",
+     "url": "https://proceedings.mlr.press/v70/guo17a/guo17a.pdf#page=6",
+     "year": "2017"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/early-stopping-self-consistency.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/second-pass-revision.html"
+   ],
+   "additionalReading": {
+    "title": "Is That Your Final Answer?",
+    "url": "https://aclanthology.org/2025.acl-short.50/",
+    "focus": "Selective prediction under different reasoning budgets",
+    "question": "Fix a target coverage on validation data. Compare the error rate of the accepted answers at that coverage and at a fixed numeric threshold.",
+    "code": "https://github.com/wjurayj/final_answer"
+   }
+  },
+  {
+   "title": "Typical sampling versus top-p nucleus sampling",
+   "question": "Why can typical decoding drop the highest-probability token?",
+   "summary": "Locally typical sampling ranks tokens by how close their information content is to entropy. The most probable token can be far from that target.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/typical-nucleus-sampling.html",
+   "area": "LLM decoding, calibration and sampling research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-decoding-research-ideas.html",
+   "workedExample": "Nucleus sampling ranks by probability. Typical sampling ranks by distance from expected surprisal, so a very probable token can be unusually uninformative.",
+   "comparison": "Build a skewed distribution with one large head and a diffuse tail. Match retained probability mass as closely as possible and compare the first excluded token and support overlap.",
+   "diagnostic": "Construct a distribution with one dominant token and a long tail. At the same cumulative mass cutoff, compare the order in which each sampler admits tokens and the retained mass after rounding the cutoff.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/38.md",
+   "scripts": [
+    "index-next/v81/check_37_45.py"
+   ],
+   "papers": [
+    {
+     "title": "The Curious Case of Neural Text Degeneration",
+     "url": "https://arxiv.org/abs/1904.09751",
+     "year": "2019"
+    },
+    {
+     "title": "Locally Typical Sampling",
+     "url": "https://arxiv.org/abs/2202.00666",
+     "year": "2022"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/contrastive-decoding-filter.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/grammar-constrained-decoding.html"
+   ]
+  },
+  {
+   "title": "Effective sample size in off-policy LLM evaluation",
+   "question": "How many logged samples carry an importance-weighted estimate?",
+   "summary": "Importance weights can concentrate most of an off-policy estimate on one trajectory. Effective sample size summarizes that concentration but cannot reveal missing actions.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/importance-weight-ess.html",
+   "area": "LLM decoding, calibration and sampling research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-decoding-research-ideas.html",
+   "workedExample": "For nonnegative weights the concentration diagnostic (Σw)²/Σw² approaches one when a single observation dominates. Equal sample counts can conceal very different weight concentration.",
+   "comparison": "Compare untrimmed and clipped estimates across independent resamples. Report top weight share and sensitivity to dropping the largest weight. Check support before interpreting effective sample size.",
+   "diagnostic": "Plot the largest normalized weight beside the effective sample size. Then remove an action from the logging policy entirely. The observed weights may look stable even though the target now uses an unobserved action.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/39.md",
+   "scripts": [
+    "index-next/v81/check_37_45.py"
+   ],
+   "papers": [
+    {
+     "title": "Effective Sample Size for Importance Sampling based on discrepancy measures",
+     "url": "https://arxiv.org/abs/1602.03572",
+     "year": "2016"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/data-filter-audit.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-benchmark-distribution-shift.html"
+   ]
+  },
+  {
+   "title": "Contrastive decoding and the plausibility constraint",
+   "question": "Why can contrastive decoding prefer an implausible token?",
+   "summary": "A large expert-to-amateur likelihood ratio can arise from two tiny probabilities. The plausibility threshold determines which tokens may compete.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/contrastive-decoding-filter.html",
+   "area": "LLM decoding, calibration and sampling research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-decoding-research-ideas.html",
+   "workedExample": "A very small probability can have the largest probability ratio if the other model assigns even less. Filtering by plausibility before taking the contrast changes the winner.",
+   "comparison": "List both probabilities, their log difference and the eligibility flag for each candidate. Sweep the plausibility cutoff and inspect the point where a rare candidate becomes admissible.",
+   "diagnostic": "Sort candidates first by the expert probability and then by the log ratio. Inspect the greatest rank reversal. Recompute the ranking after filtering and record how sensitive it is to the eligibility threshold.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/61.md",
+   "scripts": [
+    "index-next/v81/check_55_63.py",
+    "index-next/v81/recheck46_81.py"
+   ],
+   "papers": [
+    {
+     "title": "Contrastive Decoding: Open-ended Text Generation as Optimization",
+     "url": "https://arxiv.org/html/2210.15097#S3.SS1",
+     "year": "2022"
+    },
+    {
+     "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+     "url": "https://arxiv.org/abs/2612.15491",
+     "year": "2026"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/typical-nucleus-sampling.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/negative-answer-supervision.html"
+   ]
+  },
+  {
+   "title": "Direct preference optimization and the DPO reference margin",
+   "question": "Can a positive chosen-answer margin give a negative DPO logit?",
+   "summary": "Direct preference optimization measures the change in preference relative to a reference policy. The raw policy ordering leaves that change unknown.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/dpo-reference-margin.html",
+   "area": "LLM fine-tuning, optimization and alignment research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-training-alignment-research-ideas.html",
+   "workedExample": "DPO compares the policy’s log-odds gap with the reference gap. A positive policy gap can still fall below the reference preference.",
+   "comparison": "Hold the policy scores fixed and vary only the reference log probabilities. Compare raw preference ordering with the sign of the reference-adjusted margin. Verify identical answer masks.",
+   "diagnostic": "Store the chosen and rejected sequence log probabilities for both policies. Subtract the reference gap from the policy gap before checking its sign. A change in length normalization or answer masking changes the quantity being compared.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/57.md",
+   "scripts": [
+    "index-next/v81/check_55_63.py"
+   ],
+   "papers": [
+    {
+     "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+     "url": "https://arxiv.org/html/2305.18290#S4",
+     "year": "2023"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/reward-kl-tradeoff.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/group-relative-advantage.html"
+   ]
+  },
+  {
+   "title": "GRPO group reward normalization and advantage collapse",
+   "question": "What does GRPO lose when it centers rewards within each prompt?",
+   "summary": "Group-relative advantages remove a shared reward offset. A group of uniformly strong answers and a group of uniformly weak ones can both have zero spread.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/group-relative-advantage.html",
+   "area": "LLM fine-tuning, optimization and alignment research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-training-alignment-research-ideas.html",
+   "workedExample": "Adding a constant to every reward in one group leaves centered advantages unchanged. Groups with identical relative ordering can hide different absolute quality.",
+   "comparison": "Shift one group’s rewards and recompute the advantages. Add a zero-variance group to expose epsilon and filtering conventions. Track the fraction of prompts that produce no relative signal.",
+   "diagnostic": "Track the raw mean and fraction of zero-variance groups alongside the normalized advantage. With no within-group differences, check how the implementation handles the denominator and whether any other loss still contributes a gradient.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/58.md",
+   "scripts": [
+    "index-next/v81/check_55_63.py",
+    "index-next/v81/recheck46_81.py"
+   ],
+   "papers": [
+    {
+     "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+     "url": "https://arxiv.org/html/2402.03300#S4.SS1.SSS2",
+     "year": "2024"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/reasoning-length-truncation.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/dpo-reference-margin.html"
+   ]
+  },
+  {
+   "title": "Response truncation bias in LLM reinforcement learning",
+   "question": "Does a higher mean reward survive a generation length limit?",
+   "summary": "A token cap can remove the hardest prompts from the scored sample. Reward among completed sequences then changes with the completion rate.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/reasoning-length-truncation.html",
+   "area": "LLM fine-tuning, optimization and alignment research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-training-alignment-research-ideas.html",
+   "workedExample": "When difficult items generate longer responses, dropping incomplete sequences changes the mix of retained prompts. A higher average among survivors can accompany worse overall coverage.",
+   "comparison": "Compare complete-case means, completion rates and outcomes over all attempts. Sweep the cap on the same logged trajectories and separate missing outcomes from assigned penalties.",
+   "diagnostic": "Report completion and conditional reward by prompt difficulty. For unscored attempts, use the lower and upper possible reward to bound the full-prompt average. A ranking inside that interval depends on how the missing responses are scored.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/59.md",
+   "scripts": [
+    "index-next/v81/check_55_63.py"
+   ],
+   "papers": [
+    {
+     "title": "DAPO: An Open-Source LLM Reinforcement Learning System at Scale",
+     "url": "https://arxiv.org/html/2503.14476#S3.SS3",
+     "year": "2025"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/group-relative-advantage.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/sft-answer-length-weighting.html"
+   ]
+  },
+  {
+   "title": "KL penalties in reinforcement learning from human feedback",
+   "question": "When does policy drift outweigh a reward improvement in RLHF?",
+   "summary": "A larger reward may lose under a KL-regularized objective. The reward gap and divergence gap determine where two policies switch order.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/reward-kl-tradeoff.html",
+   "area": "LLM fine-tuning, optimization and alignment research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-training-alignment-research-ideas.html",
+   "workedExample": "For two candidates scored by reward minus β times KL, a reward advantage ΔR is offset by βΔKL. A positive KL difference puts the switching point at ΔR/ΔKL.",
+   "comparison": "Use matched trajectories and a fixed reference. Compare rewards and divergences in consistent units. When the KL difference changes sign, rederive the inequality before applying a threshold.",
+   "diagnostic": "Keep the reference policy and prompt distribution fixed. Plot both objectives against the penalty coefficient. When the policies have equal divergence, their curves are parallel and the usual ratio has no finite switching point.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/56.md",
+   "scripts": [
+    "index-next/v81/check_55_63.py",
+    "index-next/v81/recheck46_81.py"
+   ],
+   "papers": [
+    {
+     "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+     "url": "https://arxiv.org/html/2305.18290#S4",
+     "year": "2023"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/dpo-reference-margin.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/distillation-kl-direction.html"
+   ]
+  },
+  {
+   "title": "Forward and reverse KL in knowledge distillation",
+   "question": "Can temperature scaling make both distillation losses equivalent?",
+   "summary": "High temperature can align leading gradient scales while forward and reverse KL still penalize rare outcomes differently at finite temperature.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/distillation-kl-direction.html",
+   "area": "LLM fine-tuning, optimization and alignment research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-training-alignment-research-ideas.html",
+   "workedExample": "Multiplying by the squared temperature can compensate for a leading gradient scale. At finite temperature the two directed divergences still weight differences differently.",
+   "comparison": "Evaluate both KL directions on an asymmetric three-token pair across temperatures. Separate gradient norm from direction. Repeat after removing the rare token to locate its contribution.",
+   "diagnostic": "Use a three-token example with a rare teacher mode. Move the student probability of that mode toward zero and compare the two directed losses under the same temperature schedule and multiplier.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/60.md",
+   "scripts": [
+    "index-next/v81/check_55_63.py"
+   ],
+   "papers": [
+    {
+     "title": "Distilling the Knowledge in a Neural Network",
+     "url": "https://arxiv.org/abs/1503.02531",
+     "year": "2015"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/temperature-calibration.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/reward-kl-tradeoff.html"
+   ]
+  },
+  {
+   "title": "Unlikelihood training and negative answer supervision",
+   "question": "Where does probability go when a language model suppresses an error?",
+   "summary": "Unlikelihood training can reduce a wrong answer’s probability while leaving several alternatives. The correct answer receives only part of the freed mass.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/negative-answer-supervision.html",
+   "area": "LLM fine-tuning, optimization and alignment research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-training-alignment-research-ideas.html",
+   "workedExample": "A decrease in wrong-answer probability only fixes how much mass leaves that answer. With three or more choices the distribution among the alternatives remains undetermined.",
+   "comparison": "Construct two updates with the same loss of wrong-answer mass and different correct-answer gains. Compare them with the actual update rule. A binary choice removes this ambiguity.",
+   "diagnostic": "Compare updates on the same candidate set and track the change for every alternative. Give one distractor most of the released probability. This counterexample tests what the negative label alone can establish.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/62.md",
+   "scripts": [
+    "index-next/v81/check_55_63.py"
+   ],
+   "papers": [
+    {
+     "title": "Neural Text Generation with Unlikelihood Training",
+     "url": "https://arxiv.org/html/1908.04319#S5.SS1",
+     "year": "2019"
+    },
+    {
+     "title": "Can Language Models Learn from Failures Alone at Test Time?",
+     "url": "https://arxiv.org/abs/2612.15433",
+     "year": "2026"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/contrastive-decoding-filter.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/dpo-reference-margin.html"
+   ]
+  },
+  {
+   "title": "LoRA adapter merging and low-rank approximation",
+   "question": "When can two LoRA updates merge at the original rank?",
+   "summary": "The sum of low-rank weight updates can need a larger rank than either adapter. The singular values of the sum reveal the cost of compression.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/lora-merge-rank.html",
+   "area": "LLM fine-tuning, optimization and alignment research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-training-alignment-research-ideas.html",
+   "workedExample": "Two rank-one updates can sum to rank two when their row and column directions differ. Adding the factors separately also introduces cross terms.",
+   "comparison": "Compare the dense update sum with factor addition and a rank-limited approximation. Measure the discarded singular values and test aligned and orthogonal updates separately.",
+   "diagnostic": "Form the dense sum of the scaled updates before truncation. Compare its tail singular values with the error from adding factors directly. One error comes from rank limits and the other from cross terms.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/52.md",
+   "scripts": [
+    "index-next/v81/check_46_54.py"
+   ],
+   "papers": [
+    {
+     "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+     "url": "https://arxiv.org/abs/2106.09685",
+     "year": "2021"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/gradient-projection-conflict.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/stochastic-rounding-accumulation.html"
+   ]
+  },
+  {
+   "title": "Response length bias in supervised fine-tuning",
+   "question": "How much does a long answer count in instruction tuning?",
+   "summary": "Token-level and example-level means assign different influence to long responses. Prompt masking and the reduction order determine the effective weights.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/sft-answer-length-weighting.html",
+   "area": "LLM fine-tuning, optimization and alignment research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-training-alignment-research-ideas.html",
+   "workedExample": "A token average gives longer responses more terms. An average of per-answer means gives each response equal total weight before other weighting is applied.",
+   "comparison": "Pair a short answer and a long one with different per-token losses. Hold masks fixed and calculate each contribution under both reductions. Repeat after truncation.",
+   "diagnostic": "Duplicate only the supervised tokens of one response while holding their average loss fixed. Recompute that answer’s weight under each reduction. Exclude padding and masked prompt tokens from the count.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/55.md",
+   "scripts": [
+    "index-next/v81/check_55_63.py"
+   ],
+   "papers": [
+    {
+     "title": "Tulu 3: Pushing Frontiers in Open Language Model Post-Training",
+     "url": "https://arxiv.org/html/2411.15124#S4.SS3.SSS2",
+     "year": "2024"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/gradient-accumulation-tokens.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/perplexity-tokenization.html"
+   ]
+  },
+  {
+   "title": "Gradient accumulation with variable-length sequences",
+   "question": "Does gradient accumulation reproduce a token-averaged loss?",
+   "summary": "Microbatch averaging can overweight short sequences. Reproducing the full-batch gradient requires a denominator based on all valid target tokens.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/gradient-accumulation-tokens.html",
+   "area": "LLM fine-tuning, optimization and alignment research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-training-alignment-research-ideas.html",
+   "workedExample": "Averaging two microbatch means gives each batch half the weight even if one contains nine times as many valid tokens. A global token mean weights them 1 to 9.",
+   "comparison": "Keep the same examples and vary only their partition. Compare accumulated sums divided by total valid tokens with the mean of batch means. Count padding and ignored labels explicitly.",
+   "diagnostic": "Log each microbatch’s sum of losses and count of unmasked targets. Compare their global ratio with the mean of the local ratios, including the final partial accumulation window.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/54.md",
+   "scripts": [
+    "index-next/v81/check_46_54.py",
+    "index-next/v81/recheck46_81.py"
+   ],
+   "papers": [
+    {
+     "title": "Accurate, Large Minibatch SGD: Training ImageNet in 1 Hour",
+     "url": "https://arxiv.org/abs/1706.02677",
+     "year": "2017"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/sft-answer-length-weighting.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/reasoning-length-truncation.html"
+   ]
+  },
+  {
+   "title": "Adam bias correction and the first optimizer step",
+   "question": "How does moment initialization change Adam’s first update?",
+   "summary": "Adam’s first and second moments warm up at different rates. Correcting only one changes the scale of the initial parameter step.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/adam-bias-correction.html",
+   "area": "LLM fine-tuning, optimization and alignment research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-training-alignment-research-ideas.html",
+   "workedExample": "Zero-initialized first and second moments accumulate at different rates. Correcting only one moment changes the ratio used to set the first step.",
+   "comparison": "Calculate a constant-gradient trace with both, one or neither correction. Repeat for small gradients where epsilon matters. Check the step counter and restored moments together after resume.",
+   "diagnostic": "Feed a constant scalar gradient into the update equations. Compare each moment before and after correction with the same epsilon placement. A mismatch remaining after warm-up suggests a difference beyond initialization.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/50.md",
+   "scripts": [
+    "index-next/v81/check_46_54.py"
+   ],
+   "papers": [
+    {
+     "title": "Adam: A Method for Stochastic Optimization",
+     "url": "https://arxiv.org/abs/1412.6980",
+     "year": "2014"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/adamw-weight-decay.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/stochastic-rounding-accumulation.html"
+   ]
+  },
+  {
+   "title": "AdamW versus L2 regularization in adaptive optimizers",
+   "question": "Why does L2 regularization shrink equal weights unequally in Adam?",
+   "summary": "An L2 penalty enters the adaptive gradient calculation. Decoupled weight decay applies shrinkage separately from the coordinate-specific preconditioner.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/adamw-weight-decay.html",
+   "area": "LLM fine-tuning, optimization and alignment research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-training-alignment-research-ideas.html",
+   "workedExample": "An adaptive preconditioner scales a penalty gradient by coordinate. A decoupled decay step can shrink two equal weights equally even when their gradient histories differ.",
+   "comparison": "Freeze the preconditioner and use two equal weights with unequal second moments. Compare coordinate shrinkage in both rules. Restore an isotropic preconditioner as a control.",
+   "diagnostic": "Give two equal parameters different second-moment histories and hold the current task gradients at zero. Inspect the change attributable to regularization after accounting for old momentum in both runs.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/51.md",
+   "scripts": [
+    "index-next/v81/check_46_54.py"
+   ],
+   "papers": [
+    {
+     "title": "Decoupled Weight Decay Regularization",
+     "url": "https://arxiv.org/abs/1711.05101",
+     "year": "2017"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/adam-bias-correction.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/gradient-projection-conflict.html"
+   ]
+  },
+  {
+   "title": "Stochastic rounding in low-precision training",
+   "question": "When does a sequence of small gradient updates vanish?",
+   "summary": "Rounding after each step can erase a signal that survives accumulation in higher precision. Clipping changes the mean even for unbiased stochastic rounding.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/stochastic-rounding-accumulation.html",
+   "area": "LLM fine-tuning, optimization and alignment research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-training-alignment-research-ideas.html",
+   "workedExample": "With integer storage, four updates of 1/4 from zero leave zero under nearest rounding after each step. Adding first and rounding once gives one. Independent unbiased rounding preserves the mean before clipping.",
+   "comparison": "Compare nearest rounding, independent stochastic draws and a reused draw across four steps. Record endpoint means and variances, then repeat with a cap of one to reveal clipping bias.",
+   "diagnostic": "Enumerate the possible endpoints under independent draws and under one shared random draw. Compare both the spread and the average. Saturation near a storage limit can turn a variance difference into a mean difference.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/53.md",
+   "scripts": [
+    "index-next/v81/check_46_54.py"
+   ],
+   "papers": [
+    {
+     "title": "Deep Learning with Limited Numerical Precision",
+     "url": "https://arxiv.org/abs/1502.02551",
+     "year": "2015"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/adam-bias-correction.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/online-softmax-precision.html"
+   ]
+  },
+  {
+   "title": "PCGrad and gradient conflict in multi-task learning",
+   "question": "Can gradient projection increase a task loss after a finite step?",
+   "summary": "PCGrad removes a conflicting gradient component. Curvature governs what happens when the resulting direction has zero first-order effect on a task.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/gradient-projection-conflict.html",
+   "area": "LLM fine-tuning, optimization and alignment research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-training-alignment-research-ideas.html",
+   "workedExample": "Removing an opposing projection can leave one gradient exactly orthogonal to the update. A zero directional derivative leaves the finite-step change to curvature.",
+   "comparison": "Use paired quadratic losses with the same gradients and different Hessians. Compare projected and unprojected updates over step sizes. Record both loss changes even when their sum falls.",
+   "diagnostic": "Evaluate the loss along the projected direction at two step sizes. A change that scales quadratically as the step shrinks is evidence to examine the curvature term before blaming an error in the projection.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/08.md",
+   "scripts": [
+    "edition2/derivations/calc_training.py",
+    "index-next/depth/middle.py"
+   ],
+   "papers": [
+    {
+     "title": "Gradient Surgery for Multi-Task Learning",
+     "url": "https://arxiv.org/abs/2001.06782",
+     "year": "2020"
+    },
+    {
+     "title": "Overcoming catastrophic forgetting in neural networks",
+     "url": "https://arxiv.org/abs/1612.00796",
+     "year": "2016"
+    },
+    {
+     "title": "Adafactor: Adaptive Learning Rates with Sublinear Memory Cost",
+     "url": "https://arxiv.org/abs/1804.04235",
+     "year": "2018"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/adamw-weight-decay.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/adam-bias-correction.html"
+   ]
+  },
+  {
+   "title": "Checkpoint intervals for fault-tolerant LLM training",
+   "question": "How often should distributed training save a checkpoint?",
+   "summary": "Checkpoint frequency balances time spent writing state against the work replayed after failures. An asynchronous save changes which time counts.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/checkpoint-interval.html",
+   "area": "LLM fine-tuning, optimization and alignment research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-training-alignment-research-ideas.html",
+   "workedExample": "Short intervals spend time saving state. Long intervals leave more work exposed to failure. In a rare-failure approximation those costs scale as 1/t and t.",
+   "comparison": "Replay a failure trace with fixed save time, then model asynchronous writes. Locate the best interval under each policy. Correlated failures or overlapping saves can move the optimum.",
+   "diagnostic": "Record when the new checkpoint becomes recoverable. A failure after the write begins but before it completes can require replay from an older version. A timestamp taken at submission will hide this exposure.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/09.md",
+   "scripts": [
+    "edition2/derivations/calc_original.py",
+    "index-next/v81/recheck01_12.py",
+    "edition2/derivations/calc_training.py",
+    "index-next/depth/middle.py"
+   ],
+   "papers": [
+    {
+     "title": "A First Order Approximation to the Optimum Checkpoint Interval",
+     "url": "https://doi.org/10.1145/361147.361115",
+     "year": "1974"
+    },
+    {
+     "title": "SPARe: Stacked Parallelism with Adaptive Reordering for Fault-Tolerant LLM Pretraining Systems with 100k+ GPUs",
+     "url": "https://arxiv.org/abs/2603.00357",
+     "year": "2026"
+    },
+    {
+     "title": "TierCheck: Tiered Checkpointing for Fault Tolerance in Large Language Model Training",
+     "url": "https://arxiv.org/abs/2605.17821",
+     "year": "2026"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/tensor-buffer-lifetime.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/compute-optimal-scaling.html"
+   ]
+  },
+  {
+   "title": "Weight tying and embedding gradients in language models",
+   "question": "Why does an absent token receive a gradient in a tied embedding?",
+   "summary": "A shared input and output embedding row receives updates through two paths. Full-vocabulary prediction can change a row that the prompt never looks up.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/tied-token-embeddings.html",
+   "area": "LLM fine-tuning, optimization and alignment research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-training-alignment-research-ideas.html",
+   "workedExample": "A shared row accumulates gradients from lookup and prediction. Even when a token is absent from the input, full-vocabulary normalization can update its output row.",
+   "comparison": "Decompose a single update by gradient path and token frequency. Compare their sum with a tied update before clipping. Repeat with separate clipping to test where the equivalence fails.",
+   "diagnostic": "Write the two gradient contributions separately for an absent token. Then compare full softmax with a restricted output set that excludes the token. This isolates the path responsible for the update.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/46.md",
+   "scripts": [
+    "index-next/v81/check_46_54.py",
+    "index-next/v81/recheck46_81.py"
+   ],
+   "papers": [
+    {
+     "title": "Using the Output Embedding to Improve Language Models",
+     "url": "https://arxiv.org/abs/1608.05859",
+     "year": "2016"
+    },
+    {
+     "title": "From Contrastive Embeddings to Generative Manifolds: Vocabulary-Free Output Heads for Small Language Models",
+     "url": "https://arxiv.org/abs/2612.17062",
+     "year": "2026"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/perplexity-tokenization.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/gradient-accumulation-tokens.html"
+   ]
+  },
+  {
+   "title": "Comparing LLM perplexity across tokenizers",
+   "question": "Can a tokenizer change reverse a perplexity ranking?",
+   "summary": "Per-token perplexity depends on how the same text is segmented. A shared byte denominator makes the likelihood accounting easier to compare.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/perplexity-tokenization.html",
+   "area": "LLM fine-tuning, optimization and alignment research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-training-alignment-research-ideas.html",
+   "workedExample": "Token perplexity divides total negative log likelihood by token count. A change of segmentation changes that denominator even on identical bytes.",
+   "comparison": "Match source strings byte for byte. Report total log loss, tokens, bytes and bits per byte under consistent boundary rules. Check whether the ordering survives the common denominator.",
+   "diagnostic": "Start from identical UTF-8 bytes. Record token count, scored bytes and total log loss for each segmentation. Before reporting bits per byte, align text normalization and the treatment of prompts and boundary symbols.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/47.md",
+   "scripts": [
+    "index-next/v81/check_46_54.py",
+    "index-next/v81/recheck46_81.py"
+   ],
+   "papers": [
+    {
+     "title": "Byte Latent Transformer: Patches Scale Better Than Tokens",
+     "url": "https://arxiv.org/abs/2412.09871",
+     "year": "2024"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/tied-token-embeddings.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/sft-answer-length-weighting.html"
+   ]
+  },
+  {
+   "title": "Chinchilla scaling laws and compute-optimal pretraining",
+   "question": "How should an LLM split extra compute between parameters and data?",
+   "summary": "A training FLOP budget allows multiple model sizes and token counts. The fitted loss exponents determine which direction buys the larger improvement.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/compute-optimal-scaling.html",
+   "area": "LLM fine-tuning, optimization and alignment research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-training-alignment-research-ideas.html",
+   "workedExample": "Under a product budget, spending more on parameters leaves fewer training tokens at the same cost. The best split depends on the fitted rates of improvement along both axes.",
+   "comparison": "Compare feasible parameter and token pairs on a constant-compute curve. Vary the fitted exponents within their uncertainty and identify allocations whose ranking reverses.",
+   "diagnostic": "Follow a constant-compute contour and compare the marginal loss reduction per unit of compute on either axis. If data availability caps the token count, recompute the best feasible point on the boundary.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/48.md",
+   "scripts": [
+    "index-next/v81/check_46_54.py"
+   ],
+   "papers": [
+    {
+     "title": "Training Compute-Optimal Large Language Models",
+     "url": "https://arxiv.org/abs/2203.15556",
+     "year": "2022"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/repeated-training-data.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/checkpoint-interval.html"
+   ]
+  },
+  {
+   "title": "Repeated data and token efficiency in LLM pretraining",
+   "question": "How many fresh tokens is an extra training epoch worth?",
+   "summary": "Data-constrained scaling depends on the loss improvement from each repeated exposure. Counting every training token equally can overstate the information gained.",
+   "url": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/repeated-training-data.html",
+   "area": "LLM fine-tuning, optimization and alignment research ideas",
+   "areaURL": "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/llm-training-alignment-research-ideas.html",
+   "workedExample": "Repeated tokens count fully toward compute even if each repeat adds less information. Converting repeats to fresh-token equivalents depends on the learning curve and evaluation target.",
+   "comparison": "Match total training tokens across fresh and replayed data conditions in existing logs. Separate held-out domains and duplication levels. Check whether one discount fits every repeat.",
+   "diagnostic": "Choose one evaluation distribution. Find the fresh-data run that reaches the same loss as a repeated-data run, then compare their token counts. Repeat at a different loss level to test whether the conversion factor is stable.",
+   "derivation": "https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/49.md",
+   "scripts": [
+    "index-next/v81/check_46_54.py",
+    "index-next/v81/recheck46_81.py"
+   ],
+   "papers": [
+    {
+     "title": "Scaling Data-Constrained Language Models",
+     "url": "https://arxiv.org/abs/2305.16264",
+     "year": "2023"
+    }
+   ],
+   "related": [
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/compute-optimal-scaling.html",
+    "https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/data-filter-audit.html"
+   ]
+  }
+ ]
+}
