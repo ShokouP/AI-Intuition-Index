@@ -6,6 +6,8 @@
 
 [《大模型的数学机制与自适应计算》](editions/2026-12-13/README.md) · [阅读 PDF](editions/2026-12-13/book/reader.pdf) · [81 篇目录](editions/2026-12-13/notes/README.md) · [复算包](editions/2026-12-13/book/recheck.zip)
 
+[Shokou 的独立研究笔记 · 汇总分数能确定配对检验的结论吗？](https://github.com/ShokouP/LLM-Evaluation-Paired-Results) · [PDF 与复算包](https://github.com/ShokouP/LLM-Evaluation-Paired-Results/releases/tag/v1.0.0)
+
 [大问题专区](BIG_QUESTIONS/README.md) · [已有研究](index/SOURCES.md) · [数学基础](FOUNDATIONS.md) · [复算与实验](EVALUATION.md) · [全部索引](INDEX.md) · [在线体验](https://huggingface.co/spaces/Shokou1/LLM-Papers-Twinkle)
 
 > **Twinkle** · 模型能否在求解之前，预判哪些信息和计算将决定求解的成败？
