@@ -96,7 +96,7 @@ def markdown(groups, entries, lang):
             "去掉 AI- 前缀可查[原 AI 研究表](SOURCES.md)，去掉 PS- 前缀可查[跨学科原表](neurosis-sources.csv)。"
             "临床与哲学概念本身不能充当 AI 实验证据。",
         ]
-    lines[1] += "(https://shokou1-twinkle.static.hf.space/#prior-work) · [CSV](overlap.csv) · [JSON](overlap.json)"
+    lines[1] += "(https://shokou1-llm-papers-twinkle.static.hf.space/#prior-work) · [CSV](overlap.csv) · [JSON](overlap.json)"
     lines.insert(2, ("> **Twinkle** · Can a model anticipate which information and computations "
                      "will determine success or failure before it solves a problem?") if en else
                  "> **Twinkle** · 模型能否在求解之前，预判哪些信息和计算将决定求解的成败？")

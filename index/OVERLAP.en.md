@@ -1,6 +1,6 @@
 # Prior work and open tests · AI Intuition Index
 
-[Index](../INDEX.en.md) · [中文](OVERLAP.md) · [Search the index](https://shokou1-twinkle.static.hf.space/#prior-work) · [CSV](overlap.csv) · [JSON](overlap.json)
+[Index](../INDEX.en.md) · [中文](OVERLAP.md) · [Search the index](https://shokou1-llm-papers-twinkle.static.hf.space/#prior-work) · [CSV](overlap.csv) · [JSON](overlap.json)
 
 > **Twinkle** · Can a model anticipate which information and computations will determine success or failure before it solves a problem?
 

@@ -1,16 +1,18 @@
-# AI直觉索引 · AI Intuition Index
+# 大模型论文精读与评测 · LLM Papers
 
-[English](README.en.md) · **Twinkle** · 机器直觉的数学基础
+从 MoE 路由、KV 缓存到推理预算和配对评测，81 篇笔记用 400 个推演与对照追踪论文里的关键假设。文末收录 1,334 篇参考文献，附 23 份复算脚本。
 
-[大问题专区](BIG_QUESTIONS/README.md) · [已有研究](index/SOURCES.md) · [数学基础](FOUNDATIONS.md) · [复算与实验](EVALUATION.md) · [全部索引](INDEX.md) · [在线体验](https://huggingface.co/spaces/Shokou1/Twinkle)
+[English](README.en.md) · Twinkle · AI直觉索引 · 机器直觉的数学基础
 
-[《大模型的数学机制与自适应计算》](editions/2026-12-13/README.md) · [阅读 PDF](editions/2026-12-13/book/reader.pdf) · 2026-12-13
+[《大模型的数学机制与自适应计算》](editions/2026-12-13/README.md) · [阅读 PDF](editions/2026-12-13/book/reader.pdf) · [81 篇目录](editions/2026-12-13/notes/README.md) · [复算包](editions/2026-12-13/book/recheck.zip)
+
+[大问题专区](BIG_QUESTIONS/README.md) · [已有研究](index/SOURCES.md) · [数学基础](FOUNDATIONS.md) · [复算与实验](EVALUATION.md) · [全部索引](INDEX.md) · [在线体验](https://huggingface.co/spaces/Shokou1/LLM-Papers-Twinkle)
 
 > **Twinkle** · 模型能否在求解之前，预判哪些信息和计算将决定求解的成败？
 
-[在线检索研究先例](https://shokou1-twinkle.static.hf.space/#prior-work) · [逐篇对照与未决问题](index/OVERLAP.md) · [下载双语 CSV](index/overlap.csv)
+[在线检索研究先例](https://shokou1-llm-papers-twinkle.static.hf.space/#prior-work) · [逐篇对照与未决问题](index/OVERLAP.md) · [下载双语 CSV](index/overlap.csv)
 
-删掉一篇读过的文档，模型下一步会查什么，最后的答案会变吗？从 [FC-07 的删文档实验](https://shokou1-twinkle.static.hf.space/?q=FC-07#prior-work)读起，或浏览[预测证据与计算收益的 17 项研究](https://shokou1-twinkle.static.hf.space/?group=FC#prior-work)。
+删掉一篇读过的文档，模型下一步会查什么，最后的答案会变吗？从 [FC-07 的删文档实验](https://shokou1-llm-papers-twinkle.static.hf.space/?q=FC-07#prior-work)读起，或浏览[预测证据与计算收益的 17 项研究](https://shokou1-llm-papers-twinkle.static.hf.space/?group=FC#prior-work)。
 
 [分享这份索引](SHARE.md) · [中文图解](site/twinkle-card-zh.png) · [English graphic](site/twinkle-card-en.png)
 
@@ -64,6 +66,6 @@ python -I -B examples/twinkle.py
 
 [无预设奖励的探索](https://arxiv.org/abs/2002.02794)、[自动提出可验证任务](https://arxiv.org/abs/2505.03335)、[用贝叶斯惊异度探索假设](https://arxiv.org/abs/2507.00310)和[数学对象的趣味性评分](https://arxiv.org/abs/2511.14778)已有研究。Twinkle 对标记出现的时间、传递的内容和干预后的净收益提出一组可检验的问题。当前版本包含初等推导、有限例子、实验协议与文献索引。尚无真实模型的发现能力结论，也不主张全球首创。
 
-从 [T0](BIG_QUESTIONS/T0.md) 或 [T5](BIG_QUESTIONS/T5.md) 选一条。欢迎用 [Issue](https://github.com/ShokouP/AI-Intuition-Index/issues) 提交更早的先例、能抹平差距的廉价基线、独立复算或失败结果。请附问题编号、信号何时可见、双方预算和检验方法。
+从 [T0](BIG_QUESTIONS/T0.md) 或 [T5](BIG_QUESTIONS/T5.md) 选一条。欢迎用 [Issue](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/issues) 提交更早的先例、能抹平差距的廉价基线、独立复算或失败结果。请附问题编号、信号何时可见、双方预算和检验方法。
 
 研究问题由项目发起人提出。AI 协助整理文献、推导、撰写和编写检查程序。欢迎逐条纠错。

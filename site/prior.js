@@ -171,7 +171,7 @@ function initPriorWork() {
   }
 
   function searchUrl() {
-    const url = new URL("https://shokou1-twinkle.static.hf.space/");
+    const url = new URL("https://shokou1-llm-papers-twinkle.static.hf.space/");
     if (search.value) url.searchParams.set("q", search.value);
     if (topic.value) url.searchParams.set("group", topic.value);
     if (level.value) url.searchParams.set("tier", level.value);

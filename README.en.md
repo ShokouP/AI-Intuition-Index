@@ -1,16 +1,18 @@
-# AI直觉索引 · AI Intuition Index
+# LLM Papers, Math and Evaluation
 
-[中文](README.md) · **Twinkle** · Mathematical Foundations of Machine Intuition
+Explore LLM inference, MoE routing, KV caching, test-time compute and paired evaluation through 81 Chinese reading notes, 400 worked examples and comparisons, 1,334 references and 23 verification scripts. The interactive research index is bilingual.
 
-[Big Questions](BIG_QUESTIONS/README.en.md) · [Prior work](index/SOURCES.en.md) · [Proofs](FOUNDATIONS.md) · [Reproduce](EVALUATION.md) · [Index](INDEX.en.md) · [Interactive example](https://huggingface.co/spaces/Shokou1/Twinkle)
+[中文](README.md) · Twinkle · AI Intuition Index · Mathematical Foundations of Machine Intuition
 
-[Mathematical Mechanisms and Adaptive Computation in Large Language Models](editions/2026-12-13/README.md) · [Read the PDF](editions/2026-12-13/book/reader.pdf) · 2026-12-13
+[Mathematical Mechanisms and Adaptive Computation in Large Language Models](editions/2026-12-13/README.md) · [Read the PDF](editions/2026-12-13/book/reader.pdf) · [Reading notes](editions/2026-12-13/notes/README.md) · [Verification scripts](editions/2026-12-13/book/recheck.zip)
+
+[Big Questions](BIG_QUESTIONS/README.en.md) · [Prior work](index/SOURCES.en.md) · [Proofs](FOUNDATIONS.md) · [Reproduce](EVALUATION.md) · [Index](INDEX.en.md) · [Interactive example](https://huggingface.co/spaces/Shokou1/LLM-Papers-Twinkle)
 
 > **Twinkle** · Can a model anticipate which information and computations will determine success or failure before it solves a problem?
 
-[Search prior work](https://shokou1-twinkle.static.hf.space/#prior-work) · [Findings and open tests](index/OVERLAP.en.md) · [Download bilingual CSV](index/overlap.csv)
+[Search prior work](https://shokou1-llm-papers-twinkle.static.hf.space/#prior-work) · [Findings and open tests](index/OVERLAP.en.md) · [Download bilingual CSV](index/overlap.csv)
 
-If you remove a document the model has read, will it search for something different next? Will its final answer change? Start with [the document removal experiment in FC-07](https://shokou1-twinkle.static.hf.space/?q=FC-07&lang=en#prior-work) or browse [17 studies on forecasting the value of evidence and computation](https://shokou1-twinkle.static.hf.space/?group=FC&lang=en#prior-work).
+If you remove a document the model has read, will it search for something different next? Will its final answer change? Start with [the document removal experiment in FC-07](https://shokou1-llm-papers-twinkle.static.hf.space/?q=FC-07&lang=en#prior-work) or browse [17 studies on forecasting the value of evidence and computation](https://shokou1-llm-papers-twinkle.static.hf.space/?group=FC&lang=en#prior-work).
 
 [Share this index](SHARE.md#english) · [English graphic](site/twinkle-card-en.png) · [中文图解](site/twinkle-card-zh.png)
 
@@ -62,4 +64,4 @@ Success on a withheld question supports anticipation. Open discovery needs a sep
 
 Prior work includes [reward-free exploration](https://arxiv.org/abs/2002.02794), [self-proposed verifiable tasks](https://arxiv.org/abs/2505.03335), [discovery via Bayesian surprise](https://arxiv.org/abs/2507.00310) and [mathematical interestingness](https://arxiv.org/abs/2511.14778). This repository contains elementary results, exact examples, a proposed protocol and a reading index. It makes no priority claim or empirical claim of machine discovery.
 
-[Open an issue](https://github.com/ShokouP/AI-Intuition-Index/issues) with a question ID, prior work, a stronger control, a replication or a counterexample. The project initiator posed the question. AI assisted with literature review, derivations, writing and code.
+[Open an issue](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/issues) with a question ID, prior work, a stronger control, a replication or a counterexample. The project initiator posed the question. AI assisted with literature review, derivations, writing and code.

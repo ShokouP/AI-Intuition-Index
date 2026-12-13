@@ -1,6 +1,6 @@
 # 研究先例与待检验问题 · AI直觉索引
 
-[总索引](../INDEX.md) · [English](OVERLAP.en.md) · [在线检索](https://shokou1-twinkle.static.hf.space/#prior-work) · [CSV](overlap.csv) · [JSON](overlap.json)
+[总索引](../INDEX.md) · [English](OVERLAP.en.md) · [在线检索](https://shokou1-llm-papers-twinkle.static.hf.space/#prior-work) · [CSV](overlap.csv) · [JSON](overlap.json)
 
 > **Twinkle** · 模型能否在求解之前，预判哪些信息和计算将决定求解的成败？
 

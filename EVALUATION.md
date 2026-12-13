@@ -72,6 +72,6 @@ The first command sums exact probabilities across 16 states for each of the four
 - 时间戳只能确立外显先后。若标记者内部早已形成完整问题，当前实验无法排除这一点。<br>Timestamps establish the order of observable events. The marker may already have formed the question internally.
 - 若只做了数据集内比较，结论限于该分布。若区间仍宽，结论留待检验。<br>Within-dataset comparisons support conclusions only for that distribution. Wide intervals leave the question open.
 
-[给出一个先例、失败结果或更强对照](https://github.com/ShokouP/AI-Intuition-Index/issues)时，请标明 T0–T5 编号、信息时间线、预算和可核验的记录。
+[给出一个先例、失败结果或更强对照](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/issues)时，请标明 T0–T5 编号、信息时间线、预算和可核验的记录。
 
-When [reporting prior work, a failed test or a stronger control](https://github.com/ShokouP/AI-Intuition-Index/issues), include the T0–T5 question ID, when each signal became available, the budget and a verifiable record.
+When [reporting prior work, a failed test or a stronger control](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/issues), include the T0–T5 question ID, when each signal became available, the budget and a verifiable record.
