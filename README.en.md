@@ -2,6 +2,10 @@
 
 Explore LLM inference, MoE routing, KV caching, test-time compute and paired evaluation through 81 Chinese reading notes, 400 worked examples and comparisons, 1,334 references and 23 verification scripts. The interactive research index is bilingual.
 
+[LLM research ideas and open problems](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/) · [Full Markdown guide](RESEARCH_GAPS.md)
+
+Looking for a research gap? Try separating [RAG recall from complete evidence](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/multi-hop-rag-evidence.html), [agent repairs from lucky retries](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/agent-failure-attribution.html) or [test-time compute gains from budget effects](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/test-time-compute-allocation.html). Each question comes with prior work, a measurable comparison and a link to its derivation. Novelty still needs a literature check.
+
 [中文](README.md) · Twinkle · AI Intuition Index · Mathematical Foundations of Machine Intuition
 
 [Mathematical Mechanisms and Adaptive Computation in Large Language Models](editions/2026-12-13/README.md) · [Read the PDF](editions/2026-12-13/book/reader.pdf) · [Reading notes](editions/2026-12-13/notes/README.md) · [Verification scripts](editions/2026-12-13/book/recheck.zip)

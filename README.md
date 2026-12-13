@@ -2,6 +2,10 @@
 
 从 MoE 路由、KV 缓存到推理预算和配对评测，81 篇笔记用 400 个推演与对照追踪论文里的关键假设。文末收录 1,334 篇参考文献，附 23 份复算脚本。
 
+[AI 研究方向与开放问题 · 81 篇英文导读](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/) · [LLM research ideas and open problems](RESEARCH_GAPS.md)
+
+做开题调研时，可以从一个具体分歧开始。比如，[RAG 召回率升高，完整证据链增加了多少？](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/multi-hop-rag-evidence.html) [智能体修复了一次失败，怎样排除重试运气？](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/agent-failure-attribution.html) [测试时计算的收益，有多少来自把预算给对了样本？](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/test-time-compute-allocation.html) 每个方向都附有相关论文、对照方法和中文推演，是否已有同样的实验仍要逐项查证。
+
 [English](README.en.md) · Twinkle · AI直觉索引 · 机器直觉的数学基础
 
 [《大模型的数学机制与自适应计算》](editions/2026-12-13/README.md) · [阅读 PDF](editions/2026-12-13/book/reader.pdf) · [81 篇目录](editions/2026-12-13/notes/README.md) · [复算包](editions/2026-12-13/book/recheck.zip)
