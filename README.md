@@ -1,34 +1,46 @@
-# 大模型论文精读与评测 · LLM Papers
+# AI 研究方向、论文选题与研究空白
 
-从 MoE 路由、KV 缓存到推理预算和配对评测，81 篇笔记用 400 个推演与对照追踪论文里的关键假设。文末收录 1,334 篇参考文献，附 23 份复算脚本。
+[English · AI Research Ideas, Thesis Topics and Research Gaps](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/README.en.md) · [中文 Markdown 目录](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/RESEARCH_GAPS.zh.md) · [按方向浏览](https://shokou1-llm-papers-twinkle.static.hf.space/#directions)
 
-[AI 研究方向与开放问题 · 81 篇英文导读](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/) · [LLM research ideas and open problems](RESEARCH_GAPS.md)
+想做大模型研究，可以先找一篇接近自己想法的论文，看看它还没排除哪种解释。Twinkle 把 9 个方向的 81 个候选问题连到原始文献、数学推演和实验对照，方便选本科毕业设计、准备课题组讨论和硕士开题。
 
-做开题调研时，可以从一个具体分歧开始。比如，[RAG 召回率升高，完整证据链增加了多少？](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/multi-hop-rag-evidence.html) [智能体修复了一次失败，怎样排除重试运气？](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/agent-failure-attribution.html) [测试时计算的收益，有多少来自把预算给对了样本？](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/test-time-compute-allocation.html) 每个方向都附有相关论文、对照方法和中文推演，是否已有同样的实验仍要逐项查证。
+## 按进度选入口
 
-[English](README.en.md) · Twinkle · AI直觉索引 · 机器直觉的数学基础
+- **还没定方向**　先从下表选一个能观察到的现象，再看[九个方向的 81 个问题](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/zh.html)。
+- **正在选本科毕设**　可以从[公开分数的配对检验](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/11.md)或[约束解码的最小反例](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/42.md)入手。两者都能先用 CPU 复算。
+- **准备硕士开题**　从[同预算下的推理分配](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/44.md)开始，写出最接近的方法、仍未排除的解释和能区分二者的对照，再去[核对文献](https://shokou1-llm-papers-twinkle.static.hf.space/#prior-work)。
 
-[《大模型的数学机制与自适应计算》](editions/2026-12-13/README.md) · [阅读 PDF](editions/2026-12-13/book/reader.pdf) · [81 篇目录](editions/2026-12-13/notes/README.md) · [复算包](editions/2026-12-13/book/recheck.zip)
+## 大模型研究方向与候选论文选题
 
-[Shokou 的独立研究笔记 · 汇总分数能确定配对检验的结论吗？](https://github.com/ShokouP/LLM-Evaluation-Paired-Results) · [PDF 与复算包](https://github.com/ShokouP/LLM-Evaluation-Paired-Results/releases/tag/v1.0.0)
+| 方向 | 可以继续追问的细节 | 先核对什么 |
+|---|---|---|
+| [RAG 与长上下文](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/zh.html#retrieval) | [RAG 段落召回率提高后，多跳问题的证据链补全了多少？](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/65.md) | 检索找回的段落更多，未必补上缺失的那一跳。 |
+| [智能体与工具调用](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/zh.html#agents) | [智能体修改后成功，是修复了故障还是重试恰好成功？](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/68.md) | 重试成功，原因可能是工具给出了不同的结果。 |
+| [大模型评测与数据污染](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/zh.html#evaluation) | [论文只给改对和改错数，能否判断配对差异显著？](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/11.md) | 相同的平均分差，可以对应相反的配对检验结论。 |
+| [推理与测试时计算](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/zh.html#reasoning) | [同一推理预算下，按题分配采样次数比随机分配好多少？](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/44.md) | 同样的总预算，分给不同样本可能导致不同的收益。 |
+| [多模态与视觉推理](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/zh.html#multimodal) | [分别遮掉两张图，能否证明模型同时使用了两张图？](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/76.md) | 两次单图遮挡少答对同样多的问题，受影响的可能是不同样本。 |
+| [MoE 与自适应路由](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/zh.html#routing) | [MoE 选中零输出专家，为什么最终预测也会变？](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/03.md) | 零输出专家仍可能改变归一化分母。 |
+| [高效推理与 KV 缓存](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/zh.html#systems) | [共享前缀跨过分页边界后，实际少占多少缓存页？](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/35.md) | 更长的共享前缀，不一定立即省下一页显存。 |
+| [采样、解码与不确定性](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/zh.html#decoding) | [受约束解码每步都合法，最终采样分布就正确吗？](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/42.md) | 每一步都能合法续写，仍可能改变合法整串的相对概率。 |
+| [训练、微调与偏好对齐](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/zh.html#training) | [两份 LoRA 更新能无损合并到原来的秩吗？](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/52.md) | 两份相同秩的更新，合并后可能需要更高的秩。 |
 
-[大问题专区](BIG_QUESTIONS/README.md) · [已有研究](index/SOURCES.md) · [数学基础](FOUNDATIONS.md) · [复算与实验](EVALUATION.md) · [全部索引](INDEX.md) · [在线体验](https://huggingface.co/spaces/Shokou1/LLM-Papers-Twinkle)
+## 怎样查证一个研究空白
 
-> **Twinkle** · 模型能否在求解之前，预判哪些信息和计算将决定求解的成败？
+以多跳问答为例，[FRAMES](https://arxiv.org/html/2409.12941#S2) 在多文档问题上联合评估检索与推理。召回率提高后，有多少问题真的补齐了证据链？固定返回的段落数，逐题记录缺失事实是否补齐、最终答案是否改对，就能区分找回关键一跳和重复找回已有信息。
 
-[在线检索研究先例](https://shokou1-llm-papers-twinkle.static.hf.space/#prior-work) · [逐篇对照与未决问题](index/OVERLAP.md) · [下载双语 CSV](index/overlap.csv)
+这里的“研究空白”指需要进一步查证的候选切入点。开题前先核对原文和后续工作是否已经用同样的数据、对照与指标回答了这个问题。
 
-删掉一篇读过的文档，模型下一步会查什么，最后的答案会变吗？从 [FC-07 的删文档实验](https://shokou1-llm-papers-twinkle.static.hf.space/?q=FC-07#prior-work)读起，或浏览[预测证据与计算收益的 17 项研究](https://shokou1-llm-papers-twinkle.static.hf.space/?group=FC#prior-work)。
+[中文选题总览](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/zh.html) · [English topic guide](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/) · [查 243 条研究记录](https://shokou1-llm-papers-twinkle.static.hf.space/#prior-work)
 
-[分享这份索引](SHARE.md) · [中文图解](site/twinkle-card-zh.png) · [English graphic](site/twinkle-card-en.png)
+## 论文精读、数学推演与复算
 
-一台机器读完一页东西，还说不清自己想问什么。它能不能先圈出一句，留给未来的自己再想一遍？
+[《大模型的数学机制与自适应计算》PDF](https://huggingface.co/spaces/Shokou1/LLM-Papers-Twinkle/resolve/main/editions/2026-12-13/book/reader.pdf) · [81 篇中文笔记](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/README.md) · [400 个算例与对照](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/book/calculations.csv) · [1,334 篇参考文献](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/book/bibliography.csv) · [23 份复算脚本](https://huggingface.co/spaces/Shokou1/LLM-Papers-Twinkle/resolve/main/editions/2026-12-13/book/recheck.zip)
 
-假如你看过一长段推导，过了一会儿，只把其中一句原封不动地发给另一位研究者。你没有增加一个字，却传递了一个选择。**为什么偏偏是这一句？**
+[六个基础问题](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/BIG_QUESTIONS/README.md) · [已有研究](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/index/SOURCES.md) · [数学基础](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/FOUNDATIONS.md) · [复算与实验](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/EVALUATION.md) · [全部资源](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/INDEX.md)
 
-Twinkle 想弄清机器能否自己作出这个选择，以及这个选择到底值多少。我们把“直觉”暂时限定为一种可观察的行为。系统在具体问题或答案出现前，留下一条能改变后续计算去向的信号。它可以只是一个位置。信号有没有用，交给后续独立核验。
+[Shokou 的独立研究笔记 · 汇总分数能确定配对检验的结论吗？](https://github.com/ShokouP/LLM-Evaluation-Paired-Results) · [PDF、表格与源码](https://github.com/ShokouP/LLM-Evaluation-Paired-Results/releases/tag/v1.0.0)
 
-## [大问题专区 · Big Questions](BIG_QUESTIONS/README.md)
+## [进一步阅读 · 信息价值的六个问题](BIG_QUESTIONS/README.md)
 
 | 编号 | 想弄清的事 | 最容易误认的证据 |
 |---|---|---|

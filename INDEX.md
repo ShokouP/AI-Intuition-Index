@@ -1,4 +1,22 @@
-# 大模型论文精读与评测 · Twinkle 索引
+# AI 研究方向、论文选题与研究空白 · Twinkle
+
+[中文选题总览](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/zh.html) · [English topic guide](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/) · [查 243 条研究记录](https://shokou1-llm-papers-twinkle.static.hf.space/#prior-work)
+
+## 大模型研究方向与候选论文选题
+
+| 方向 | 可以继续追问的细节 | 先核对什么 |
+|---|---|---|
+| [RAG 与长上下文](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/zh.html#retrieval) | [RAG 段落召回率提高后，多跳问题的证据链补全了多少？](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/65.md) | 检索找回的段落更多，未必补上缺失的那一跳。 |
+| [智能体与工具调用](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/zh.html#agents) | [智能体修改后成功，是修复了故障还是重试恰好成功？](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/68.md) | 重试成功，原因可能是工具给出了不同的结果。 |
+| [大模型评测与数据污染](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/zh.html#evaluation) | [论文只给改对和改错数，能否判断配对差异显著？](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/11.md) | 相同的平均分差，可以对应相反的配对检验结论。 |
+| [推理与测试时计算](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/zh.html#reasoning) | [同一推理预算下，按题分配采样次数比随机分配好多少？](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/44.md) | 同样的总预算，分给不同样本可能导致不同的收益。 |
+| [多模态与视觉推理](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/zh.html#multimodal) | [分别遮掉两张图，能否证明模型同时使用了两张图？](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/76.md) | 两次单图遮挡少答对同样多的问题，受影响的可能是不同样本。 |
+| [MoE 与自适应路由](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/zh.html#routing) | [MoE 选中零输出专家，为什么最终预测也会变？](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/03.md) | 零输出专家仍可能改变归一化分母。 |
+| [高效推理与 KV 缓存](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/zh.html#systems) | [共享前缀跨过分页边界后，实际少占多少缓存页？](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/35.md) | 更长的共享前缀，不一定立即省下一页显存。 |
+| [采样、解码与不确定性](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/zh.html#decoding) | [受约束解码每步都合法，最终采样分布就正确吗？](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/42.md) | 每一步都能合法续写，仍可能改变合法整串的相对概率。 |
+| [训练、微调与偏好对齐](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/zh.html#training) | [两份 LoRA 更新能无损合并到原来的秩吗？](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/52.md) | 两份相同秩的更新，合并后可能需要更高的秩。 |
+
+## 研究资料与复算
 
 [首页](README.md) · [English](INDEX.en.md) · [在线复算 / Interactive Space](https://huggingface.co/spaces/Shokou1/LLM-Papers-Twinkle)
 

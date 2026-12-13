@@ -1,34 +1,46 @@
-# LLM Papers, Math and Evaluation
+# AI Research Ideas, Thesis Topics and Research Gaps · LLMs
 
-Explore LLM inference, MoE routing, KV caching, test-time compute and paired evaluation through 81 Chinese reading notes, 400 worked examples and comparisons, 1,334 references and 23 verification scripts. The interactive research index is bilingual.
+[中文首页](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/README.md) · [Research questions in Markdown](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/RESEARCH_GAPS.md) · [Interactive topic browser](https://shokou1-llm-papers-twinkle.static.hf.space/?lang=en#directions)
 
-[LLM research ideas and open problems](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/) · [Full Markdown guide](RESEARCH_GAPS.md)
+A student looking for an AI thesis topic needs to know what the closest paper actually tested. Twinkle connects 81 questions about large language models to original papers, worked examples and controls that can separate competing explanations.
 
-Looking for a research gap? Try separating [RAG recall from complete evidence](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/multi-hop-rag-evidence.html), [agent repairs from lucky retries](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/agent-failure-attribution.html) or [test-time compute gains from budget effects](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/test-time-compute-allocation.html). Each question comes with prior work, a measurable comparison and a link to its derivation. Novelty still needs a literature check.
+## Where to start
 
-[中文](README.md) · Twinkle · AI Intuition Index · Mathematical Foundations of Machine Intuition
+- **Exploring AI research directions.** Pick a failure you can measure in the table below. [Browse all 81 questions by area](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/).
+- **Choosing an undergraduate thesis.** Start with [a paired evaluation using published counts](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/mcnemar-aggregate-scores.html) or [a counterexample in constrained decoding](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/grammar-constrained-decoding.html). Both can start on a CPU.
+- **Preparing a graduate proposal.** Compare [test-time compute allocation](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/test-time-compute-allocation.html) against an equal-cost shuffle. Look for the same intervention in [prior work](https://shokou1-llm-papers-twinkle.static.hf.space/?lang=en#prior-work) before proposing a new method.
 
-[Mathematical Mechanisms and Adaptive Computation in Large Language Models](editions/2026-12-13/README.md) · [Read the PDF](editions/2026-12-13/book/reader.pdf) · [Reading notes](editions/2026-12-13/notes/README.md) · [Verification scripts](editions/2026-12-13/book/recheck.zip)
+## Nine research areas in large language models
 
-[Research note by Shokou · What Can Aggregate LLM Scores Tell Us About Paired Tests?](https://github.com/ShokouP/LLM-Evaluation-Paired-Results/blob/main/README.en.md) · [PDF and code](https://github.com/ShokouP/LLM-Evaluation-Paired-Results/releases/tag/v1.0.0)
+| Area | Question to investigate | What to check |
+|---|---|---|
+| [RAG and long context](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/#retrieval) | [Does higher RAG recall mean more questions have complete evidence?](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/multi-hop-rag-evidence.html) | Separate passage recall from complete evidence. |
+| [AI agents and tool use](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/#agents) | [Did an agent patch fix a failure or just get an easier retry?](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/agent-failure-attribution.html) | Distinguish a real repair from an easier retry. |
+| [LLM evaluation and benchmark validity](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/#evaluation) | [Can published LLM scores determine a paired significance test?](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/mcnemar-aggregate-scores.html) | Ask what a leaderboard leaves out. |
+| [Reasoning and test-time compute](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/#reasoning) | [Does adaptive test-time compute beat the best fixed budget?](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/test-time-compute-allocation.html) | Distinguish useful allocation from extra spending. |
+| [Multimodal and visual reasoning](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/#multimodal) | [Can image ablations show that a model used both images?](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/multi-image-ablation.html) | Test whether two images matter on the same items. |
+| [MoE and adaptive routing](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/#routing) | [Can a zero-output MoE expert change a prediction?](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/moe-zero-expert.html) | Trace which experts enter the routing denominator. |
+| [Efficient inference and KV caching](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/#systems) | [How much of a common prompt really shares KV pages?](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/prefix-cache-page-sharing.html) | Locate where a prefix actually saves a cache page. |
+| [Sampling and constrained decoding](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/#decoding) | [Does a valid next token imply the right constrained distribution?](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/grammar-constrained-decoding.html) | Compare local token validity with global probabilities. |
+| [Training, fine-tuning and alignment](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/#training) | [Can two LoRA adapters fit into one adapter of the same rank?](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/lora-merge-rank.html) | Check how much information survives adapter merging. |
 
-[Big Questions](BIG_QUESTIONS/README.en.md) · [Prior work](index/SOURCES.en.md) · [Proofs](FOUNDATIONS.md) · [Reproduce](EVALUATION.md) · [Index](INDEX.en.md) · [Interactive example](https://huggingface.co/spaces/Shokou1/LLM-Papers-Twinkle)
+## How to check a research gap
 
-> **Twinkle** · Can a model anticipate which information and computations will determine success or failure before it solves a problem?
+For example, [FRAMES](https://arxiv.org/html/2409.12941#S2) studies retrieval and reasoning on multi-document questions. If a retriever finds more supporting passages, does it complete more evidence chains? Fix the passage budget and count complete chains per question. Track answers before and after each change. This separates retrieving a missing fact from retrieving another copy of the same fact.
 
-[Search prior work](https://shokou1-llm-papers-twinkle.static.hf.space/#prior-work) · [Findings and open tests](index/OVERLAP.en.md) · [Download bilingual CSV](index/overlap.csv)
+Treat each gap as a hypothesis. Before claiming novelty, check whether follow-up studies already use the same data, controls and outcomes.
 
-If you remove a document the model has read, will it search for something different next? Will its final answer change? Start with [the document removal experiment in FC-07](https://shokou1-llm-papers-twinkle.static.hf.space/?q=FC-07&lang=en#prior-work) or browse [17 studies on forecasting the value of evidence and computation](https://shokou1-llm-papers-twinkle.static.hf.space/?group=FC&lang=en#prior-work).
+[English topic guide](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/) · [中文选题总览](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/zh.html) · [Search 243 research records](https://shokou1-llm-papers-twinkle.static.hf.space/?lang=en#prior-work)
 
-[Share this index](SHARE.md#english) · [English graphic](site/twinkle-card-en.png) · [中文图解](site/twinkle-card-zh.png)
+## Papers, worked examples and reproduction
 
-Can a machine sense the value of a thought before it knows what that thought means?
+The collection includes [81 Chinese reading notes](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/notes/README.md), [400 calculations and comparisons](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/book/calculations.csv), [1,334 references](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/editions/2026-12-13/book/bibliography.csv) and [23 verification scripts](https://huggingface.co/spaces/Shokou1/LLM-Papers-Twinkle/resolve/main/editions/2026-12-13/book/recheck.zip). The questions above point to research hypotheses. The worked examples show which assumptions matter.
 
-Imagine sending a colleague a single sentence from a page you both just read. Every word was already there. What you added was a **choice**. Something about this sentence deserves a second look.
+[Read the book in Chinese](https://huggingface.co/spaces/Shokou1/LLM-Papers-Twinkle/resolve/main/editions/2026-12-13/book/reader.pdf) · [Six research questions](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/BIG_QUESTIONS/README.en.md) · [Prior work](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/index/SOURCES.en.md) · [Mathematical foundations](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/FOUNDATIONS.md) · [Evaluation](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/EVALUATION.md) · [Full resource index](https://github.com/ShokouP/LLM-Papers-Math-and-Evaluation/blob/main/INDEX.en.md)
 
-Could a machine send such a signal to its future self? Twinkle studies a narrow behavior. Before a particular question or answer is available, a system marks a location that can steer later computation. We judge the mark by what changes when we remove or swap it under a common budget.
+[Independent study by Shokou on paired LLM evaluation](https://github.com/ShokouP/LLM-Evaluation-Paired-Results/blob/main/README.en.md) · [PDF, tables and code](https://github.com/ShokouP/LLM-Evaluation-Paired-Results/releases/tag/v1.0.0)
 
-## [Six questions](BIG_QUESTIONS/README.en.md)
+## [Six questions about the value of information](BIG_QUESTIONS/README.en.md)
 
 | | Research question | An inadequate shortcut |
 |---|---|---|

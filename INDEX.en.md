@@ -1,4 +1,22 @@
-# LLM Papers, Math and Evaluation · Twinkle
+# AI Research Ideas, Thesis Topics and Research Gaps · Twinkle
+
+[English topic guide](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/) · [中文选题总览](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/zh.html) · [Search 243 research records](https://shokou1-llm-papers-twinkle.static.hf.space/?lang=en#prior-work)
+
+## Nine research areas in large language models
+
+| Area | Question to investigate | What to check |
+|---|---|---|
+| [RAG and long context](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/#retrieval) | [Does higher RAG recall mean more questions have complete evidence?](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/multi-hop-rag-evidence.html) | Separate passage recall from complete evidence. |
+| [AI agents and tool use](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/#agents) | [Did an agent patch fix a failure or just get an easier retry?](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/agent-failure-attribution.html) | Distinguish a real repair from an easier retry. |
+| [LLM evaluation and benchmark validity](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/#evaluation) | [Can published LLM scores determine a paired significance test?](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/mcnemar-aggregate-scores.html) | Ask what a leaderboard leaves out. |
+| [Reasoning and test-time compute](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/#reasoning) | [Does adaptive test-time compute beat the best fixed budget?](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/test-time-compute-allocation.html) | Distinguish useful allocation from extra spending. |
+| [Multimodal and visual reasoning](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/#multimodal) | [Can image ablations show that a model used both images?](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/multi-image-ablation.html) | Test whether two images matter on the same items. |
+| [MoE and adaptive routing](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/#routing) | [Can a zero-output MoE expert change a prediction?](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/moe-zero-expert.html) | Trace which experts enter the routing denominator. |
+| [Efficient inference and KV caching](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/#systems) | [How much of a common prompt really shares KV pages?](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/prefix-cache-page-sharing.html) | Locate where a prefix actually saves a cache page. |
+| [Sampling and constrained decoding](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/#decoding) | [Does a valid next token imply the right constrained distribution?](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/grammar-constrained-decoding.html) | Compare local token validity with global probabilities. |
+| [Training, fine-tuning and alignment](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/#training) | [Can two LoRA adapters fit into one adapter of the same rank?](https://shokoup.github.io/LLM-Papers-Math-and-Evaluation/lora-merge-rank.html) | Check how much information survives adapter merging. |
+
+## Research library
 
 [中文](INDEX.md) · [Home](README.en.md) · [Interactive example](https://huggingface.co/spaces/Shokou1/LLM-Papers-Twinkle)
 
