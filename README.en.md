@@ -6,6 +6,8 @@ Explore LLM inference, MoE routing, KV caching, test-time compute and paired eva
 
 [Mathematical Mechanisms and Adaptive Computation in Large Language Models](editions/2026-12-13/README.md) · [Read the PDF](editions/2026-12-13/book/reader.pdf) · [Reading notes](editions/2026-12-13/notes/README.md) · [Verification scripts](editions/2026-12-13/book/recheck.zip)
 
+[Research note by Shokou · What Can Aggregate LLM Scores Tell Us About Paired Tests?](https://github.com/ShokouP/LLM-Evaluation-Paired-Results/blob/main/README.en.md) · [PDF and code](https://github.com/ShokouP/LLM-Evaluation-Paired-Results/releases/tag/v1.0.0)
+
 [Big Questions](BIG_QUESTIONS/README.en.md) · [Prior work](index/SOURCES.en.md) · [Proofs](FOUNDATIONS.md) · [Reproduce](EVALUATION.md) · [Index](INDEX.en.md) · [Interactive example](https://huggingface.co/spaces/Shokou1/LLM-Papers-Twinkle)
 
 > **Twinkle** · Can a model anticipate which information and computations will determine success or failure before it solves a problem?
